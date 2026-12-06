@@ -6,451 +6,453 @@ METHOD:PUBLISH
 X-WR-CALNAME:SunStack 30-min doses
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T0800@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T130000Z
 DTEND:20261206T133000Z
 SUMMARY:Sun 08:00 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 43. native HRRR. tier C. cold
+ D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 35. native HRRR. tier C. cold\; 48
+ % precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T133000Z
 DTEND:20261206T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 9.216 J/m² mel
- . SED30 0. UVA30 1736.1 J/m². UVB30 7.83 J/m². Conf 42. native HRRR. tier 
- C. cold\; 60% precipitation risk
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 6.642 J/m² mel
+ . SED30 0. UVA30 1611 J/m². UVB30 3.87 J/m². Conf 34. native HRRR. tier C.
+  light precipitation — usable\, expect damp\; cold\; 74% precipitation ris
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T140000Z
 DTEND:20261206T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 9.468 J/m² mel
- . SED30 0. UVA30 2172.6 J/m². UVB30 6.12 J/m². Conf 42. native HRRR. tier 
- C. heavy precipitation in interval/code
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 5.274 J/m² mel
+ . SED30 0. UVA30 1899 J/m². UVB30 0 J/m². Conf 34. native HRRR. tier C. he
+ avy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T143000Z
 DTEND:20261206T150000Z
 SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 22/100. TanDose30 29.052 J/m² m
- el. SED30 0.01134. UVA30 3524.18 J/m². UVB30 34.2651 J/m². Conf 42. native
-  HRRR. tier C. heavy precipitation in interval/code
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 22/100. TanDose30 28.53 J/m² me
+ l. SED30 0.0225. UVA30 3634.69 J/m². UVB30 32.7962 J/m². Conf 34. native H
+ RRR. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T150000Z
 DTEND:20261206T153000Z
-SUMMARY:Sun 10:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 30/100. TanDose30 50.724 J/m² m
- el. SED30 0.0225. UVA30 5261.4 J/m². UVB30 64.26 J/m². Conf 42. native HRR
- R. tier C. heavy precipitation in interval/code
+SUMMARY:Sun 10:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 24/100. TanDose30 35.334 J/m² m
+ el. SED30 0.045. UVA30 2991.64 J/m². UVB30 48.0788 J/m². Conf 34. native H
+ RRR. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T153000Z
 DTEND:20261206T160000Z
 SUMMARY:Sun 10:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 33/100. TanDose30 62.262 J/m² m
- el. SED30 0.03384. UVA30 5615.57 J/m². UVB30 83.0103 J/m². Conf 42. native
-  HRRR. tier C. heavy precipitation in interval/code
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 36/100. TanDose30 66.168 J/m² m
+ el. SED30 0.045. UVA30 5437.91 J/m². UVB30 90.843 J/m². Conf 33. native HR
+ RR. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T160000Z
 DTEND:20261206T163000Z
-SUMMARY:Sun 11:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 31/100. TanDose30 55.764 J/m² m
- el. SED30 0.045. UVA30 3772.32 J/m². UVB30 80.5594 J/m². Conf 42. native H
- RRR. tier C. heavy precipitation in interval/code
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261206T1130@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261206T163000Z
-DTEND:20261206T170000Z
-SUMMARY:Sun 11:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 37/100. TanDose30 71.568 J/m² m
- el. SED30 0.07866. UVA30 4320.44 J/m². UVB30 105.971 J/m². Conf 48. native
-  HRRR. tier C. heavy precipitation in interval/code
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261206T1200@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261206T170000Z
-DTEND:20261206T173000Z
-SUMMARY:Sun 12:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 49/100. TanDose30 107.136 J/m² 
- mel. SED30 0.1125. UVA30 6988.48 J/m². UVB30 156.043 J/m². Conf 53. native
-  HRRR. tier C. heavy precipitation in interval/code
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261206T1230@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261206T173000Z
-DTEND:20261206T180000Z
-SUMMARY:Sun 12:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 47/100. TanDose30 100.404 J/m² 
- mel. SED30 0.1125. UVA30 6836.81 J/m². UVB30 144.835 J/m². Conf 54. native
-  HRRR. tier C. heavy precipitation in interval/code
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261206T1300@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261206T180000Z
-DTEND:20261206T183000Z
-SUMMARY:Sun 13:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 2/100. Local 60/100. TanDose30 143.766 J/m² 
- mel. SED30 0.1125. UVA30 13486.9 J/m². UVB30 189.139 J/m². Conf 54. native
-  HRRR. tier C. light precipitation — usable\, expect damp\; cold\; 88% pre
+SUMMARY:Sun 11:00 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 2/100. Local 56/100. TanDose30 131.238 J/m² 
+ mel. SED30 0.045. UVA30 12587.1 J/m². UVB30 171.301 J/m². Conf 33. native 
+ HRRR. tier C. light precipitation — usable\, expect damp\; cold\; 100% pre
  cipitation risk
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261206T1130@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261206T163000Z
+DTEND:20261206T170000Z
+SUMMARY:Sun 11:30 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 2/100. Local 48/100. TanDose30 104.562 J/m² 
+ mel. SED30 0.03384. UVA30 8164.08 J/m². UVB30 145.665 J/m². Conf 38. nativ
+ e HRRR. tier C. light precipitation — usable\, expect damp\; cold\; 100% p
+ recipitation risk
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261206T1200@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261206T170000Z
+DTEND:20261206T173000Z
+SUMMARY:Sun 12:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 36/100. TanDose30 68.994 J/m² m
+ el. SED30 0.0225. UVA30 3685.14 J/m². UVB30 104.51 J/m². Conf 42. native H
+ RRR. tier C. heavy precipitation in interval/code
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261206T1230@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261206T173000Z
+DTEND:20261206T180000Z
+SUMMARY:Sun 12:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 3/100. Local 39/100. TanDose30 79.056 J/m² m
+ el. SED30 0.0675. UVA30 5808.42 J/m². UVB30 111.946 J/m². Conf 41. native 
+ HRRR. tier C. cold\; 89% precipitation risk
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261206T1300@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261206T180000Z
+DTEND:20261206T183000Z
+SUMMARY:Sun 13:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 31/100. TanDose30 54.126 J/m² m
+ el. SED30 0.1125. UVA30 4190.4 J/m². UVB30 75.6 J/m². Conf 41. native HRRR
+ . tier C. light precipitation — usable\, expect damp\; cold\; 79% precipit
+ ation risk
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1330@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T183000Z
 DTEND:20261206T190000Z
 SUMMARY:Sun 13:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 2/100. Local 40/100. TanDose30 81.666 J/m² m
- el. SED30 0.10134. UVA30 6551.46 J/m². UVB30 112.913 J/m². Conf 47. native
-  HRRR. tier C. light precipitation — usable\, expect damp\; cold\; 72% pre
- cipitation risk
+DESCRIPTION:Abs 2/100. Overall 2/100. Local 31/100. TanDose30 56.124 J/m² m
+ el. SED30 0.16884. UVA30 4627.87 J/m². UVB30 76.9683 J/m². Conf 35. native
+  HRRR. tier C. cold\; 66% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1400@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T190000Z
 DTEND:20261206T193000Z
 SUMMARY:Sun 14:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 3/100. Local 31/100. TanDose30 54.306 J/m² m
- el. SED30 0.09. UVA30 4473 J/m². UVB30 74.52 J/m². Conf 41. native HRRR. t
- ier C. cold\; 57% precipitation risk
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 32/100. TanDose30 56.628 J/m² m
+ el. SED30 0.225. UVA30 4867.2 J/m². UVB30 76.68 J/m². Conf 30. native HRRR
+ . tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1430@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T193000Z
 DTEND:20261206T200000Z
 SUMMARY:Sun 14:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 1/100. Local 25/100. TanDose30 38.574 J/m² m
- el. SED30 0.12384. UVA30 4107.63 J/m². UVB30 48.3355 J/m². Conf 40. native
-  HRRR. tier C. light precipitation — usable\, expect damp\; cold\; 66% pre
+DESCRIPTION:Abs 1/100. Overall 1/100. Local 27/100. TanDose30 46.116 J/m² m
+ el. SED30 0.21384. UVA30 4676.49 J/m². UVB30 58.9504 J/m². Conf 30. native
+  HRRR. tier C. light precipitation — usable\, expect damp\; cold\; 62% pre
  cipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1500@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T200000Z
 DTEND:20261206T203000Z
 SUMMARY:Sun 15:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 17/100. TanDose30 22.824 J/m² m
- el. SED30 0.1575. UVA30 3740.4 J/m². UVB30 22.14 J/m². Conf 40. native HRR
- R. tier C. heavy precipitation in interval/code
+DESCRIPTION:Abs 1/100. Overall 1/100. Local 24/100. TanDose30 34.722 J/m² m
+ el. SED30 0.2025. UVA30 4343.4 J/m². UVB30 40.32 J/m². Conf 30. native HRR
+ R. tier C. cold\; 72% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T203000Z
 DTEND:20261206T210000Z
-SUMMARY:Sun 15:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 14.004 J/m² me
- l. SED30 0.18. UVA30 2828.25 J/m². UVB30 10.9649 J/m². Conf 39. native HRR
- R. tier C. light precipitation — usable\, expect damp\; cold\; 76% precipi
- tation risk
+SUMMARY:Sun 15:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 1/100. Local 23/100. TanDose30 32.634 J/m² m
+ el. SED30 0.1125. UVA30 5031.44 J/m². UVB30 33.2176 J/m². Conf 33. native 
+ HRRR. tier C. cold\; 68% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T210000Z
 DTEND:20261206T213000Z
-SUMMARY:Sun 16:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 5.616 J/m² mel
- . SED30 0.2025. UVA30 2025 J/m². UVB30 0 J/m². Conf 38. native HRRR. tier 
- C. cold\; 77% precipitation risk
+SUMMARY:Sun 16:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 1/100. Local 21/100. TanDose30 25.326 J/m² m
+ el. SED30 0.0225. UVA30 4602.6 J/m². UVB30 22.32 J/m². Conf 35. native HRR
+ R. tier C. cold\; 65% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T213000Z
 DTEND:20261206T220000Z
-SUMMARY:Sun 16:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 3/100. TanDose30 3.654 J/m² mel
- . SED30 0.10134. UVA30 1318.5 J/m². UVB30 0 J/m². Conf 40. native HRRR. ti
- er C. light precipitation — usable\, expect damp\; cold\; 75% precipitatio
- n risk
+SUMMARY:Sun 16:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 21/100. TanDose30 24.93 J/m² me
+ l. SED30 0.01134. UVA30 4492.8 J/m². UVB30 22.165 J/m². Conf 35. native HR
+ RR. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T220000Z
 DTEND:20261206T223000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 3/100. TanDose30 1.692 J/m² mel
- . SED30 0. UVA30 612 J/m². UVB30 0 J/m². Conf 42. native HRRR. tier C. lig
- ht precipitation — usable\, expect damp\; cold\; 73% precipitation risk
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 8/100. TanDose30 15.714 J/m² me
+ l. SED30 0. UVA30 2309.4 J/m². UVB30 16.56 J/m². Conf 34. native HRRR. tie
+ r C. light precipitation — usable\, expect damp\; cold\; 56% precipitation
+  risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261206T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261206T223000Z
 DTEND:20261206T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 42. native HRRR. tier C. cold\; 66
- % precipitation risk
+ D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 38. native HRRR. tier C. light pre
+ cipitation — usable\, expect damp\; cold\; 61% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T0800@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T130000Z
 DTEND:20261207T133000Z
 SUMMARY:Sun 08:00 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 41. interpolated hourly. tier C. s
- nowfall in interval/code\; temperature < 50F
+ D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 41. interpolated hourly. tier C. t
+ emperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T133000Z
 DTEND:20261207T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 9.396 J/m² mel
- . SED30 0.045. UVA30 1518.01 J/m². UVB30 9.21188 J/m². Conf 40. interpolat
- ed hourly. tier C. snowfall in interval/code\; temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 8/100. TanDose30 14.652 J/m² me
+ l. SED30 0.045. UVA30 2231.05 J/m². UVB30 15.0506 J/m². Conf 40. interpola
+ ted hourly. tier C. snowfall in interval/code\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T140000Z
 DTEND:20261207T143000Z
-SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 12.636 J/m² me
- l. SED30 0.09. UVA30 2073.6 J/m². UVB30 12.24 J/m². Conf 39. interpolated 
+SUMMARY:Sun 09:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 17/100. TanDose30 22.482 J/m² m
+ el. SED30 0.09. UVA30 3544.2 J/m². UVB30 22.5 J/m². Conf 39. interpolated 
  hourly. tier C. snowfall in interval/code\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T143000Z
 DTEND:20261207T150000Z
 SUMMARY:Sun 09:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 34/100. TanDose30 59.958 J/m² m
- el. SED30 0.23634. UVA30 8124.08 J/m². UVB30 66.564 J/m². Conf 37. interpo
- lated hourly. tier C. snowfall in interval/code\; temperature < 50F
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 34/100. TanDose30 61.812 J/m² m
+ el. SED30 0.225. UVA30 8985.29 J/m². UVB30 65.5933 J/m². Conf 37. interpol
+ ated hourly. tier C. snowfall in interval/code\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T150000Z
 DTEND:20261207T153000Z
-SUMMARY:Sun 10:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 54/100. TanDose30 123.408 J/m² 
- mel. SED30 0.3825. UVA30 17415 J/m². UVB30 133.56 J/m². Conf 34. interpola
- ted hourly. tier C. temperature < 50F
+SUMMARY:Sun 10:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 49/100. TanDose30 105.012 J/m² 
+ mel. SED30 0.36. UVA30 15233.4 J/m². UVB30 111.6 J/m². Conf 35. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T153000Z
 DTEND:20261207T160000Z
 SUMMARY:Sun 10:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 65/100. TanDose30 165.42 J/m² m
- el. SED30 0.54. UVA30 20157.8 J/m². UVB30 194.735 J/m². Conf 32. interpola
- ted hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 63/100. TanDose30 155.79 J/m² m
+ el. SED30 0.52884. UVA30 19048 J/m². UVB30 183.085 J/m². Conf 33. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T160000Z
 DTEND:20261207T163000Z
 SUMMARY:Sun 11:00 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 73/100. TanDose30 200.142 J/m² 
- mel. SED30 0.6975. UVA30 21580.2 J/m². UVB30 249.48 J/m². Conf 30. interpo
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 73/100. TanDose30 203.238 J/m² 
+ mel. SED30 0.6975. UVA30 22255.2 J/m². UVB30 251.64 J/m². Conf 30. interpo
  lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T163000Z
 DTEND:20261207T170000Z
 SUMMARY:Sun 11:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 76/100. TanDose30 215.442 J/m² 
- mel. SED30 0.8325. UVA30 22074.5 J/m². UVB30 274.23 J/m². Conf 31. interpo
- lated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 76/100. TanDose30 217.026 J/m² 
+ mel. SED30 0.8325. UVA30 22384.1 J/m². UVB30 275.539 J/m². Conf 31. interp
+ olated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1200@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T170000Z
 DTEND:20261207T173000Z
 SUMMARY:Sun 12:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 78/100. TanDose30 224.388 J/m² 
- mel. SED30 0.9675. UVA30 21560.4 J/m². UVB30 292.68 J/m². Conf 31. interpo
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 77/100. TanDose30 223.992 J/m² 
+ mel. SED30 0.9675. UVA30 21421.8 J/m². UVB30 292.68 J/m². Conf 31. interpo
  lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1230@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T173000Z
 DTEND:20261207T180000Z
-SUMMARY:Sun 12:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 81/100. TanDose30 243.252 J/m² 
- mel. SED30 1.02384. UVA30 23316.1 J/m². UVB30 317.564 J/m². Conf 31. inter
- polated hourly. tier C. temperature < 50F
+SUMMARY:Sun 12:30 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 87/100. TanDose30 285.552 J/m² 
+ mel. SED30 1.02384. UVA30 27763 J/m². UVB30 370.875 J/m². Conf 31. interpo
+ lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1300@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T180000Z
 DTEND:20261207T183000Z
-SUMMARY:Sun 13:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 84/100. TanDose30 258.012 J/m² 
- mel. SED30 1.08. UVA30 24453 J/m². UVB30 338.22 J/m². Conf 31. interpolate
- d hourly. tier C. temperature < 50F
+SUMMARY:Sun 13:00 (Abs 11/100)
+DESCRIPTION:Abs 11/100. Overall 3/100. Local 93/100. TanDose30 342.756 J/m²
+  mel. SED30 1.08. UVA30 33436.8 J/m². UVB30 444.6 J/m². Conf 31. interpola
+ ted hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1330@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T183000Z
 DTEND:20261207T190000Z
 SUMMARY:Sun 13:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 81/100. TanDose30 240.93 J/m² m
- el. SED30 1.04634. UVA30 24403.9 J/m². UVB30 308.084 J/m². Conf 27. interp
- olated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 8/100. Overall 2/100. Local 82/100. TanDose30 243.792 J/m² 
+ mel. SED30 1.04634. UVA30 24597.4 J/m². UVB30 312.224 J/m². Conf 27. inter
+ polated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1400@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T190000Z
 DTEND:20261207T193000Z
-SUMMARY:Sun 14:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 76/100. TanDose30 217.71 J/m² m
- el. SED30 1.0125. UVA30 23385.6 J/m². UVB30 271.8 J/m². Conf 24. interpola
- ted hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:00 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 61/100. TanDose30 147.33 J/m² m
+ el. SED30 1.0125. UVA30 16151.4 J/m². UVB30 182.34 J/m². Conf 24. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1430@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T193000Z
 DTEND:20261207T200000Z
-SUMMARY:Sun 14:30 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 69/100. TanDose30 181.17 J/m² m
- el. SED30 0.88884. UVA30 21362.1 J/m². UVB30 216.807 J/m². Conf 24. interp
+SUMMARY:Sun 14:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 59/100. TanDose30 137.844 J/m² 
+ mel. SED30 0.88884. UVA30 16793.9 J/m². UVB30 162.28 J/m². Conf 24. interp
  olated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1500@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T200000Z
 DTEND:20261207T203000Z
 SUMMARY:Sun 15:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 60/100. TanDose30 144.234 J/m² 
- mel. SED30 0.765. UVA30 19269 J/m². UVB30 161.46 J/m². Conf 25. interpolat
- ed hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 54/100. TanDose30 122.202 J/m² 
+ mel. SED30 0.765. UVA30 16324.2 J/m². UVB30 136.8 J/m². Conf 25. interpola
+ ted hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T203000Z
 DTEND:20261207T210000Z
 SUMMARY:Sun 15:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 49/100. TanDose30 106.65 J/m² m
- el. SED30 0.6075. UVA30 15621.9 J/m². UVB30 112.588 J/m². Conf 28. interpo
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 46/100. TanDose30 97.524 J/m² m
+ el. SED30 0.6075. UVA30 14532.1 J/m². UVB30 101.753 J/m². Conf 28. interpo
  lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T210000Z
 DTEND:20261207T213000Z
 SUMMARY:Sun 16:00 (Abs 2/100)
 DESCRIPTION:Abs 2/100. Overall 1/100. Local 36/100. TanDose30 68.328 J/m² m
- el. SED30 0.45. UVA30 11826 J/m². UVB30 63.18 J/m². Conf 32. interpolated 
- hourly. tier C. temperature < 50F
+ el. SED30 0.45. UVA30 11791.8 J/m². UVB30 63.36 J/m². Conf 32. interpolate
+ d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T213000Z
 DTEND:20261207T220000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 1/100. Local 27/100. TanDose30 45.486 J/m² m
- el. SED30 0.2925. UVA30 8457.02 J/m². UVB30 39.1802 J/m². Conf 35. interpo
- lated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 1/100. Local 27/100. TanDose30 44.28 J/m² me
+ l. SED30 0.2925. UVA30 7964.38 J/m². UVB30 39.4535 J/m². Conf 34. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T220000Z
 DTEND:20261207T223000Z
 SUMMARY:Sun 17:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 13/100. TanDose30 18.162 J/m² m
- el. SED30 0.135. UVA30 3992.4 J/m². UVB30 12.6 J/m². Conf 38. interpolated
-  hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 13/100. TanDose30 19.8 J/m² mel
+ . SED30 0.135. UVA30 4037.4 J/m². UVB30 15.3 J/m². Conf 37. interpolated h
+ ourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261207T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261207T223000Z
 DTEND:20261207T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 41. interpolated hourly. tier
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 38. interpolated hourly. tier
   C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T0800@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T130000Z
 DTEND:20261208T133000Z
@@ -461,414 +463,414 @@ DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T133000Z
 DTEND:20261208T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 9.882 J/m² mel
- . SED30 0.03384. UVA30 1877.55 J/m². UVB30 8.32398 J/m². Conf 39. interpol
- ated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 9.342 J/m² mel
+ . SED30 0.045. UVA30 1988.88 J/m². UVB30 6.80748 J/m². Conf 40. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T140000Z
 DTEND:20261208T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 8/100. TanDose30 15.174 J/m² me
- l. SED30 0.0675. UVA30 2916 J/m². UVB30 12.6 J/m². Conf 38. interpolated h
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 14.49 J/m² mel
+ . SED30 0.09. UVA30 3182.4 J/m². UVB30 10.08 J/m². Conf 39. interpolated h
  ourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T143000Z
 DTEND:20261208T150000Z
-SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 41.94 J/m² me
- l. SED30 0.19116. UVA30 7140.25 J/m². UVB30 39.3679 J/m². Conf 38. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 09:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 28/100. TanDose30 47.79 J/m² me
+ l. SED30 0.225. UVA30 8643 J/m². UVB30 42.3587 J/m². Conf 38. interpolated
+  hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T150000Z
 DTEND:20261208T153000Z
-SUMMARY:Sun 10:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 36/100. TanDose30 69.156 J/m² m
- el. SED30 0.315. UVA30 11467.8 J/m². UVB30 66.42 J/m². Conf 37. interpolat
- ed hourly. tier C. temperature < 50F
+SUMMARY:Sun 10:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 42/100. TanDose30 83.646 J/m² m
+ el. SED30 0.36. UVA30 14722.2 J/m². UVB30 76.14 J/m². Conf 37. interpolate
+ d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T153000Z
 DTEND:20261208T160000Z
 SUMMARY:Sun 10:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 54/100. TanDose30 123.426 J/m² 
- mel. SED30 0.4725. UVA30 17589.3 J/m². UVB30 132.729 J/m². Conf 36. interp
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 59/100. TanDose30 137.52 J/m² m
+ el. SED30 0.50616. UVA30 20327.6 J/m². UVB30 144.293 J/m². Conf 36. interp
  olated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T160000Z
 DTEND:20261208T163000Z
 SUMMARY:Sun 11:00 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 68/100. TanDose30 178.686 J/m² 
- mel. SED30 0.63. UVA30 23913 J/m². UVB30 199.8 J/m². Conf 35. interpolated
-  hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 71/100. TanDose30 188.91 J/m² m
+ el. SED30 0.6525. UVA30 25414.2 J/m². UVB30 210.6 J/m². Conf 35. interpola
+ ted hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T163000Z
 DTEND:20261208T170000Z
 SUMMARY:Sun 11:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 80/100. TanDose30 231.228 J/m² 
- mel. SED30 0.75384. UVA30 28347.4 J/m². UVB30 271.385 J/m². Conf 33. inter
- polated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 81/100. TanDose30 238.536 J/m² 
+ mel. SED30 0.765. UVA30 29359.9 J/m². UVB30 279.362 J/m². Conf 33. interpo
+ lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1200@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T170000Z
 DTEND:20261208T173000Z
 SUMMARY:Sun 12:00 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 87/100. TanDose30 280.008 J/m² 
- mel. SED30 0.8775. UVA30 32092.2 J/m². UVB30 339.66 J/m². Conf 32. interpo
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 88/100. TanDose30 283.608 J/m² 
+ mel. SED30 0.8775. UVA30 32475.6 J/m². UVB30 344.16 J/m². Conf 32. interpo
  lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1230@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T173000Z
 DTEND:20261208T180000Z
-SUMMARY:Sun 12:30 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 90/100. TanDose30 298.584 J/m² 
- mel. SED30 0.9225. UVA30 33551 J/m². UVB30 365.478 J/m². Conf 36. interpol
- ated hourly. tier C. temperature < 50F
+SUMMARY:Sun 12:30 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 3/100. Local 90/100. TanDose30 309.132 J/m²
+  mel. SED30 0.93384. UVA30 34698.2 J/m². UVB30 378.59 J/m². Conf 35. inter
+ polated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1300@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T180000Z
 DTEND:20261208T183000Z
 SUMMARY:Sun 13:00 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 3/100. Local 91/100. TanDose30 311.778 J/m²
-  mel. SED30 0.9675. UVA30 34092 J/m². UVB30 386.28 J/m². Conf 39. interpol
- ated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 10/100. Overall 3/100. Local 92/100. TanDose30 329.166 J/m²
+  mel. SED30 0.99. UVA30 35982 J/m². UVB30 407.88 J/m². Conf 38. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1330@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T183000Z
 DTEND:20261208T190000Z
-SUMMARY:Sun 13:30 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 89/100. TanDose30 293.238 J/m² 
- mel. SED30 0.95634. UVA30 33890.8 J/m². UVB30 354.31 J/m². Conf 32. interp
- olated hourly. tier C. temperature < 50F
+SUMMARY:Sun 13:30 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 2/100. Local 90/100. TanDose30 308.988 J/m²
+  mel. SED30 0.97884. UVA30 35745.7 J/m². UVB30 373.153 J/m². Conf 31. inte
+ rpolated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1400@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T190000Z
 DTEND:20261208T193000Z
-SUMMARY:Sun 14:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 85/100. TanDose30 268.668 J/m² 
- mel. SED30 0.945. UVA30 32634 J/m². UVB30 316.8 J/m². Conf 24. interpolate
- d hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:00 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 88/100. TanDose30 282.672 J/m² 
+ mel. SED30 0.9675. UVA30 34439.4 J/m². UVB30 332.82 J/m². Conf 24. interpo
+ lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1430@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T193000Z
 DTEND:20261208T200000Z
 SUMMARY:Sun 14:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 77/100. TanDose30 219.96 J/m² m
- el. SED30 0.84384. UVA30 30739.6 J/m². UVB30 239.53 J/m². Conf 25. interpo
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 78/100. TanDose30 227.376 J/m² 
+ mel. SED30 0.855. UVA30 31631.6 J/m². UVB30 248.325 J/m². Conf 24. interpo
  lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1500@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T200000Z
 DTEND:20261208T203000Z
 SUMMARY:Sun 15:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 65/100. TanDose30 165.888 J/m² 
- mel. SED30 0.7425. UVA30 27766.8 J/m². UVB30 158.04 J/m². Conf 25. interpo
+DESCRIPTION:Abs 5/100. Overall 2/100. Local 66/100. TanDose30 167.256 J/m² 
+ mel. SED30 0.7425. UVA30 27856.8 J/m². UVB30 160.02 J/m². Conf 24. interpo
  lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T203000Z
 DTEND:20261208T210000Z
 SUMMARY:Sun 15:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 55/100. TanDose30 125.136 J/m² 
- mel. SED30 0.585. UVA30 22304.4 J/m². UVB30 112.501 J/m². Conf 28. interpo
- lated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 55/100. TanDose30 126.09 J/m² m
+ el. SED30 0.585. UVA30 22435.3 J/m². UVB30 113.578 J/m². Conf 27. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T210000Z
 DTEND:20261208T213000Z
 SUMMARY:Sun 16:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 42/100. TanDose30 83.178 J/m² m
- el. SED30 0.4275. UVA30 16556.4 J/m². UVB30 66.24 J/m². Conf 31. interpola
- ted hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 42/100. TanDose30 83.754 J/m² m
+ el. SED30 0.4275. UVA30 16731 J/m². UVB30 66.42 J/m². Conf 31. interpolate
+ d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T213000Z
 DTEND:20261208T220000Z
 SUMMARY:Sun 16:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 28/100. TanDose30 48.852 J/m² m
- el. SED30 0.28116. UVA30 9773.74 J/m². UVB30 38.6669 J/m². Conf 33. interp
- olated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 28/100. TanDose30 48.528 J/m² m
+ el. SED30 0.28116. UVA30 9846.25 J/m². UVB30 37.729 J/m². Conf 33. interpo
+ lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T220000Z
 DTEND:20261208T223000Z
 SUMMARY:Sun 17:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 13/100. TanDose30 19.314 J/m² m
- el. SED30 0.135. UVA30 4226.4 J/m². UVB30 13.5 J/m². Conf 35. interpolated
-  hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 13/100. TanDose30 17.982 J/m² m
+ el. SED30 0.135. UVA30 4181.4 J/m². UVB30 11.34 J/m². Conf 35. interpolate
+ d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261208T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261208T223000Z
 DTEND:20261208T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 37. interpolated hourly. tier
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 36. interpolated hourly. tier
   C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T133000Z
 DTEND:20261209T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 0 J/m² mel. SE
- D30 0.03384. UVA30 1403.37 J/m². UVB30 4.9645 J/m². Conf 36. interpolated 
+ D30 0.03384. UVA30 1402.9 J/m². UVB30 4.70242 J/m². Conf 36. interpolated 
  hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T140000Z
 DTEND:20261209T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 14.076 J/m² me
- l. SED30 0.0675. UVA30 2997 J/m². UVB30 10.26 J/m². Conf 36. interpolated 
- hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 13.77 J/m² mel
+ . SED30 0.0675. UVA30 2997 J/m². UVB30 9.72 J/m². Conf 36. interpolated ho
+ urly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T143000Z
 DTEND:20261209T150000Z
 SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 28/100. TanDose30 45.396 J/m² m
- el. SED30 0.21384. UVA30 8257.88 J/m². UVB30 39.9876 J/m². Conf 35. interp
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 28/100. TanDose30 46.134 J/m² m
+ el. SED30 0.21384. UVA30 8313.82 J/m². UVB30 41.0369 J/m². Conf 35. interp
  olated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T150000Z
 DTEND:20261209T153000Z
 SUMMARY:Sun 10:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 79.398 J/m² m
- el. SED30 0.36. UVA30 14171.4 J/m². UVB30 71.28 J/m². Conf 34. interpolate
- d hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 80.946 J/m² m
+ el. SED30 0.36. UVA30 14221.8 J/m². UVB30 73.8 J/m². Conf 35. interpolated
+  hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T153000Z
 DTEND:20261209T160000Z
 SUMMARY:Sun 10:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 59/100. TanDose30 137.502 J/m² 
- mel. SED30 0.5175. UVA30 20300.9 J/m². UVB30 144.386 J/m². Conf 33. interp
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 59/100. TanDose30 138.546 J/m² 
+ mel. SED30 0.5175. UVA30 20328.2 J/m². UVB30 146.119 J/m². Conf 33. interp
  olated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T160000Z
 DTEND:20261209T163000Z
 SUMMARY:Sun 11:00 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 72/100. TanDose30 194.328 J/m² 
- mel. SED30 0.675. UVA30 26163 J/m². UVB30 216.54 J/m². Conf 32. interpolat
- ed hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 72/100. TanDose30 194.832 J/m² 
+ mel. SED30 0.675. UVA30 26157.6 J/m². UVB30 217.44 J/m². Conf 32. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T163000Z
 DTEND:20261209T170000Z
 SUMMARY:Sun 11:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 83/100. TanDose30 249.534 J/m² 
- mel. SED30 0.79884. UVA30 30840.8 J/m². UVB30 291.634 J/m². Conf 31. inter
+DESCRIPTION:Abs 8/100. Overall 2/100. Local 83/100. TanDose30 249.588 J/m² 
+ mel. SED30 0.79884. UVA30 30838.5 J/m². UVB30 291.722 J/m². Conf 31. inter
  polated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1200@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T170000Z
 DTEND:20261209T173000Z
 SUMMARY:Sun 12:00 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 90/100. TanDose30 300.528 J/m² 
- mel. SED30 0.9225. UVA30 34745.4 J/m². UVB30 363.06 J/m². Conf 29. interpo
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 90/100. TanDose30 300.132 J/m² 
+ mel. SED30 0.9225. UVA30 34747.2 J/m². UVB30 362.34 J/m². Conf 29. interpo
  lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1230@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T173000Z
 DTEND:20261209T180000Z
 SUMMARY:Sun 12:30 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 3/100. Local 91/100. TanDose30 314.172 J/m²
-  mel. SED30 0.97884. UVA30 36856.9 J/m². UVB30 376.892 J/m². Conf 32. inte
+DESCRIPTION:Abs 10/100. Overall 3/100. Local 91/100. TanDose30 313.848 J/m²
+  mel. SED30 0.97884. UVA30 36867.8 J/m². UVB30 376.257 J/m². Conf 32. inte
  rpolated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1300@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T180000Z
 DTEND:20261209T183000Z
 SUMMARY:Sun 13:00 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 3/100. Local 92/100. TanDose30 322.11 J/m² 
- mel. SED30 1.035. UVA30 37962 J/m². UVB30 385.56 J/m². Conf 35. interpolat
- ed hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 10/100. Overall 3/100. Local 92/100. TanDose30 321.858 J/m²
+  mel. SED30 1.035. UVA30 37981.8 J/m². UVB30 385.02 J/m². Conf 35. interpo
+ lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1330@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T183000Z
 DTEND:20261209T190000Z
 SUMMARY:Sun 13:30 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 89/100. TanDose30 297.126 J/m² 
- mel. SED30 1.00134. UVA30 37070.2 J/m². UVB30 345.54 J/m². Conf 29. interp
- olated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 90/100. TanDose30 298.818 J/m² 
+ mel. SED30 1.00134. UVA30 37035.9 J/m². UVB30 348.722 J/m². Conf 29. inter
+ polated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1400@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T190000Z
 DTEND:20261209T193000Z
 SUMMARY:Sun 14:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 86/100. TanDose30 266.67 J/m² m
- el. SED30 0.9675. UVA30 35164.8 J/m². UVB30 300.78 J/m². Conf 22. interpol
- ated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 8/100. Overall 2/100. Local 86/100. TanDose30 270.27 J/m² m
+ el. SED30 0.9675. UVA30 35073 J/m². UVB30 307.62 J/m². Conf 22. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1430@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T193000Z
 DTEND:20261209T200000Z
-SUMMARY:Sun 14:30 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 76/100. TanDose30 210.978 J/m² 
- mel. SED30 0.855. UVA30 31646.3 J/m². UVB30 219.09 J/m². Conf 22. interpol
- ated hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:30 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 77/100. TanDose30 214.758 J/m² 
+ mel. SED30 0.855. UVA30 31577.9 J/m². UVB30 226.154 J/m². Conf 22. interpo
+ lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1500@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T200000Z
 DTEND:20261209T203000Z
 SUMMARY:Sun 15:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 1/100. Local 63/100. TanDose30 151.524 J/m² 
- mel. SED30 0.7425. UVA30 27333 J/m². UVB30 134.64 J/m². Conf 22. interpola
- ted hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 64/100. TanDose30 155.448 J/m² 
+ mel. SED30 0.7425. UVA30 27289.8 J/m². UVB30 141.84 J/m². Conf 22. interpo
+ lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T203000Z
 DTEND:20261209T210000Z
 SUMMARY:Sun 15:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 53/100. TanDose30 115.164 J/m² 
- mel. SED30 0.585. UVA30 22012 J/m². UVB30 96.2214 J/m². Conf 26. interpola
- ted hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 53/100. TanDose30 117.72 J/m² m
+ el. SED30 0.585. UVA30 21979.3 J/m². UVB30 100.944 J/m². Conf 26. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T210000Z
 DTEND:20261209T213000Z
 SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 77.778 J/m² m
- el. SED30 0.4275. UVA30 16434 J/m². UVB30 57.24 J/m². Conf 29. interpolate
- d hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 78.858 J/m² m
+ el. SED30 0.4275. UVA30 16387.2 J/m². UVB30 59.4 J/m². Conf 29. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T213000Z
 DTEND:20261209T220000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 1/100. Local 28/100. TanDose30 45.396 J/m² m
- el. SED30 0.28116. UVA30 9728.21 J/m². UVB30 32.7504 J/m². Conf 31. interp
- olated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 1/100. Local 28/100. TanDose30 45.342 J/m² m
+ el. SED30 0.28116. UVA30 9676.18 J/m². UVB30 32.9 J/m². Conf 31. interpola
+ ted hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T220000Z
 DTEND:20261209T223000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 8/100. TanDose30 17.496 J/m² me
- l. SED30 0.135. UVA30 4228.2 J/m². UVB30 10.26 J/m². Conf 34. interpolated
-  hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 8/100. TanDose30 16.398 J/m² me
+ l. SED30 0.135. UVA30 4195.8 J/m². UVB30 8.46 J/m². Conf 33. interpolated 
+ hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261209T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261209T223000Z
 DTEND:20261209T230000Z
@@ -879,2092 +881,2118 @@ DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T133000Z
 DTEND:20261210T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 0 J/m² mel. SE
- D30 0.03384. UVA30 1052.27 J/m². UVB30 6.05671 J/m². Conf 31. interpolated
-  hourly. tier C. temperature < 50F
+ D30 0.0225. UVA30 952.644 J/m². UVB30 5.33237 J/m². Conf 31. interpolated 
+ hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T140000Z
 DTEND:20261210T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 13.41 J/m² mel
- . SED30 0.0675. UVA30 2277 J/m². UVB30 12.6 J/m². Conf 26. interpolated ho
- urly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 11.772 J/m² me
+ l. SED30 0.045. UVA30 2019.6 J/m². UVB30 10.98 J/m². Conf 26. interpolated
+  hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T143000Z
 DTEND:20261210T150000Z
 SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 25/100. TanDose30 38.7 J/m² mel
- . SED30 0.18. UVA30 6328.89 J/m². UVB30 37.5981 J/m². Conf 26. interpolate
- d hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261210T1000@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261210T150000Z
-DTEND:20261210T153000Z
-SUMMARY:Sun 10:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 36/100. TanDose30 64.332 J/m² m
- el. SED30 0.2925. UVA30 10456.2 J/m². UVB30 62.82 J/m². Conf 26. interpola
- ted hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261210T1030@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261210T153000Z
-DTEND:20261210T160000Z
-SUMMARY:Sun 10:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 53/100. TanDose30 116.406 J/m² 
- mel. SED30 0.4275. UVA30 15097.5 J/m². UVB30 132.523 J/m². Conf 26. interp
- olated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261210T1100@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261210T160000Z
-DTEND:20261210T163000Z
-SUMMARY:Sun 11:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 67/100. TanDose30 167.508 J/m² 
- mel. SED30 0.5625. UVA30 19555.2 J/m². UVB30 201.42 J/m². Conf 26. interpo
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 23/100. TanDose30 28.062 J/m² m
+ el. SED30 0.1125. UVA30 4159.34 J/m². UVB30 29.3761 J/m². Conf 26. interpo
  lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261210T1000@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261210T150000Z
+DTEND:20261210T153000Z
+SUMMARY:Sun 10:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 27/100. TanDose30 42.786 J/m² m
+ el. SED30 0.18. UVA30 5976 J/m². UVB30 46.62 J/m². Conf 26. interpolated h
+ ourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261210T1030@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261210T153000Z
+DTEND:20261210T160000Z
+SUMMARY:Sun 10:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 37/100. TanDose30 67.41 J/m² me
+ l. SED30 0.2475. UVA30 8154.41 J/m². UVB30 79.6501 J/m². Conf 26. interpol
+ ated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261210T1100@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261210T160000Z
+DTEND:20261210T163000Z
+SUMMARY:Sun 11:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 45/100. TanDose30 90.81 J/m² me
+ l. SED30 0.315. UVA30 10112.4 J/m². UVB30 111.6 J/m². Conf 26. interpolate
+ d hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T163000Z
 DTEND:20261210T170000Z
-SUMMARY:Sun 11:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 68/100. TanDose30 173.286 J/m² 
- mel. SED30 0.5625. UVA30 18509.1 J/m². UVB30 216.848 J/m². Conf 26. interp
- olated hourly. tier C. temperature < 50F
+SUMMARY:Sun 11:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 52/100. TanDose30 114.102 J/m² 
+ mel. SED30 0.37116. UVA30 11922.4 J/m². UVB30 144.107 J/m². Conf 26. inter
+ polated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1200@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T170000Z
 DTEND:20261210T173000Z
-SUMMARY:Sun 12:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 68/100. TanDose30 172.836 J/m² 
- mel. SED30 0.5625. UVA30 16443 J/m². UVB30 226.26 J/m². Conf 26. interpola
- ted hourly. tier C. temperature < 50F
+SUMMARY:Sun 12:00 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 59/100. TanDose30 135.54 J/m² m
+ el. SED30 0.4275. UVA30 13429.8 J/m². UVB30 174.78 J/m². Conf 26. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1230@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T173000Z
 DTEND:20261210T180000Z
-SUMMARY:Sun 12:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 66/100. TanDose30 164.232 J/m² 
- mel. SED30 0.54. UVA30 15686.2 J/m². UVB30 214.697 J/m². Conf 30. interpol
+SUMMARY:Sun 12:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 53/100. TanDose30 117.144 J/m² 
+ mel. SED30 0.36. UVA30 11318.9 J/m². UVB30 152.486 J/m². Conf 30. interpol
  ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1300@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T180000Z
 DTEND:20261210T183000Z
-SUMMARY:Sun 13:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 1/100. Local 63/100. TanDose30 152.586 J/m² 
- mel. SED30 0.5175. UVA30 14470.2 J/m². UVB30 199.98 J/m². Conf 33. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 13:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 47/100. TanDose30 96.426 J/m² m
+ el. SED30 0.2925. UVA30 8854.2 J/m². UVB30 127.8 J/m². Conf 33. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1330@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T183000Z
 DTEND:20261210T190000Z
-SUMMARY:Sun 13:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 45/100. TanDose30 91.692 J/m² m
- el. SED30 0.37116. UVA30 8830.14 J/m². UVB30 119.504 J/m². Conf 30. interp
+SUMMARY:Sun 13:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 38/100. TanDose30 72.288 J/m² m
+ el. SED30 0.21384. UVA30 6767.38 J/m². UVB30 95.1807 J/m². Conf 30. interp
  olated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1400@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T190000Z
 DTEND:20261210T193000Z
-SUMMARY:Sun 14:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 23/100. TanDose30 33.102 J/m² m
- el. SED30 0.225. UVA30 3542.4 J/m². UVB30 41.4 J/m². Conf 26. interpolated
-  hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 0/100. Local 29/100. TanDose30 48.582 J/m² m
+ el. SED30 0.135. UVA30 4743 J/m². UVB30 63 J/m². Conf 26. interpolated hou
+ rly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1430@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T193000Z
 DTEND:20261210T200000Z
-SUMMARY:Sun 14:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 21/100. TanDose30 25.326 J/m² m
- el. SED30 0.19116. UVA30 3469.32 J/m². UVB30 27.9228 J/m². Conf 26. interp
- olated hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 39/100. TanDose30 75.312 J/m² m
+ el. SED30 0.28116. UVA30 9729.1 J/m². UVB30 85.938 J/m². Conf 26. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1500@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T200000Z
 DTEND:20261210T203000Z
-SUMMARY:Sun 15:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 8/100. TanDose30 17.028 J/m² me
- l. SED30 0.1575. UVA30 3295.8 J/m². UVB30 14.04 J/m². Conf 26. interpolate
- d hourly. tier C. temperature < 50F
+SUMMARY:Sun 15:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 46/100. TanDose30 92.124 J/m² m
+ el. SED30 0.4275. UVA30 12852 J/m². UVB30 100.44 J/m². Conf 26. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T203000Z
 DTEND:20261210T210000Z
-SUMMARY:Sun 15:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 12.798 J/m² me
- l. SED30 0.14616. UVA30 3150.16 J/m². UVB30 7.22759 J/m². Conf 26. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 15:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 38/100. TanDose30 71.262 J/m² m
+ el. SED30 0.37116. UVA30 11491.5 J/m². UVB30 70.0329 J/m². Conf 26. interp
+ olated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T210000Z
 DTEND:20261210T213000Z
-SUMMARY:Sun 16:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 7.344 J/m² mel
- . SED30 0.135. UVA30 2647.8 J/m². UVB30 0 J/m². Conf 26. interpolated hour
- ly. tier C. temperature < 50F
+SUMMARY:Sun 16:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 28/100. TanDose30 46.134 J/m² m
+ el. SED30 0.315. UVA30 9187.2 J/m². UVB30 36.72 J/m². Conf 26. interpolate
+ d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T213000Z
 DTEND:20261210T220000Z
-SUMMARY:Sun 16:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 10.494 J/m² me
- l. SED30 0.10134. UVA30 2887.56 J/m². UVB30 4.41248 J/m². Conf 26. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 16:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 24/100. TanDose30 34.128 J/m² m
+ el. SED30 0.225. UVA30 7463.79 J/m². UVB30 23.8759 J/m². Conf 26. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T220000Z
 DTEND:20261210T223000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 9.324 J/m² mel
- . SED30 0.0675. UVA30 1794.6 J/m². UVB30 7.74 J/m². Conf 26. interpolated 
- hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 8/100. TanDose30 15.552 J/m² me
+ l. SED30 0.135. UVA30 3963.6 J/m². UVB30 8.1 J/m². Conf 27. interpolated h
+ ourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261210T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261210T223000Z
 DTEND:20261210T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.03384. UVA30 0 J/m². UVB30 0 J/m². Conf 26. interpolated hourly. tie
- r C. temperature < 50F
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 27. interpolated hourly. tier
+  C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T133000Z
 DTEND:20261211T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 0 J/m² mel. SE
- D30 0.03384. UVA30 1140.54 J/m². UVB30 3.04264 J/m². Conf 25. interpolated
+ D30 0.03384. UVA30 1164.89 J/m². UVB30 3.32426 J/m². Conf 26. interpolated
   hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T140000Z
 DTEND:20261211T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 10.818 J/m² me
- l. SED30 0.0675. UVA30 2586.6 J/m². UVB30 6.48 J/m². Conf 25. interpolated
-  hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 11.16 J/m² mel
+ . SED30 0.0675. UVA30 2597.4 J/m². UVB30 7.02 J/m². Conf 26. interpolated 
+ hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T143000Z
 DTEND:20261211T150000Z
 SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 27/100. TanDose30 41.058 J/m² m
- el. SED30 0.21384. UVA30 7475.28 J/m². UVB30 36.1477 J/m². Conf 25. interp
- olated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 27/100. TanDose30 42.354 J/m² m
+ el. SED30 0.225. UVA30 7760.5 J/m². UVB30 37.0282 J/m². Conf 25. interpola
+ ted hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T150000Z
 DTEND:20261211T153000Z
 SUMMARY:Sun 10:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 73.584 J/m² m
- el. SED30 0.36. UVA30 12916.8 J/m². UVB30 67.14 J/m². Conf 25. interpolate
- d hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 76.23 J/m² me
+ l. SED30 0.3825. UVA30 13577.4 J/m². UVB30 68.58 J/m². Conf 25. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T153000Z
 DTEND:20261211T160000Z
 SUMMARY:Sun 10:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 58/100. TanDose30 133.686 J/m² 
- mel. SED30 0.50616. UVA30 18827.3 J/m². UVB30 144.869 J/m². Conf 26. inter
- polated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 60/100. TanDose30 137.844 J/m² 
+ mel. SED30 0.54. UVA30 19730.2 J/m². UVB30 147.814 J/m². Conf 25. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T160000Z
 DTEND:20261211T163000Z
 SUMMARY:Sun 11:00 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 72/100. TanDose30 191.556 J/m² 
- mel. SED30 0.6525. UVA30 24287.4 J/m². UVB30 220.86 J/m². Conf 26. interpo
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 74/100. TanDose30 198.198 J/m² 
+ mel. SED30 0.6975. UVA30 25624.8 J/m². UVB30 226.08 J/m². Conf 25. interpo
  lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T163000Z
 DTEND:20261211T170000Z
-SUMMARY:Sun 11:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 82/100. TanDose30 237.384 J/m² 
- mel. SED30 0.7425. UVA30 27779.1 J/m². UVB30 285.139 J/m². Conf 26. interp
- olated hourly. tier C. temperature < 50F
+SUMMARY:Sun 11:30 (Abs 8/100)
+DESCRIPTION:Abs 8/100. Overall 2/100. Local 85/100. TanDose30 255.942 J/m² 
+ mel. SED30 0.79884. UVA30 29969.4 J/m². UVB30 307.324 J/m². Conf 25. inter
+ polated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1200@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T170000Z
 DTEND:20261211T173000Z
-SUMMARY:Sun 12:00 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 88/100. TanDose30 278.622 J/m² 
- mel. SED30 0.8325. UVA30 30459.6 J/m². UVB30 345.24 J/m². Conf 27. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 12:00 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 2/100. Local 91/100. TanDose30 309.186 J/m²
+  mel. SED30 0.9. UVA30 33519.6 J/m². UVB30 384.48 J/m². Conf 25. interpola
+ ted hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1230@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T173000Z
 DTEND:20261211T180000Z
-SUMMARY:Sun 12:30 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 89/100. TanDose30 287.622 J/m² 
- mel. SED30 0.855. UVA30 31666.8 J/m². UVB30 355.284 J/m². Conf 30. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 12:30 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 3/100. Local 93/100. TanDose30 327.402 J/m²
+  mel. SED30 0.93384. UVA30 35210.5 J/m². UVB30 408.548 J/m². Conf 29. inte
+ rpolated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1300@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T180000Z
 DTEND:20261211T183000Z
-SUMMARY:Sun 13:00 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 89/100. TanDose30 291.384 J/m² 
- mel. SED30 0.8775. UVA30 31991.4 J/m². UVB30 360.36 J/m². Conf 33. interpo
+SUMMARY:Sun 13:00 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 3/100. Local 94/100. TanDose30 339.75 J/m² 
+ mel. SED30 0.9675. UVA30 35929.8 J/m². UVB30 426.96 J/m². Conf 32. interpo
  lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1330@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T183000Z
 DTEND:20261211T190000Z
-SUMMARY:Sun 13:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 85/100. TanDose30 254.772 J/m² 
- mel. SED30 0.84384. UVA30 29418.7 J/m². UVB30 307.973 J/m². Conf 29. inter
+SUMMARY:Sun 13:30 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 91/100. TanDose30 303.984 J/m² 
+ mel. SED30 0.93384. UVA30 34254.5 J/m². UVB30 371.612 J/m². Conf 29. inter
  polated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1400@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T190000Z
 DTEND:20261211T193000Z
-SUMMARY:Sun 14:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 78/100. TanDose30 214.668 J/m² 
- mel. SED30 0.81. UVA30 26231.4 J/m². UVB30 252.36 J/m². Conf 25. interpola
- ted hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:00 (Abs 8/100)
+DESCRIPTION:Abs 8/100. Overall 2/100. Local 86/100. TanDose30 262.998 J/m² 
+ mel. SED30 0.9. UVA30 31685.4 J/m². UVB30 311.4 J/m². Conf 26. interpolate
+ d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1430@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T193000Z
 DTEND:20261211T200000Z
-SUMMARY:Sun 14:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 68/100. TanDose30 171.756 J/m² 
- mel. SED30 0.73116. UVA30 23267.4 J/m². UVB30 190.68 J/m². Conf 25. interp
- olated hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:30 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 76/100. TanDose30 207.018 J/m² 
+ mel. SED30 0.81. UVA30 28544.7 J/m². UVB30 227.336 J/m². Conf 26. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1500@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T200000Z
 DTEND:20261211T203000Z
-SUMMARY:Sun 15:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 56/100. TanDose30 125.586 J/m² 
- mel. SED30 0.6525. UVA30 19661.4 J/m². UVB30 126.36 J/m². Conf 25. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 15:00 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 63/100. TanDose30 147.42 J/m² m
+ el. SED30 0.72. UVA30 24685.2 J/m². UVB30 140.4 J/m². Conf 26. interpolate
+ d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T203000Z
 DTEND:20261211T210000Z
-SUMMARY:Sun 15:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 46/100. TanDose30 94.536 J/m² m
- el. SED30 0.54. UVA30 16192.5 J/m². UVB30 88.2313 J/m². Conf 25. interpola
- ted hourly. tier C. temperature < 50F
+SUMMARY:Sun 15:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 53/100. TanDose30 111.708 J/m² 
+ mel. SED30 0.585. UVA30 19965.1 J/m². UVB30 100.177 J/m². Conf 26. interpo
+ lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T210000Z
 DTEND:20261211T213000Z
 SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 34/100. TanDose30 61.38 J/m² me
- l. SED30 0.4275. UVA30 12240 J/m². UVB30 48.78 J/m². Conf 25. interpolated
-  hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 74.772 J/m² m
+ el. SED30 0.45. UVA30 14952.6 J/m². UVB30 59.22 J/m². Conf 26. interpolate
+ d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T213000Z
 DTEND:20261211T220000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 37.332 J/m² m
- el. SED30 0.28116. UVA30 8009.69 J/m². UVB30 26.8748 J/m². Conf 25. interp
- olated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 27/100. TanDose30 43.146 J/m² m
+ el. SED30 0.2925. UVA30 8831.71 J/m². UVB30 33.173 J/m². Conf 26. interpol
+ ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T220000Z
 DTEND:20261211T223000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 13.428 J/m² me
- l. SED30 0.135. UVA30 3821.4 J/m². UVB30 5.04 J/m². Conf 25. interpolated 
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 8/100. TanDose30 16.146 J/m² me
+ l. SED30 0.135. UVA30 3920.4 J/m². UVB30 9.36 J/m². Conf 26. interpolated 
  hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261211T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261211T223000Z
 DTEND:20261211T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 26. interpolated hourly. tier
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 25. interpolated hourly. tier
   C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T133000Z
 DTEND:20261212T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 0 J/m² mel. SE
- D30 0.03384. UVA30 1146.28 J/m². UVB30 5.3232 J/m². Conf 25. interpolated 
- hourly. tier C. temperature < 50F
+ D30 0.03384. UVA30 1172.69 J/m². UVB30 5.65792 J/m². Conf 25. interpolated
+  hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T140000Z
 DTEND:20261212T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 13.59 J/m² mel
- . SED30 0.0675. UVA30 2601 J/m². UVB30 11.34 J/m². Conf 25. interpolated h
- ourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 14.166 J/m² me
+ l. SED30 0.0675. UVA30 2664 J/m². UVB30 12.06 J/m². Conf 25. interpolated 
+ hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T143000Z
 DTEND:20261212T150000Z
 SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 28/100. TanDose30 43.902 J/m² m
- el. SED30 0.225. UVA30 7298.76 J/m². UVB30 42.0827 J/m². Conf 25. interpol
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 28/100. TanDose30 43.974 J/m² m
+ el. SED30 0.225. UVA30 7549.57 J/m². UVB30 40.9707 J/m². Conf 25. interpol
  ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T150000Z
 DTEND:20261212T153000Z
 SUMMARY:Sun 10:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 77.112 J/m² m
- el. SED30 0.3825. UVA30 12654 J/m². UVB30 74.7 J/m². Conf 24. interpolated
-  hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 76.878 J/m² m
+ el. SED30 0.3825. UVA30 13158 J/m². UVB30 71.82 J/m². Conf 24. interpolate
+ d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T153000Z
 DTEND:20261212T160000Z
 SUMMARY:Sun 10:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 60/100. TanDose30 139.302 J/m² 
- mel. SED30 0.52884. UVA30 19068.2 J/m². UVB30 153.654 J/m². Conf 24. inter
- polated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 60/100. TanDose30 139.932 J/m² 
+ mel. SED30 0.54. UVA30 19640 J/m². UVB30 151.976 J/m². Conf 24. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T160000Z
 DTEND:20261212T163000Z
 SUMMARY:Sun 11:00 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 75/100. TanDose30 200.754 J/m² 
- mel. SED30 0.675. UVA30 25336.8 J/m². UVB30 232.02 J/m². Conf 24. interpol
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 76/100. TanDose30 201.924 J/m² 
+ mel. SED30 0.6975. UVA30 25907.4 J/m². UVB30 231.3 J/m². Conf 24. interpol
  ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T163000Z
 DTEND:20261212T170000Z
 SUMMARY:Sun 11:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 85/100. TanDose30 255.492 J/m² 
- mel. SED30 0.77616. UVA30 29496 J/m². UVB30 308.844 J/m². Conf 24. interpo
- lated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 8/100. Overall 2/100. Local 86/100. TanDose30 257.472 J/m² 
+ mel. SED30 0.79884. UVA30 30201.6 J/m². UVB30 308.896 J/m². Conf 24. inter
+ polated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1200@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T170000Z
 DTEND:20261212T173000Z
 SUMMARY:Sun 12:00 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 2/100. Local 91/100. TanDose30 305.784 J/m²
-  mel. SED30 0.8775. UVA30 32880.6 J/m². UVB30 381.6 J/m². Conf 24. interpo
- lated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 10/100. Overall 2/100. Local 92/100. TanDose30 308.61 J/m² 
+ mel. SED30 0.9. UVA30 33717.6 J/m². UVB30 382.5 J/m². Conf 24. interpolate
+ d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1230@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T173000Z
 DTEND:20261212T180000Z
 SUMMARY:Sun 12:30 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 3/100. Local 93/100. TanDose30 325.908 J/m²
-  mel. SED30 0.91116. UVA30 34690.4 J/m². UVB30 408.463 J/m². Conf 28. inte
- rpolated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 10/100. Overall 18/100. Local 94/100. TanDose30 332.892 J/m
+ ² mel. SED30 0.93384. UVA30 35976.8 J/m². UVB30 414.523 J/m². Conf 27. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1300@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T180000Z
 DTEND:20261212T183000Z
-SUMMARY:Sun 13:00 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 18/100. Local 94/100. TanDose30 340.182 J/m
- ² mel. SED30 0.945. UVA30 35541 J/m². UVB30 429.66 J/m². Conf 32. interpol
- ated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261212T1330@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261212T183000Z
-DTEND:20261212T190000Z
-SUMMARY:Sun 13:30 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 16/100. Local 91/100. TanDose30 303.48 J/m² 
- mel. SED30 0.91116. UVA30 34068.6 J/m². UVB30 371.653 J/m². Conf 28. inter
+SUMMARY:Sun 13:00 (Abs 11/100)
+DESCRIPTION:Abs 11/100. Overall 19/100. Local 96/100. TanDose30 351.198 J/m
+ ² mel. SED30 0.9675. UVA30 37245.6 J/m². UVB30 440.82 J/m². Conf 30. inter
  polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261212T1330@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261212T183000Z
+DTEND:20261212T190000Z
+SUMMARY:Sun 13:30 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 17/100. Local 93/100. TanDose30 322.236 J/m
+ ² mel. SED30 0.93384. UVA30 36112.2 J/m². UVB30 394.899 J/m². Conf 27. int
+ erpolated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1400@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T190000Z
 DTEND:20261212T193000Z
-SUMMARY:Sun 14:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 14/100. Local 86/100. TanDose30 261.504 J/m²
-  mel. SED30 0.8775. UVA30 31692.6 J/m². UVB30 308.7 J/m². Conf 25. interpo
- lated hourly. tier C. cold
+SUMMARY:Sun 14:00 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 15/100. Local 90/100. TanDose30 287.352 J/m²
+  mel. SED30 0.9. UVA30 33969.6 J/m². UVB30 343.44 J/m². Conf 23. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1430@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T193000Z
 DTEND:20261212T200000Z
-SUMMARY:Sun 14:30 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 12/100. Local 76/100. TanDose30 205.992 J/m²
-  mel. SED30 0.79884. UVA30 28003.5 J/m². UVB30 228.192 J/m². Conf 25. inte
- rpolated hourly. tier C. cold
+SUMMARY:Sun 14:30 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 13/100. Local 80/100. TanDose30 224.406 J/m²
+  mel. SED30 0.81. UVA30 30650 J/m². UVB30 247.887 J/m². Conf 23. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1500@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T200000Z
 DTEND:20261212T203000Z
 SUMMARY:Sun 15:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 9/100. Local 63/100. TanDose30 147.258 J/m² 
- mel. SED30 0.72. UVA30 23677.2 J/m². UVB30 145.08 J/m². Conf 24. interpola
+DESCRIPTION:Abs 5/100. Overall 10/100. Local 65/100. TanDose30 157.59 J/m² 
+ mel. SED30 0.72. UVA30 26562.6 J/m². UVB30 149.22 J/m². Conf 23. interpola
  ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T203000Z
 DTEND:20261212T210000Z
-SUMMARY:Sun 15:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 7/100. Local 52/100. TanDose30 109.17 J/m² m
- el. SED30 0.585. UVA30 18742.5 J/m². UVB30 101.686 J/m². Conf 24. interpol
- ated hourly. tier C. cold
+SUMMARY:Sun 15:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 8/100. Local 55/100. TanDose30 118.098 J/m² 
+ mel. SED30 0.585. UVA30 21369.1 J/m². UVB30 104.618 J/m². Conf 24. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T210000Z
 DTEND:20261212T213000Z
 SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 5/100. Local 39/100. TanDose30 70.56 J/m² me
- l. SED30 0.45. UVA30 13685.4 J/m². UVB30 57.96 J/m². Conf 24. interpolated
-  hourly. tier C. cold
+DESCRIPTION:Abs 2/100. Overall 5/100. Local 41/100. TanDose30 77.58 J/m² me
+ l. SED30 0.45. UVA30 15924.6 J/m². UVB30 59.4 J/m². Conf 24. interpolated 
+ hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T213000Z
 DTEND:20261212T220000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 39.87 J/m² me
- l. SED30 0.2925. UVA30 7752.25 J/m². UVB30 32.6774 J/m². Conf 24. interpol
- ated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 4/100. Local 28/100. TanDose30 43.632 J/m² m
+ el. SED30 0.2925. UVA30 9198.8 J/m². UVB30 32.2321 J/m². Conf 24. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T220000Z
 DTEND:20261212T223000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 9/100. TanDose30 15.012 J/m² me
- l. SED30 0.135. UVA30 3297.6 J/m². UVB30 10.44 J/m². Conf 24. interpolated
-  hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 1/100. Local 9/100. TanDose30 15.534 J/m² me
+ l. SED30 0.135. UVA30 4032 J/m². UVB30 7.74 J/m². Conf 25. interpolated ho
+ urly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261212T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261212T223000Z
 DTEND:20261212T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
-  C. temperature < 50F
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 24. interpolated hourly. tier
+  C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T133000Z
 DTEND:20261213T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 0 J/m² mel. SE
- D30 0.0225. UVA30 771.485 J/m². UVB30 3.91616 J/m². Conf 23. interpolated 
- hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
+ D30 0.01134. UVA30 540 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. t
+ ier C. heavy precipitation in interval/code\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T140000Z
 DTEND:20261213T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 9.432 J/m² mel
- . SED30 0.045. UVA30 1724.4 J/m². UVB30 8.28 J/m². Conf 23. interpolated h
- ourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 2.988 J/m² mel
+ . SED30 0.0225. UVA30 1080 J/m². UVB30 0 J/m². Conf 23. interpolated hourl
+ y. tier C. heavy precipitation in interval/code\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T143000Z
 DTEND:20261213T150000Z
-SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 18/100. TanDose30 24.138 J/m² m
- el. SED30 0.135. UVA30 3830.12 J/m². UVB30 24.0168 J/m². Conf 23. interpol
- ated hourly. tier C. temperature < 50F
+SUMMARY:Sun 09:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 10.998 J/m² me
+ l. SED30 0.045. UVA30 2271.06 J/m². UVB30 8.36662 J/m². Conf 23. interpola
+ ted hourly. tier C. heavy precipitation in interval/code\; temperature < 5
+ 0F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T150000Z
 DTEND:20261213T153000Z
 SUMMARY:Sun 10:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 27/100. TanDose30 40.428 J/m² m
- el. SED30 0.225. UVA30 6292.8 J/m². UVB30 40.86 J/m². Conf 23. interpolate
- d hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 14/100. TanDose30 20.16 J/m² me
+ l. SED30 0.0675. UVA30 3763.8 J/m². UVB30 17.28 J/m². Conf 23. interpolate
+ d hourly. tier C. heavy precipitation in interval/code\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T153000Z
 DTEND:20261213T160000Z
-SUMMARY:Sun 10:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 38/100. TanDose30 69.318 J/m² m
- el. SED30 0.30384. UVA30 8821.25 J/m². UVB30 79.7446 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
+SUMMARY:Sun 10:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 24/100. TanDose30 37.08 J/m² me
+ l. SED30 0.1125. UVA30 4438.91 J/m². UVB30 44.0489 J/m². Conf 23. interpol
+ ated hourly. tier C. heavy precipitation in interval/code\; temperature < 
+ 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T160000Z
 DTEND:20261213T163000Z
-SUMMARY:Sun 11:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 48/100. TanDose30 96.696 J/m² m
- el. SED30 0.3825. UVA30 11070 J/m². UVB30 117.36 J/m². Conf 23. interpolat
+SUMMARY:Sun 11:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 32/100. TanDose30 54.522 J/m² m
+ el. SED30 0.1575. UVA30 5207.4 J/m². UVB30 71.28 J/m². Conf 23. interpolat
  ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T163000Z
 DTEND:20261213T170000Z
-SUMMARY:Sun 11:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 57/100. TanDose30 125.784 J/m² 
- mel. SED30 0.45. UVA30 12865.3 J/m². UVB30 160.226 J/m². Conf 23. interpol
- ated hourly. tier C. temperature < 50F
+SUMMARY:Sun 11:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 35/100. TanDose30 62.91 J/m² me
+ l. SED30 0.18. UVA30 5672.72 J/m². UVB30 83.8944 J/m². Conf 23. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T1200@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T170000Z
 DTEND:20261213T173000Z
-SUMMARY:Sun 12:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 1/100. Local 64/100. TanDose30 153 J/m² mel.
-  SED30 0.5175. UVA30 14364 J/m². UVB30 201.24 J/m². Conf 23. interpolated 
- hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261213T1230@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261213T173000Z
-DTEND:20261213T180000Z
-SUMMARY:Sun 12:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 67/100. TanDose30 164.214 J/m² 
- mel. SED30 0.5625. UVA30 15630.6 J/m². UVB30 214.929 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261213T1300@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261213T180000Z
-DTEND:20261213T183000Z
-SUMMARY:Sun 13:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 69/100. TanDose30 172.638 J/m² 
- mel. SED30 0.6075. UVA30 16477.2 J/m². UVB30 225.72 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261213T1330@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261213T183000Z
-DTEND:20261213T190000Z
-SUMMARY:Sun 13:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 68/100. TanDose30 168.57 J/m² m
- el. SED30 0.6075. UVA30 17425.1 J/m². UVB30 213.837 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261213T1400@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261213T190000Z
-DTEND:20261213T193000Z
-SUMMARY:Sun 14:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 1/100. Local 66/100. TanDose30 160.704 J/m² 
- mel. SED30 0.6075. UVA30 17760.6 J/m². UVB30 198.18 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261213T1430@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261213T193000Z
-DTEND:20261213T200000Z
-SUMMARY:Sun 14:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 59/100. TanDose30 133.38 J/m² m
- el. SED30 0.57384. UVA30 16489.2 J/m². UVB30 155.856 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261213T1500@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261213T200000Z
-DTEND:20261213T203000Z
-SUMMARY:Sun 15:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 50/100. TanDose30 102.6 J/m² me
- l. SED30 0.54. UVA30 14583.6 J/m². UVB30 110.52 J/m². Conf 23. interpolate
+SUMMARY:Sun 12:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 39/100. TanDose30 70.254 J/m² m
+ el. SED30 0.2025. UVA30 5988.6 J/m². UVB30 95.4 J/m². Conf 23. interpolate
  d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261213T1230@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261213T173000Z
+DTEND:20261213T180000Z
+SUMMARY:Sun 12:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 72.666 J/m² m
+ el. SED30 0.2025. UVA30 6151.62 J/m². UVB30 98.8878 J/m². Conf 23. interpo
+ lated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261213T1300@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261213T180000Z
+DTEND:20261213T183000Z
+SUMMARY:Sun 13:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 73.818 J/m² m
+ el. SED30 0.2025. UVA30 6141.6 J/m². UVB30 100.98 J/m². Conf 23. interpola
+ ted hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261213T1330@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261213T183000Z
+DTEND:20261213T190000Z
+SUMMARY:Sun 13:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 36/100. TanDose30 63.216 J/m² m
+ el. SED30 0.19116. UVA30 5515.37 J/m². UVB30 85.2127 J/m². Conf 23. interp
+ olated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261213T1400@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261213T190000Z
+DTEND:20261213T193000Z
+SUMMARY:Sun 14:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 0/100. Local 31/100. TanDose30 51.984 J/m² m
+ el. SED30 0.18. UVA30 4800.6 J/m². UVB30 68.76 J/m². Conf 23. interpolated
+  hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261213T1430@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261213T193000Z
+DTEND:20261213T200000Z
+SUMMARY:Sun 14:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 27/100. TanDose30 42.84 J/m² me
+ l. SED30 0.18. UVA30 4593.44 J/m². UVB30 53.5417 J/m². Conf 23. interpolat
+ ed hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261213T1500@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261213T200000Z
+DTEND:20261213T203000Z
+SUMMARY:Sun 15:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 24/100. TanDose30 32.994 J/m² m
+ el. SED30 0.18. UVA30 4266 J/m². UVB30 37.62 J/m². Conf 23. interpolated h
+ ourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T203000Z
 DTEND:20261213T210000Z
-SUMMARY:Sun 15:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 76.338 J/m² m
- el. SED30 0.46116. UVA30 12392.6 J/m². UVB30 74.6217 J/m². Conf 23. interp
+SUMMARY:Sun 15:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 14/100. TanDose30 20.142 J/m² m
+ el. SED30 0.16884. UVA30 3420.57 J/m². UVB30 18.9568 J/m². Conf 23. interp
  olated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T210000Z
 DTEND:20261213T213000Z
-SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 29/100. TanDose30 47.646 J/m² m
- el. SED30 0.3825. UVA30 9658.8 J/m². UVB30 37.08 J/m². Conf 23. interpolat
- ed hourly. tier C. temperature < 50F
+SUMMARY:Sun 16:00 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 6.858 J/m² mel
+ . SED30 0.1575. UVA30 2469.6 J/m². UVB30 0 J/m². Conf 23. interpolated hou
+ rly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T213000Z
 DTEND:20261213T220000Z
-SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 23/100. TanDose30 29.862 J/m² m
- el. SED30 0.25884. UVA30 6221.74 J/m². UVB30 22.4101 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
+SUMMARY:Sun 16:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 4.806 J/m² mel
+ . SED30 0.1125. UVA30 1731.4 J/m². UVB30 0 J/m². Conf 23. interpolated hou
+ rly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T220000Z
 DTEND:20261213T223000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 12.078 J/m² me
- l. SED30 0.135. UVA30 2784.6 J/m². UVB30 7.74 J/m². Conf 23. interpolated 
- hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 2.592 J/m² mel
+ . SED30 0.0675. UVA30 936 J/m². UVB30 0 J/m². Conf 23. interpolated hourly
+ . tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261213T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261213T223000Z
 DTEND:20261213T230000Z
-SUMMARY:Sun 17:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
-  C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T0830@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T133000Z
-DTEND:20261214T140000Z
-SUMMARY:Sun 08:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 0 J/m² mel. SE
- D30 0.03384. UVA30 943.815 J/m². UVB30 3.95212 J/m². Conf 25. interpolated
-  hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T0900@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T140000Z
-DTEND:20261214T143000Z
-SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 11.106 J/m² me
- l. SED30 0.0675. UVA30 2255.4 J/m². UVB30 8.64 J/m². Conf 24. interpolated
-  hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T0930@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T143000Z
-DTEND:20261214T150000Z
-SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 40.284 J/m² m
- el. SED30 0.21384. UVA30 6937.99 J/m². UVB30 37.4306 J/m². Conf 24. interp
- olated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1000@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T150000Z
-DTEND:20261214T153000Z
-SUMMARY:Sun 10:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 72.378 J/m² m
- el. SED30 0.36. UVA30 12303 J/m². UVB30 68.04 J/m². Conf 24. interpolated 
- hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1030@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T153000Z
-DTEND:20261214T160000Z
-SUMMARY:Sun 10:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 59/100. TanDose30 131.67 J/m² m
- el. SED30 0.5175. UVA30 18330.7 J/m². UVB30 143.722 J/m². Conf 24. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1100@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T160000Z
-DTEND:20261214T163000Z
-SUMMARY:Sun 11:00 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 74/100. TanDose30 189.594 J/m² 
- mel. SED30 0.675. UVA30 24087.6 J/m². UVB30 218.34 J/m². Conf 24. interpol
- ated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1130@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T163000Z
-DTEND:20261214T170000Z
-SUMMARY:Sun 11:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 83/100. TanDose30 239.886 J/m² 
- mel. SED30 0.765. UVA30 28306.1 J/m². UVB30 286.97 J/m². Conf 25. interpol
- ated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1200@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T170000Z
-DTEND:20261214T173000Z
-SUMMARY:Sun 12:00 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 90/100. TanDose30 286.074 J/m² 
- mel. SED30 0.855. UVA30 31797 J/m². UVB30 351.9 J/m². Conf 25. interpolate
- d hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1230@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T173000Z
-DTEND:20261214T180000Z
-SUMMARY:Sun 12:30 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 2/100. Local 92/100. TanDose30 306.738 J/m²
-  mel. SED30 0.9. UVA30 33845.1 J/m². UVB30 378.544 J/m². Conf 25. interpol
- ated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1300@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T180000Z
-DTEND:20261214T183000Z
-SUMMARY:Sun 13:00 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 3/100. Local 94/100. TanDose30 321.876 J/m²
-  mel. SED30 0.945. UVA30 34961.4 J/m². UVB30 399.96 J/m². Conf 25. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1330@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T183000Z
-DTEND:20261214T190000Z
-SUMMARY:Sun 13:30 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 92/100. TanDose30 301.986 J/m² 
- mel. SED30 0.91116. UVA30 34764.4 J/m². UVB30 365.55 J/m². Conf 25. interp
- olated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1400@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T190000Z
-DTEND:20261214T193000Z
-SUMMARY:Sun 14:00 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 89/100. TanDose30 276.084 J/m² 
- mel. SED30 0.8775. UVA30 33521.4 J/m². UVB30 325.62 J/m². Conf 25. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1430@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T193000Z
-DTEND:20261214T200000Z
-SUMMARY:Sun 14:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 78/100. TanDose30 214.182 J/m² 
- mel. SED30 0.7875. UVA30 30074.7 J/m². UVB30 232.538 J/m². Conf 25. interp
- olated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1500@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T200000Z
-DTEND:20261214T203000Z
-SUMMARY:Sun 15:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 1/100. Local 64/100. TanDose30 148.662 J/m² 
- mel. SED30 0.6975. UVA30 25896.6 J/m². UVB30 136.62 J/m². Conf 24. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1530@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T203000Z
-DTEND:20261214T210000Z
-SUMMARY:Sun 15:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 52/100. TanDose30 110.898 J/m² 
- mel. SED30 0.57384. UVA30 20482.5 J/m². UVB30 96.1936 J/m². Conf 25. inter
- polated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1600@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T210000Z
-DTEND:20261214T213000Z
-SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 72.594 J/m² m
- el. SED30 0.45. UVA30 14929.2 J/m². UVB30 55.44 J/m². Conf 25. interpolate
- d hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1630@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T213000Z
-DTEND:20261214T220000Z
-SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 39.672 J/m² m
- el. SED30 0.2925. UVA30 8303.31 J/m². UVB30 29.594 J/m². Conf 25. interpol
- ated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1700@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T220000Z
-DTEND:20261214T223000Z
-SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 13.446 J/m² me
- l. SED30 0.135. UVA30 3457.8 J/m². UVB30 6.84 J/m². Conf 24. interpolated 
- hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261214T1730@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261214T223000Z
-DTEND:20261214T230000Z
-SUMMARY:Sun 17:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 24. interpolated hourly. tier
-  C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T0830@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T133000Z
-DTEND:20261215T140000Z
-SUMMARY:Sun 08:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.01134. UVA30 772.2 J/m². UVB30 0 J/m². Conf 23. interpolated hourly.
-  tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T0900@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T140000Z
-DTEND:20261215T143000Z
-SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 4.284 J/m² mel
- . SED30 0.0225. UVA30 1544.4 J/m². UVB30 0 J/m². Conf 23. interpolated hou
- rly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T0930@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T143000Z
-DTEND:20261215T150000Z
-SUMMARY:Sun 09:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 9/100. TanDose30 15.804 J/m² me
- l. SED30 0.07866. UVA30 2581.82 J/m². UVB30 15.3614 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1000@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T150000Z
-DTEND:20261215T153000Z
-SUMMARY:Sun 10:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 23/100. TanDose30 29.034 J/m² m
- el. SED30 0.135. UVA30 4008.6 J/m². UVB30 31.86 J/m². Conf 23. interpolate
- d hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1030@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T153000Z
-DTEND:20261215T160000Z
-SUMMARY:Sun 10:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 0/100. Local 31/100. TanDose30 51.264 J/m² m
- el. SED30 0.2025. UVA30 5758.42 J/m². UVB30 62.7546 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1100@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T160000Z
-DTEND:20261215T163000Z
-SUMMARY:Sun 11:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 75.366 J/m² m
- el. SED30 0.27. UVA30 7831.8 J/m². UVB30 95.4 J/m². Conf 23. interpolated 
- hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1130@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T163000Z
-DTEND:20261215T170000Z
-SUMMARY:Sun 11:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 48/100. TanDose30 93.924 J/m² m
- el. SED30 0.30384. UVA30 9532.22 J/m². UVB30 120.024 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1200@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T170000Z
-DTEND:20261215T173000Z
-SUMMARY:Sun 12:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 53/100. TanDose30 111.132 J/m² 
- mel. SED30 0.3375. UVA30 11016 J/m². UVB30 143.28 J/m². Conf 23. interpola
- ted hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1230@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T173000Z
-DTEND:20261215T180000Z
-SUMMARY:Sun 12:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 54/100. TanDose30 115.164 J/m² 
- mel. SED30 0.34884. UVA30 11603.3 J/m². UVB30 147.551 J/m². Conf 23. inter
- polated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1300@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T180000Z
-DTEND:20261215T183000Z
-SUMMARY:Sun 13:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 54/100. TanDose30 117.126 J/m² 
- mel. SED30 0.36. UVA30 11867.4 J/m². UVB30 149.76 J/m². Conf 23. interpola
- ted hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1330@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T183000Z
-DTEND:20261215T190000Z
-SUMMARY:Sun 13:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 52/100. TanDose30 105.768 J/m² 
- mel. SED30 0.3375. UVA30 10958.9 J/m². UVB30 134.021 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1400@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T190000Z
-DTEND:20261215T193000Z
-SUMMARY:Sun 14:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 48/100. TanDose30 92.898 J/m² m
- el. SED30 0.315. UVA30 9811.8 J/m². UVB30 116.82 J/m². Conf 23. interpolat
- ed hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1430@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T193000Z
-DTEND:20261215T200000Z
-SUMMARY:Sun 14:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 75.132 J/m² m
- el. SED30 0.2925. UVA30 8752.47 J/m². UVB30 90.4321 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1500@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T200000Z
-DTEND:20261215T203000Z
-SUMMARY:Sun 15:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 33/100. TanDose30 56.214 J/m² m
- el. SED30 0.27. UVA30 7491.6 J/m². UVB30 63 J/m². Conf 23. interpolated ho
- urly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1530@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T203000Z
-DTEND:20261215T210000Z
-SUMMARY:Sun 15:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 38.916 J/m² m
- el. SED30 0.225. UVA30 5829.57 J/m². UVB30 40.4429 J/m². Conf 23. interpol
- ated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1600@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T210000Z
-DTEND:20261215T213000Z
-SUMMARY:Sun 16:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 18/100. TanDose30 21.276 J/m² m
- el. SED30 0.18. UVA30 4096.8 J/m². UVB30 17.64 J/m². Conf 23. interpolated
-  hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1630@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T213000Z
-DTEND:20261215T220000Z
-SUMMARY:Sun 16:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 12.078 J/m² me
- l. SED30 0.12384. UVA30 2445.04 J/m². UVB30 9.42081 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1700@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T220000Z
-DTEND:20261215T223000Z
-SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 4.086 J/m² mel
- . SED30 0.0675. UVA30 1108.8 J/m². UVB30 1.8 J/m². Conf 23. interpolated h
- ourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261215T1730@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261215T223000Z
-DTEND:20261215T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
  D30 0.03384. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tie
  r C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T0830@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T133000Z
+DTEND:20261214T140000Z
+SUMMARY:Sun 08:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 0 J/m² mel. SE
+ D30 0.0225. UVA30 705.007 J/m². UVB30 3.26557 J/m². Conf 23. interpolated 
+ hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T0900@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T140000Z
+DTEND:20261214T143000Z
+SUMMARY:Sun 09:00 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 8.802 J/m² mel
+ . SED30 0.045. UVA30 1713.6 J/m². UVB30 7.2 J/m². Conf 23. interpolated ho
+ urly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T0930@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T143000Z
+DTEND:20261214T150000Z
+SUMMARY:Sun 09:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 22/100. TanDose30 24.57 J/m² me
+ l. SED30 0.14616. UVA30 4082.59 J/m². UVB30 23.5501 J/m². Conf 23. interpo
+ lated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1000@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T150000Z
+DTEND:20261214T153000Z
+SUMMARY:Sun 10:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 27/100. TanDose30 42.354 J/m² m
+ el. SED30 0.2475. UVA30 6915.6 J/m². UVB30 41.22 J/m². Conf 23. interpolat
+ ed hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1030@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T153000Z
+DTEND:20261214T160000Z
+SUMMARY:Sun 10:30 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 46/100. TanDose30 89.568 J/m² m
+ el. SED30 0.34884. UVA30 11421 J/m². UVB30 102.936 J/m². Conf 23. interpol
+ ated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1100@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T160000Z
+DTEND:20261214T163000Z
+SUMMARY:Sun 11:00 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 61/100. TanDose30 138.51 J/m² m
+ el. SED30 0.45. UVA30 16257.6 J/m². UVB30 166.14 J/m². Conf 23. interpolat
+ ed hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1130@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T163000Z
+DTEND:20261214T170000Z
+SUMMARY:Sun 11:30 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 2/100. Local 69/100. TanDose30 169.992 J/m² 
+ mel. SED30 0.48384. UVA30 18416 J/m². UVB30 211.45 J/m². Conf 23. interpol
+ ated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1200@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T170000Z
+DTEND:20261214T173000Z
+SUMMARY:Sun 12:00 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 75/100. TanDose30 197.802 J/m² 
+ mel. SED30 0.5175. UVA30 19967.4 J/m². UVB30 253.26 J/m². Conf 23. interpo
+ lated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1230@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T173000Z
+DTEND:20261214T180000Z
+SUMMARY:Sun 12:30 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 73/100. TanDose30 188.748 J/m² 
+ mel. SED30 0.495. UVA30 19041.6 J/m². UVB30 241.742 J/m². Conf 23. interpo
+ lated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1300@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T180000Z
+DTEND:20261214T183000Z
+SUMMARY:Sun 13:00 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 71/100. TanDose30 176.112 J/m² 
+ mel. SED30 0.4725. UVA30 17550 J/m². UVB30 226.62 J/m². Conf 23. interpola
+ ted hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1330@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T183000Z
+DTEND:20261214T190000Z
+SUMMARY:Sun 13:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 60/100. TanDose30 134.1 J/m² me
+ l. SED30 0.3825. UVA30 13535.4 J/m². UVB30 171.72 J/m². Conf 23. interpola
+ ted hourly. tier C. snowfall in interval/code\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1400@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T190000Z
+DTEND:20261214T193000Z
+SUMMARY:Sun 14:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 47/100. TanDose30 92.466 J/m² m
+ el. SED30 0.2925. UVA30 9577.8 J/m². UVB30 117.18 J/m². Conf 23. interpola
+ ted hourly. tier C. snowfall in interval/code\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1430@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T193000Z
+DTEND:20261214T200000Z
+SUMMARY:Sun 14:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 38/100. TanDose30 68.364 J/m² m
+ el. SED30 0.23634. UVA30 7552.56 J/m². UVB30 84.3278 J/m². Conf 23. interp
+ olated hourly. tier C. snowfall in interval/code\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1500@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T200000Z
+DTEND:20261214T203000Z
+SUMMARY:Sun 15:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 28/100. TanDose30 44.856 J/m² m
+ el. SED30 0.18. UVA30 5625 J/m². UVB30 52.02 J/m². Conf 23. interpolated h
+ ourly. tier C. snowfall in interval/code\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1530@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T203000Z
+DTEND:20261214T210000Z
+SUMMARY:Sun 15:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 23/100. TanDose30 27.45 J/m² me
+ l. SED30 0.12384. UVA30 4064.7 J/m². UVB30 28.7812 J/m². Conf 23. interpol
+ ated hourly. tier C. snowfall in interval/code\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1600@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T210000Z
+DTEND:20261214T213000Z
+SUMMARY:Sun 16:00 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 11.088 J/m² me
+ l. SED30 0.0675. UVA30 2719.8 J/m². UVB30 6.3 J/m². Conf 23. interpolated 
+ hourly. tier C. snowfall in interval/code\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1630@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T213000Z
+DTEND:20261214T220000Z
+SUMMARY:Sun 16:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 6.156 J/m² mel
+ . SED30 0.05616. UVA30 1615.33 J/m². UVB30 2.99229 J/m². Conf 23. interpol
+ ated hourly. tier C. snowfall in interval/code\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1700@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T220000Z
+DTEND:20261214T223000Z
+SUMMARY:Sun 17:00 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 2.394 J/m² mel
+ . SED30 0.045. UVA30 860.4 J/m². UVB30 0 J/m². Conf 23. interpolated hourl
+ y. tier C. snowfall in interval/code\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261214T1730@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261214T223000Z
+DTEND:20261214T230000Z
+SUMMARY:Sun 17:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
+ D30 0.0225. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
+  C. snowfall in interval/code\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T0830@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T133000Z
+DTEND:20261215T140000Z
+SUMMARY:Sun 08:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 0 J/m² mel. SE
+ D30 0.0225. UVA30 713.733 J/m². UVB30 4.43479 J/m². Conf 23. interpolated 
+ hourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T0900@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T140000Z
+DTEND:20261215T143000Z
+SUMMARY:Sun 09:00 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 10.494 J/m² me
+ l. SED30 0.045. UVA30 1778.4 J/m². UVB30 9.9 J/m². Conf 23. interpolated h
+ ourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T0930@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T143000Z
+DTEND:20261215T150000Z
+SUMMARY:Sun 09:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 22/100. TanDose30 26.694 J/m² m
+ el. SED30 0.16884. UVA30 4201.4 J/m². UVB30 26.7393 J/m². Conf 23. interpo
+ lated hourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1000@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T150000Z
+DTEND:20261215T153000Z
+SUMMARY:Sun 10:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 28/100. TanDose30 45.198 J/m² m
+ el. SED30 0.2925. UVA30 7135.2 J/m². UVB30 45.18 J/m². Conf 23. interpolat
+ ed hourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1030@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T153000Z
+DTEND:20261215T160000Z
+SUMMARY:Sun 10:30 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 45/100. TanDose30 87.066 J/m² m
+ el. SED30 0.4275. UVA30 10937.4 J/m². UVB30 100.878 J/m². Conf 23. interpo
+ lated hourly. tier C. snowfall in interval/code\; snow-covered ground\; te
+ mperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1100@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T160000Z
+DTEND:20261215T163000Z
+SUMMARY:Sun 11:00 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 58/100. TanDose30 129.384 J/m² 
+ mel. SED30 0.5625. UVA30 14823 J/m². UVB30 156.96 J/m². Conf 23. interpola
+ ted hourly. tier C. snowfall in interval/code\; snow-covered ground\; temp
+ erature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1130@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T163000Z
+DTEND:20261215T170000Z
+SUMMARY:Sun 11:30 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 2/100. Local 69/100. TanDose30 169.2 J/m² me
+ l. SED30 0.66384. UVA30 18382.2 J/m². UVB30 210.219 J/m². Conf 23. interpo
+ lated hourly. tier C. snowfall in interval/code\; snow-covered ground\; te
+ mperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1200@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T170000Z
+DTEND:20261215T173000Z
+SUMMARY:Sun 12:00 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 78/100. TanDose30 206.622 J/m² 
+ mel. SED30 0.765. UVA30 21540.6 J/m². UVB30 261.18 J/m². Conf 23. interpol
+ ated hourly. tier C. snowfall in interval/code\; snow-covered ground\; tem
+ perature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1230@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T173000Z
+DTEND:20261215T180000Z
+SUMMARY:Sun 12:30 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 82/100. TanDose30 225.378 J/m² 
+ mel. SED30 0.81. UVA30 23057.3 J/m². UVB30 287.072 J/m². Conf 23. interpol
+ ated hourly. tier C. snowfall in interval/code\; snow-covered ground\; tem
+ perature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1300@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T180000Z
+DTEND:20261215T183000Z
+SUMMARY:Sun 13:00 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 84/100. TanDose30 240.228 J/m² 
+ mel. SED30 0.855. UVA30 23949 J/m². UVB30 309.06 J/m². Conf 23. interpolat
+ ed hourly. tier C. snowfall in interval/code\; snow-covered ground\; tempe
+ rature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1330@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T183000Z
+DTEND:20261215T190000Z
+SUMMARY:Sun 13:30 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 82/100. TanDose30 227.232 J/m² 
+ mel. SED30 0.84384. UVA30 24316.6 J/m². UVB30 284.163 J/m². Conf 23. inter
+ polated hourly. tier C. snowfall in interval/code\; snow-covered ground\; 
+ temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1400@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T190000Z
+DTEND:20261215T193000Z
+SUMMARY:Sun 14:00 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 78/100. TanDose30 209.538 J/m² 
+ mel. SED30 0.8325. UVA30 23905.8 J/m². UVB30 254.7 J/m². Conf 23. interpol
+ ated hourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1430@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T193000Z
+DTEND:20261215T200000Z
+SUMMARY:Sun 14:30 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 2/100. Local 69/100. TanDose30 169.146 J/m² 
+ mel. SED30 0.75384. UVA30 21608 J/m². UVB30 194.216 J/m². Conf 23. interpo
+ lated hourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1500@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T200000Z
+DTEND:20261215T203000Z
+SUMMARY:Sun 15:00 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 57/100. TanDose30 125.172 J/m² 
+ mel. SED30 0.675. UVA30 18633.6 J/m². UVB30 130.68 J/m². Conf 23. interpol
+ ated hourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1530@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T203000Z
+DTEND:20261215T210000Z
+SUMMARY:Sun 15:30 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 49/100. TanDose30 96.372 J/m² m
+ el. SED30 0.55134. UVA30 15375.2 J/m². UVB30 95.5463 J/m². Conf 23. interp
+ olated hourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1600@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T210000Z
+DTEND:20261215T213000Z
+SUMMARY:Sun 16:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 37/100. TanDose30 65.844 J/m² m
+ el. SED30 0.4275. UVA30 11734.2 J/m². UVB30 59.22 J/m². Conf 23. interpola
+ ted hourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1630@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T213000Z
+DTEND:20261215T220000Z
+SUMMARY:Sun 16:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 39.222 J/m² m
+ el. SED30 0.28116. UVA30 7069.47 J/m². UVB30 34.8747 J/m². Conf 23. interp
+ olated hourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1700@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T220000Z
+DTEND:20261215T223000Z
+SUMMARY:Sun 17:00 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 9/100. TanDose30 15.498 J/m² me
+ l. SED30 0.135. UVA30 3106.8 J/m². UVB30 12.24 J/m². Conf 23. interpolated
+  hourly. tier C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261215T1730@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261215T223000Z
+DTEND:20261215T230000Z
+SUMMARY:Sun 17:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
+  C. snow-covered ground\; temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T133000Z
 DTEND:20261216T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 4/100. TanDose30 0 J/m² mel. SE
- D30 0.01134. UVA30 659.12 J/m². UVB30 3.69375 J/m². Conf 23. interpolated 
- hourly. tier C. snowfall in interval/code\; temperature < 50F
+ D30 0.0225. UVA30 741.405 J/m². UVB30 3.85276 J/m². Conf 24. interpolated 
+ hourly. tier C. snowfall in interval/code\; snow-covered ground\; temperat
+ ure < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T140000Z
 DTEND:20261216T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 9.252 J/m² mel
- . SED30 0.0225. UVA30 1656 J/m². UVB30 8.28 J/m². Conf 23. interpolated ho
- urly. tier C. snowfall in interval/code\; temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 9.72 J/m² mel.
+  SED30 0.045. UVA30 1787.4 J/m². UVB30 8.46 J/m². Conf 24. interpolated ho
+ urly. tier C. snowfall in interval/code\; snow-covered ground\; temperatur
+ e < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T143000Z
 DTEND:20261216T150000Z
 SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 18/100. TanDose30 23.526 J/m² m
- el. SED30 0.1125. UVA30 3579.79 J/m². UVB30 24.179 J/m². Conf 23. interpol
- ated hourly. tier C. snowfall in interval/code\; temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 21/100. TanDose30 25.974 J/m² m
+ el. SED30 0.16884. UVA30 4116.26 J/m². UVB30 25.8992 J/m². Conf 23. interp
+ olated hourly. tier C. snowfall in interval/code\; snow-covered ground\; t
+ emperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T150000Z
 DTEND:20261216T153000Z
 SUMMARY:Sun 10:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 39.654 J/m² m
- el. SED30 0.2025. UVA30 5900.4 J/m². UVB30 41.4 J/m². Conf 23. interpolate
- d hourly. tier C. snowfall in interval/code\; temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 29/100. TanDose30 44.406 J/m² m
+ el. SED30 0.2925. UVA30 6922.8 J/m². UVB30 44.82 J/m². Conf 23. interpolat
+ ed hourly. tier C. snowfall in interval/code\; snow-covered ground\; tempe
+ rature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T153000Z
 DTEND:20261216T160000Z
-SUMMARY:Sun 10:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 73.188 J/m² m
- el. SED30 0.2925. UVA30 9131.24 J/m². UVB30 85.1062 J/m². Conf 23. interpo
- lated hourly. tier C. snowfall in interval/code\; temperature < 50F
+SUMMARY:Sun 10:30 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 49/100. TanDose30 96.084 J/m² m
+ el. SED30 0.4275. UVA30 12126.7 J/m². UVB30 111.062 J/m². Conf 23. interpo
+ lated hourly. tier C. snowfall in interval/code\; snow-covered ground\; te
+ mperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T160000Z
 DTEND:20261216T163000Z
-SUMMARY:Sun 11:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 52/100. TanDose30 106.38 J/m² m
- el. SED30 0.3825. UVA30 12299.4 J/m². UVB30 128.52 J/m². Conf 23. interpol
- ated hourly. tier C. snowfall in interval/code\; temperature < 50F
+SUMMARY:Sun 11:00 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 64/100. TanDose30 150.084 J/m² 
+ mel. SED30 0.5625. UVA30 17764.2 J/m². UVB30 179.28 J/m². Conf 23. interpo
+ lated hourly. tier C. snowfall in interval/code\; snow-covered ground\; te
+ mperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T163000Z
 DTEND:20261216T170000Z
-SUMMARY:Sun 11:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 60/100. TanDose30 133.578 J/m² 
- mel. SED30 0.45. UVA30 13905.5 J/m². UVB30 168.944 J/m². Conf 23. interpol
- ated hourly. tier C. snowfall in interval/code\; temperature < 50F
+SUMMARY:Sun 11:30 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 74/100. TanDose30 186.3 J/m² me
+ l. SED30 0.63. UVA30 20503 J/m². UVB30 230.184 J/m². Conf 23. interpolated
+  hourly. tier C. snowfall in interval/code\; snow-covered ground\; tempera
+ ture < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1200@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T170000Z
 DTEND:20261216T173000Z
-SUMMARY:Sun 12:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 1/100. Local 67/100. TanDose30 158.526 J/m² 
- mel. SED30 0.5175. UVA30 15152.4 J/m². UVB30 207.18 J/m². Conf 23. interpo
- lated hourly. tier C. snowfall in interval/code\; temperature < 50F
+SUMMARY:Sun 12:00 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 80/100. TanDose30 219.006 J/m² 
+ mel. SED30 0.6975. UVA30 22647.6 J/m². UVB30 277.74 J/m². Conf 23. interpo
+ lated hourly. tier C. snowfall in interval/code\; snow-covered ground\; te
+ mperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1230@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T173000Z
 DTEND:20261216T180000Z
-SUMMARY:Sun 12:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 69/100. TanDose30 167.256 J/m² 
- mel. SED30 0.52884. UVA30 15980 J/m². UVB30 218.603 J/m². Conf 23. interpo
- lated hourly. tier C. snowfall in interval/code\; temperature < 50F
+SUMMARY:Sun 12:30 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 82/100. TanDose30 225.252 J/m² 
+ mel. SED30 0.6975. UVA30 22686.3 J/m². UVB30 288.663 J/m². Conf 23. interp
+ olated hourly. tier C. snowfall in interval/code\; snow-covered ground\; t
+ emperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1300@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T180000Z
 DTEND:20261216T183000Z
-SUMMARY:Sun 13:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 71/100. TanDose30 173.034 J/m² 
- mel. SED30 0.54. UVA30 16363.8 J/m². UVB30 226.98 J/m². Conf 23. interpola
- ted hourly. tier C. snowfall in interval/code\; temperature < 50F
+SUMMARY:Sun 13:00 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 82/100. TanDose30 227.304 J/m² 
+ mel. SED30 0.6975. UVA30 22066.2 J/m². UVB30 295.38 J/m². Conf 23. interpo
+ lated hourly. tier C. snowfall in interval/code\; snow-covered ground\; te
+ mperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1330@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T183000Z
 DTEND:20261216T190000Z
-SUMMARY:Sun 13:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 1/100. Local 66/100. TanDose30 154.494 J/m² 
- mel. SED30 0.52884. UVA30 15702.1 J/m². UVB30 197.294 J/m². Conf 23. inter
- polated hourly. tier C. snowfall in interval/code\; temperature < 50F
+SUMMARY:Sun 13:30 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 72/100. TanDose30 182.214 J/m² 
+ mel. SED30 0.61884. UVA30 18408 J/m². UVB30 233.233 J/m². Conf 23. interpo
+ lated hourly. tier C. snowfall in interval/code\; snow-covered ground\; te
+ mperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1400@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T190000Z
 DTEND:20261216T193000Z
 SUMMARY:Sun 14:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 60/100. TanDose30 133.596 J/m² 
- mel. SED30 0.5175. UVA30 14664.6 J/m². UVB30 165.24 J/m². Conf 23. interpo
- lated hourly. tier C. snowfall in interval/code\; temperature < 50F
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 60/100. TanDose30 136.134 J/m² 
+ mel. SED30 0.54. UVA30 14594.4 J/m². UVB30 170.1 J/m². Conf 23. interpolat
+ ed hourly. tier C. snowfall in interval/code\; snow-covered ground\; tempe
+ rature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1430@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T193000Z
 DTEND:20261216T200000Z
 SUMMARY:Sun 14:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 53/100. TanDose30 111.258 J/m² 
- mel. SED30 0.495. UVA30 13520.3 J/m². UVB30 131.166 J/m². Conf 23. interpo
- lated hourly. tier C. snowfall in interval/code\; temperature < 50F
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 52/100. TanDose30 106.092 J/m² 
+ mel. SED30 0.4725. UVA30 12533.3 J/m². UVB30 126.837 J/m². Conf 23. interp
+ olated hourly. tier C. snowfall in interval/code\; snow-covered ground\; t
+ emperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1500@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T200000Z
 DTEND:20261216T203000Z
-SUMMARY:Sun 15:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 46/100. TanDose30 86.4 J/m² mel
- . SED30 0.4725. UVA30 11917.8 J/m². UVB30 94.86 J/m². Conf 23. interpolate
- d hourly. tier C. snowfall in interval/code\; temperature < 50F
+SUMMARY:Sun 15:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 75.186 J/m² m
+ el. SED30 0.405. UVA30 10319.4 J/m². UVB30 82.8 J/m². Conf 23. interpolate
+ d hourly. tier C. snowfall in interval/code\; snow-covered ground\; temper
+ ature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T203000Z
 DTEND:20261216T210000Z
 SUMMARY:Sun 15:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 36/100. TanDose30 61.722 J/m² m
- el. SED30 0.405. UVA30 9710.02 J/m². UVB30 61.851 J/m². Conf 23. interpola
- ted hourly. tier C. snowfall in interval/code\; temperature < 50F
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 31/100. TanDose30 51.498 J/m² m
+ el. SED30 0.32616. UVA30 7996.17 J/m². UVB30 52.1364 J/m². Conf 23. interp
+ olated hourly. tier C. snowfall in interval/code\; snow-covered ground\; t
+ emperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T210000Z
 DTEND:20261216T213000Z
 SUMMARY:Sun 16:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 25/100. TanDose30 35.172 J/m² m
- el. SED30 0.3375. UVA30 7095.6 J/m². UVB30 27.54 J/m². Conf 23. interpolat
- ed hourly. tier C. snowfall in interval/code\; temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 23/100. TanDose30 27.486 J/m² m
+ el. SED30 0.2475. UVA30 5601.6 J/m². UVB30 21.24 J/m². Conf 23. interpolat
+ ed hourly. tier C. snowfall in interval/code\; snow-covered ground\; tempe
+ rature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T213000Z
 DTEND:20261216T220000Z
-SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 18/100. TanDose30 24.012 J/m² m
- el. SED30 0.23634. UVA30 4781.91 J/m². UVB30 19.112 J/m². Conf 23. interpo
- lated hourly. tier C. snowfall in interval/code\; temperature < 50F
+SUMMARY:Sun 16:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 9/100. TanDose30 17.064 J/m² me
+ l. SED30 0.1575. UVA30 3409.68 J/m². UVB30 13.5178 J/m². Conf 23. interpol
+ ated hourly. tier C. snowfall in interval/code\; snow-covered ground\; tem
+ perature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T220000Z
 DTEND:20261216T223000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 12.024 J/m² me
- l. SED30 0.135. UVA30 2257.2 J/m². UVB30 10.26 J/m². Conf 23. interpolated
-  hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 7.272 J/m² mel
+ . SED30 0.0675. UVA30 1382.4 J/m². UVB30 6.12 J/m². Conf 23. interpolated 
+ hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261216T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261216T223000Z
 DTEND:20261216T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
-  C. temperature < 50F
+ D30 0.03384. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tie
+ r C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T133000Z
 DTEND:20261217T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 0 J/m² mel. SE
- D30 0.0225. UVA30 632.008 J/m². UVB30 3.60764 J/m². Conf 23. interpolated 
- hourly. tier C. snow-covered ground\; temperature < 50F
+ D30 0.03384. UVA30 763.163 J/m². UVB30 2.45183 J/m². Conf 23. interpolated
+  hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T140000Z
 DTEND:20261217T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 8.982 J/m² mel
- . SED30 0.045. UVA30 1593 J/m². UVB30 8.1 J/m². Conf 23. interpolated hour
- ly. tier C. snow-covered ground\; temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 8.622 J/m² mel
+ . SED30 0.0675. UVA30 1976.4 J/m². UVB30 5.58 J/m². Conf 24. interpolated 
+ hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T143000Z
 DTEND:20261217T150000Z
 SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 21/100. TanDose30 26.694 J/m² m
- el. SED30 0.18. UVA30 4540.65 J/m². UVB30 25.0818 J/m². Conf 23. interpola
- ted hourly. tier C. snow-covered ground\; temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 37.818 J/m² m
+ el. SED30 0.23634. UVA30 6711.81 J/m². UVB30 34.1389 J/m². Conf 24. interp
+ olated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T150000Z
 DTEND:20261217T153000Z
 SUMMARY:Sun 10:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 0/100. Local 30/100. TanDose30 47.07 J/m² me
- l. SED30 0.315. UVA30 8105.4 J/m². UVB30 43.74 J/m². Conf 23. interpolated
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 69.912 J/m² m
+ el. SED30 0.405. UVA30 12141 J/m². UVB30 64.44 J/m². Conf 24. interpolated
   hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T153000Z
 DTEND:20261217T160000Z
-SUMMARY:Sun 10:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 51/100. TanDose30 101.988 J/m² 
- mel. SED30 0.46116. UVA30 13782.6 J/m². UVB30 113.395 J/m². Conf 23. inter
- polated hourly. tier C. snow-covered ground\; temperature < 50F
+SUMMARY:Sun 10:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 58/100. TanDose30 130.374 J/m² 
+ mel. SED30 0.585. UVA30 18595.8 J/m². UVB30 140.114 J/m². Conf 24. interpo
+ lated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T160000Z
 DTEND:20261217T163000Z
-SUMMARY:Sun 11:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 1/100. Local 66/100. TanDose30 158.49 J/m² m
- el. SED30 0.6075. UVA30 19769.4 J/m². UVB30 184.32 J/m². Conf 23. interpol
- ated hourly. tier C. snow-covered ground\; temperature < 50F
+SUMMARY:Sun 11:00 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 74/100. TanDose30 190.17 J/m² m
+ el. SED30 0.765. UVA30 24915.6 J/m². UVB30 215.28 J/m². Conf 24. interpola
+ ted hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T163000Z
 DTEND:20261217T170000Z
-SUMMARY:Sun 11:30 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 76/100. TanDose30 199.818 J/m² 
- mel. SED30 0.6975. UVA30 22963.6 J/m². UVB30 242.056 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
+SUMMARY:Sun 11:30 (Abs 8/100)
+DESCRIPTION:Abs 8/100. Overall 2/100. Local 85/100. TanDose30 246.672 J/m² 
+ mel. SED30 0.8775. UVA30 29497.3 J/m². UVB30 293.155 J/m². Conf 24. interp
+ olated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1200@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T170000Z
 DTEND:20261217T173000Z
-SUMMARY:Sun 12:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 84/100. TanDose30 237.708 J/m² 
- mel. SED30 0.7875. UVA30 25561.8 J/m². UVB30 296.64 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 12:00 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 92/100. TanDose30 298.89 J/m² m
+ el. SED30 0.99. UVA30 33310.8 J/m². UVB30 367.2 J/m². Conf 24. interpolate
+ d hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1230@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T173000Z
 DTEND:20261217T180000Z
-SUMMARY:Sun 12:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 86/100. TanDose30 247.194 J/m² 
- mel. SED30 0.79884. UVA30 26460.2 J/m². UVB30 309.085 J/m². Conf 23. inter
- polated hourly. tier C. temperature < 50F
+SUMMARY:Sun 12:30 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 2/100. Local 94/100. TanDose30 318.636 J/m²
+  mel. SED30 1.035. UVA30 35464.7 J/m². UVB30 391.709 J/m². Conf 24. interp
+ olated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1300@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T180000Z
 DTEND:20261217T183000Z
-SUMMARY:Sun 13:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 86/100. TanDose30 252.162 J/m² 
- mel. SED30 0.81. UVA30 26613 J/m². UVB30 317.16 J/m². Conf 23. interpolate
- d hourly. tier C. temperature < 50F
+SUMMARY:Sun 13:00 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 3/100. Local 95/100. TanDose30 332.586 J/m²
+  mel. SED30 1.08. UVA30 36633.6 J/m². UVB30 410.76 J/m². Conf 24. interpol
+ ated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1330@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T183000Z
 DTEND:20261217T190000Z
-SUMMARY:Sun 13:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 81/100. TanDose30 223.578 J/m² 
- mel. SED30 0.765. UVA30 24974.1 J/m². UVB30 274.417 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 13:30 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 92/100. TanDose30 301.896 J/m² 
+ mel. SED30 1.04634. UVA30 35286.7 J/m². UVB30 362.823 J/m². Conf 24. inter
+ polated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1400@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T190000Z
 DTEND:20261217T193000Z
-SUMMARY:Sun 14:00 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 74/100. TanDose30 191.718 J/m² 
- mel. SED30 0.72. UVA30 22777.2 J/m². UVB30 228.6 J/m². Conf 23. interpolat
- ed hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:00 (Abs 8/100)
+DESCRIPTION:Abs 8/100. Overall 2/100. Local 88/100. TanDose30 265.788 J/m² 
+ mel. SED30 1.0125. UVA30 32985 J/m². UVB30 309.96 J/m². Conf 24. interpola
+ ted hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1430@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T193000Z
 DTEND:20261217T200000Z
-SUMMARY:Sun 14:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 1/100. Local 65/100. TanDose30 150.75 J/m² m
- el. SED30 0.63. UVA30 19629.4 J/m². UVB30 171.272 J/m². Conf 23. interpola
- ted hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:30 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 79/100. TanDose30 209.232 J/m² 
+ mel. SED30 0.9. UVA30 29844.8 J/m². UVB30 224.856 J/m². Conf 24. interpola
+ ted hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1500@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T200000Z
 DTEND:20261217T203000Z
-SUMMARY:Sun 15:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 52/100. TanDose30 108.054 J/m² 
- mel. SED30 0.54. UVA30 16151.4 J/m². UVB30 112.5 J/m². Conf 23. interpolat
- ed hourly. tier C. temperature < 50F
+SUMMARY:Sun 15:00 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 64/100. TanDose30 148.824 J/m² 
+ mel. SED30 0.7875. UVA30 25923.6 J/m². UVB30 136.8 J/m². Conf 24. interpol
+ ated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T203000Z
 DTEND:20261217T210000Z
-SUMMARY:Sun 15:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 41/100. TanDose30 73.998 J/m² m
- el. SED30 0.41634. UVA30 12125.9 J/m². UVB30 71.7643 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
+SUMMARY:Sun 15:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 55/100. TanDose30 115.758 J/m² 
+ mel. SED30 0.63. UVA30 21350.6 J/m². UVB30 100.53 J/m². Conf 24. interpola
+ ted hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T210000Z
 DTEND:20261217T213000Z
-SUMMARY:Sun 16:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 40.356 J/m² m
- el. SED30 0.2925. UVA30 8199 J/m². UVB30 31.32 J/m². Conf 23. interpolated
-  hourly. tier C. temperature < 50F
+SUMMARY:Sun 16:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 43/100. TanDose30 81.108 J/m² m
+ el. SED30 0.4725. UVA30 16396.2 J/m². UVB30 63.36 J/m². Conf 24. interpola
+ ted hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T213000Z
 DTEND:20261217T220000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 18/100. TanDose30 21.024 J/m² m
- el. SED30 0.19116. UVA30 4285.02 J/m². UVB30 16.2437 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 29/100. TanDose30 45.954 J/m² m
+ el. SED30 0.30384. UVA30 9781.91 J/m². UVB30 33.4845 J/m². Conf 24. interp
+ olated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T220000Z
 DTEND:20261217T223000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 5.976 J/m² mel
- . SED30 0.09. UVA30 1499.4 J/m². UVB30 3.24 J/m². Conf 23. interpolated ho
- urly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 9/100. TanDose30 15.174 J/m² me
+ l. SED30 0.135. UVA30 4336.2 J/m². UVB30 5.58 J/m². Conf 24. interpolated 
+ hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261217T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261217T223000Z
 DTEND:20261217T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.045. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier 
- C. temperature < 50F
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 25. interpolated hourly. tier
+  C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T133000Z
 DTEND:20261218T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 0 J/m² mel. SE
- D30 0.0225. UVA30 638.556 J/m². UVB30 2.28215 J/m². Conf 23. interpolated 
- hourly. tier C. temperature < 50F
+ D30 0.03384. UVA30 785.892 J/m². UVB30 2.69352 J/m². Conf 24. interpolated
+  hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T140000Z
 DTEND:20261218T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 7/100. TanDose30 7.56 J/m² mel.
-  SED30 0.045. UVA30 1670.4 J/m². UVB30 5.22 J/m². Conf 23. interpolated ho
- urly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 7/100. TanDose30 9.072 J/m² mel
+ . SED30 0.0675. UVA30 2028.6 J/m². UVB30 6.12 J/m². Conf 24. interpolated 
+ hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T143000Z
 DTEND:20261218T150000Z
 SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 23/100. TanDose30 29.268 J/m² m
- el. SED30 0.19116. UVA30 5399.33 J/m². UVB30 25.4241 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 26/100. TanDose30 37.44 J/m² me
+ l. SED30 0.23634. UVA30 6686.29 J/m². UVB30 33.602 J/m². Conf 25. interpol
+ ated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T150000Z
 DTEND:20261218T153000Z
 SUMMARY:Sun 10:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 33/100. TanDose30 53.982 J/m² m
- el. SED30 0.3375. UVA30 9867.6 J/m². UVB30 47.34 J/m². Conf 23. interpolat
- ed hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 39/100. TanDose30 68.724 J/m² m
+ el. SED30 0.405. UVA30 12043.8 J/m². UVB30 62.82 J/m². Conf 25. interpolat
+ ed hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T153000Z
 DTEND:20261218T160000Z
 SUMMARY:Sun 10:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 54/100. TanDose30 113.616 J/m² 
- mel. SED30 0.50616. UVA30 16150.2 J/m². UVB30 122.396 J/m². Conf 23. inter
- polated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 58/100. TanDose30 129.618 J/m² 
+ mel. SED30 0.59616. UVA30 18661.5 J/m². UVB30 138.448 J/m². Conf 25. inter
+ polated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T160000Z
 DTEND:20261218T163000Z
-SUMMARY:Sun 11:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 71/100. TanDose30 174.906 J/m² 
- mel. SED30 0.675. UVA30 22768.2 J/m². UVB30 198.72 J/m². Conf 23. interpol
- ated hourly. tier C. temperature < 50F
+SUMMARY:Sun 11:00 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 75/100. TanDose30 189.72 J/m² m
+ el. SED30 0.7875. UVA30 25119 J/m². UVB30 213.48 J/m². Conf 24. interpolat
+ ed hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T163000Z
 DTEND:20261218T170000Z
-SUMMARY:Sun 11:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 81/100. TanDose30 224.082 J/m² 
- mel. SED30 0.77616. UVA30 27186.7 J/m². UVB30 264.382 J/m². Conf 23. inter
- polated hourly. tier C. temperature < 50F
+SUMMARY:Sun 11:30 (Abs 8/100)
+DESCRIPTION:Abs 8/100. Overall 2/100. Local 86/100. TanDose30 247.662 J/m² 
+ mel. SED30 0.9. UVA30 29691.2 J/m². UVB30 293.969 J/m². Conf 24. interpola
+ ted hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1200@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T170000Z
 DTEND:20261218T173000Z
-SUMMARY:Sun 12:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 89/100. TanDose30 269.676 J/m² 
- mel. SED30 0.8775. UVA30 30956.4 J/m². UVB30 326.88 J/m². Conf 24. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 12:00 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 92/100. TanDose30 301.302 J/m² 
+ mel. SED30 1.0125. UVA30 33490.8 J/m². UVB30 370.62 J/m². Conf 24. interpo
+ lated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1230@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T173000Z
 DTEND:20261218T180000Z
-SUMMARY:Sun 12:30 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 2/100. Local 92/100. TanDose30 292.23 J/m² m
- el. SED30 0.9225. UVA30 33073.5 J/m². UVB30 356.539 J/m². Conf 24. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 12:30 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 3/100. Local 95/100. TanDose30 321.426 J/m²
+  mel. SED30 1.0575. UVA30 35534 J/m². UVB30 396.331 J/m². Conf 23. interpo
+ lated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1300@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T180000Z
 DTEND:20261218T183000Z
 SUMMARY:Sun 13:00 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 2/100. Local 93/100. TanDose30 309.456 J/m²
-  mel. SED30 0.9675. UVA30 34273.8 J/m². UVB30 381.24 J/m². Conf 24. interp
- olated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 10/100. Overall 3/100. Local 96/100. TanDose30 335.718 J/m²
+  mel. SED30 1.1025. UVA30 36590.4 J/m². UVB30 416.52 J/m². Conf 23. interp
+ olated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1330@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T183000Z
 DTEND:20261218T190000Z
-SUMMARY:Sun 13:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 90/100. TanDose30 275.724 J/m² 
- mel. SED30 0.93384. UVA30 32236.9 J/m². UVB30 331.311 J/m². Conf 24. inter
- polated hourly. tier C. temperature < 50F
+SUMMARY:Sun 13:30 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 2/100. Local 93/100. TanDose30 311.202 J/m²
+  mel. SED30 1.06884. UVA30 35765.1 J/m². UVB30 377.018 J/m². Conf 23. inte
+ rpolated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1400@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T190000Z
 DTEND:20261218T193000Z
-SUMMARY:Sun 14:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 84/100. TanDose30 237.384 J/m² 
- mel. SED30 0.9. UVA30 29388.6 J/m². UVB30 277.2 J/m². Conf 24. interpolate
- d hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:00 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 90/100. TanDose30 281.016 J/m² 
+ mel. SED30 1.035. UVA30 33949.8 J/m². UVB30 332.28 J/m². Conf 23. interpol
+ ated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1430@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T193000Z
 DTEND:20261218T200000Z
-SUMMARY:Sun 14:30 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 75/100. TanDose30 189.828 J/m² 
- mel. SED30 0.81. UVA30 26464.6 J/m². UVB30 207.03 J/m². Conf 24. interpola
- ted hourly. tier C. temperature < 50F
+SUMMARY:Sun 14:30 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 81/100. TanDose30 218.88 J/m² m
+ el. SED30 0.9225. UVA30 30416.3 J/m². UVB30 239.22 J/m². Conf 23. interpol
+ ated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1500@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T200000Z
 DTEND:20261218T203000Z
-SUMMARY:Sun 15:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 62/100. TanDose30 138.528 J/m² 
- mel. SED30 0.72. UVA30 22791.6 J/m². UVB30 133.92 J/m². Conf 24. interpola
- ted hourly. tier C. temperature < 50F
+SUMMARY:Sun 15:00 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 65/100. TanDose30 152.892 J/m² 
+ mel. SED30 0.81. UVA30 26107.2 J/m². UVB30 143.1 J/m². Conf 23. interpolat
+ ed hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1530@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T203000Z
 DTEND:20261218T210000Z
-SUMMARY:Sun 15:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 52/100. TanDose30 106.308 J/m² 
- mel. SED30 0.585. UVA30 18955.5 J/m². UVB30 95.5615 J/m². Conf 24. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 15:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 55/100. TanDose30 116.892 J/m² 
+ mel. SED30 0.6525. UVA30 21337.7 J/m². UVB30 102.632 J/m². Conf 23. interp
+ olated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T210000Z
 DTEND:20261218T213000Z
 SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 72.072 J/m² m
- el. SED30 0.45. UVA30 14635.8 J/m². UVB30 55.98 J/m². Conf 24. interpolate
- d hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 43/100. TanDose30 79.578 J/m² m
+ el. SED30 0.495. UVA30 16243.2 J/m². UVB30 61.38 J/m². Conf 23. interpolat
+ ed hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T213000Z
 DTEND:20261218T220000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 27/100. TanDose30 42.426 J/m² m
- el. SED30 0.2925. UVA30 9175.19 J/m². UVB30 30.1748 J/m². Conf 24. interpo
- lated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 29/100. TanDose30 44.838 J/m² m
+ el. SED30 0.315. UVA30 9560.81 J/m². UVB30 32.583 J/m². Conf 23. interpola
+ ted hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T220000Z
 DTEND:20261218T223000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 9/100. TanDose30 14.688 J/m² me
- l. SED30 0.135. UVA30 4235.4 J/m². UVB30 5.22 J/m². Conf 24. interpolated 
- hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 9/100. TanDose30 14.886 J/m² me
+ l. SED30 0.135. UVA30 4163.4 J/m². UVB30 5.94 J/m². Conf 23. interpolated 
+ hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261218T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261218T223000Z
 DTEND:20261218T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
  D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 24. interpolated hourly. tier
-  C. temperature < 50F
+  C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T0830@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T133000Z
 DTEND:20261219T140000Z
 SUMMARY:Sun 08:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 0 J/m² mel. SE
- D30 0.0225. UVA30 646.617 J/m². UVB30 2.71301 J/m². Conf 23. interpolated 
- hourly. tier C. temperature < 50F
+ D30 0.03384. UVA30 712.057 J/m². UVB30 3.22154 J/m². Conf 24. interpolated
+  hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T0900@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T140000Z
 DTEND:20261219T143000Z
 SUMMARY:Sun 09:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 7/100. TanDose30 8.01 J/m² mel.
-  SED30 0.045. UVA30 1645.2 J/m². UVB30 6.12 J/m². Conf 23. interpolated ho
- urly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 7/100. TanDose30 9.324 J/m² mel
+ . SED30 0.0675. UVA30 1868.4 J/m². UVB30 7.38 J/m². Conf 24. interpolated 
+ hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T0930@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T143000Z
 DTEND:20261219T150000Z
 SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 21/100. TanDose30 24.894 J/m² m
- el. SED30 0.1575. UVA30 4170.23 J/m². UVB30 23.711 J/m². Conf 23. interpol
- ated hourly. tier C. temperature < 50F
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 25/100. TanDose30 35.946 J/m² m
+ el. SED30 0.225. UVA30 6530.84 J/m². UVB30 31.7152 J/m². Conf 24. interpol
+ ated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T1000@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T150000Z
 DTEND:20261219T153000Z
-SUMMARY:Sun 10:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 29/100. TanDose30 44.19 J/m² me
- l. SED30 0.27. UVA30 7245 J/m². UVB30 42.84 J/m². Conf 23. interpolated ho
- urly. tier C. temperature < 50F
+SUMMARY:Sun 10:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 37/100. TanDose30 65.862 J/m² m
+ el. SED30 0.3825. UVA30 11991.6 J/m². UVB30 57.96 J/m². Conf 24. interpola
+ ted hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T1030@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T153000Z
 DTEND:20261219T160000Z
-SUMMARY:Sun 10:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 52/100. TanDose30 107.082 J/m² 
- mel. SED30 0.405. UVA30 13909.9 J/m². UVB30 121.805 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
+SUMMARY:Sun 10:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 58/100. TanDose30 127.89 J/m² m
+ el. SED30 0.5625. UVA30 18304.7 J/m². UVB30 137.145 J/m². Conf 24. interpo
+ lated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T1100@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T160000Z
 DTEND:20261219T163000Z
-SUMMARY:Sun 11:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 2/100. Local 71/100. TanDose30 173.34 J/m² m
- el. SED30 0.54. UVA30 21220.2 J/m². UVB30 203.58 J/m². Conf 23. interpolat
- ed hourly. tier C. temperature < 50F
+SUMMARY:Sun 11:00 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 75/100. TanDose30 189.972 J/m² 
+ mel. SED30 0.7425. UVA30 24625.8 J/m². UVB30 216.36 J/m². Conf 24. interpo
+ lated hourly. tier C. snow-covered ground\; temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T1130@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T163000Z
 DTEND:20261219T170000Z
-SUMMARY:Sun 11:30 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 78/100. TanDose30 205.218 J/m² 
- mel. SED30 0.585. UVA30 23732.7 J/m². UVB30 247.879 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261219T1200@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261219T170000Z
-DTEND:20261219T173000Z
-SUMMARY:Sun 12:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 83/100. TanDose30 232.344 J/m² 
- mel. SED30 0.63. UVA30 25414.2 J/m². UVB30 287.82 J/m². Conf 23. interpola
- ted hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261219T1230@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261219T173000Z
-DTEND:20261219T180000Z
-SUMMARY:Sun 12:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 81/100. TanDose30 222.552 J/m² 
- mel. SED30 0.57384. UVA30 23754.1 J/m². UVB30 278.586 J/m². Conf 23. inter
+SUMMARY:Sun 11:30 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 84/100. TanDose30 237.402 J/m² 
+ mel. SED30 0.84384. UVA30 28755.7 J/m². UVB30 280.323 J/m². Conf 25. inter
  polated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261219T1300@south-bend
-DTSTAMP:20261206T054628Z
+UID:sunstack-30m-south-bend-20261219T1200@south-bend
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
-DTSTART:20261219T180000Z
-DTEND:20261219T183000Z
-SUMMARY:Sun 13:00 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 79/100. TanDose30 208.206 J/m² 
- mel. SED30 0.5175. UVA30 21348 J/m². UVB30 264.96 J/m². Conf 23. interpola
- ted hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261219T1330@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261219T183000Z
-DTEND:20261219T190000Z
-SUMMARY:Sun 13:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 62/100. TanDose30 139.32 J/m² m
- el. SED30 0.39384. UVA30 13925.6 J/m². UVB30 179.053 J/m². Conf 23. interp
- olated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261219T1400@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261219T190000Z
-DTEND:20261219T193000Z
-SUMMARY:Sun 14:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 40/100. TanDose30 72.306 J/m² m
- el. SED30 0.27. UVA30 6798.6 J/m². UVB30 95.04 J/m². Conf 23. interpolated
-  hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261219T1430@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261219T193000Z
-DTEND:20261219T200000Z
-SUMMARY:Sun 14:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 0/100. Local 32/100. TanDose30 50.31 J/m² me
- l. SED30 0.21384. UVA30 5373.68 J/m². UVB30 62.9471 J/m². Conf 23. interpo
- lated hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261219T1500@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261219T200000Z
-DTEND:20261219T203000Z
-SUMMARY:Sun 15:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 23/100. TanDose30 29.718 J/m² m
- el. SED30 0.1575. UVA30 4183.2 J/m². UVB30 32.22 J/m². Conf 23. interpolat
- ed hourly. tier C. temperature < 50F
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-south-bend-20261219T1530@south-bend
-DTSTAMP:20261206T054628Z
-SEQUENCE:0
-DTSTART:20261219T203000Z
-DTEND:20261219T210000Z
-SUMMARY:Sun 15:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 10/100. TanDose30 16.2 J/m² mel
- . SED30 0.10134. UVA30 2653.61 J/m². UVB30 15.7113 J/m². Conf 23. interpol
+DTSTART:20261219T170000Z
+DTEND:20261219T173000Z
+SUMMARY:Sun 12:00 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 90/100. TanDose30 280.404 J/m² 
+ mel. SED30 0.945. UVA30 32086.8 J/m². UVB30 340.38 J/m². Conf 25. interpol
  ated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261219T1230@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261219T173000Z
+DTEND:20261219T180000Z
+SUMMARY:Sun 12:30 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 2/100. Local 92/100. TanDose30 297.936 J/m² 
+ mel. SED30 0.9675. UVA30 33355.9 J/m². UVB30 365.302 J/m². Conf 25. interp
+ olated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261219T1300@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261219T180000Z
+DTEND:20261219T183000Z
+SUMMARY:Sun 13:00 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 2/100. Local 93/100. TanDose30 309.924 J/m²
+  mel. SED30 0.99. UVA30 33678 J/m². UVB30 385.02 J/m². Conf 25. interpolat
+ ed hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261219T1330@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261219T183000Z
+DTEND:20261219T190000Z
+SUMMARY:Sun 13:30 (Abs 8/100)
+DESCRIPTION:Abs 8/100. Overall 2/100. Local 89/100. TanDose30 272.286 J/m² 
+ mel. SED30 0.945. UVA30 31268.7 J/m². UVB30 329.993 J/m². Conf 25. interpo
+ lated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261219T1400@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261219T190000Z
+DTEND:20261219T193000Z
+SUMMARY:Sun 14:00 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 83/100. TanDose30 230.634 J/m² 
+ mel. SED30 0.9. UVA30 28159.2 J/m². UVB30 271.26 J/m². Conf 25. interpolat
+ ed hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261219T1430@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261219T193000Z
+DTEND:20261219T200000Z
+SUMMARY:Sun 14:30 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 2/100. Local 72/100. TanDose30 181.836 J/m² 
+ mel. SED30 0.79884. UVA30 24423.3 J/m². UVB30 202.889 J/m². Conf 24. inter
+ polated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261219T1500@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261219T200000Z
+DTEND:20261219T203000Z
+SUMMARY:Sun 15:00 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 60/100. TanDose30 130.734 J/m² 
+ mel. SED30 0.6975. UVA30 20241 J/m². UVB30 132.66 J/m². Conf 24. interpola
+ ted hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-south-bend-20261219T1530@south-bend
+DTSTAMP:20261206T112919Z
+SEQUENCE:0
+DTSTART:20261219T203000Z
+DTEND:20261219T210000Z
+SUMMARY:Sun 15:30 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 48/100. TanDose30 95.184 J/m² m
+ el. SED30 0.5625. UVA30 15881.1 J/m². UVB30 90.9171 J/m². Conf 23. interpo
+ lated hourly. tier C. temperature < 50F
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T1600@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T210000Z
 DTEND:20261219T213000Z
-SUMMARY:Sun 16:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 5/100. TanDose30 3.87 J/m² mel.
-  SED30 0.045. UVA30 1396.8 J/m². UVB30 0 J/m². Conf 23. interpolated hourl
- y. tier C. temperature < 50F
+SUMMARY:Sun 16:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 34/100. TanDose30 59.562 J/m² m
+ el. SED30 0.4275. UVA30 11509.2 J/m². UVB30 49.14 J/m². Conf 23. interpola
+ ted hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T1630@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T213000Z
 DTEND:20261219T220000Z
-SUMMARY:Sun 16:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 2.268 J/m² mel
- . SED30 0.045. UVA30 815.4 J/m². UVB30 0 J/m². Conf 23. interpolated hourl
- y. tier C. temperature < 50F
+SUMMARY:Sun 16:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 24/100. TanDose30 33.786 J/m² m
+ el. SED30 0.28116. UVA30 6413.54 J/m². UVB30 28.4395 J/m². Conf 23. interp
+ olated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T1700@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T220000Z
 DTEND:20261219T223000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0.648 J/m² mel
- . SED30 0.045. UVA30 234 J/m². UVB30 0 J/m². Conf 23. interpolated hourly.
-  tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 7/100. TanDose30 12.978 J/m² me
+ l. SED30 0.135. UVA30 2565 J/m². UVB30 10.44 J/m². Conf 23. interpolated h
+ ourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-south-bend-20261219T1730@south-bend
-DTSTAMP:20261206T054628Z
+DTSTAMP:20261206T112919Z
 SEQUENCE:0
 DTSTART:20261219T223000Z
 DTEND:20261219T230000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0225. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
   C. temperature < 50F
 END:VEVENT
 END:VCALENDAR
