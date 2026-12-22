@@ -6,20 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:SunStack best sun windows
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2026-12-22@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
 DTSTART:20261222T193000Z
 DTEND:20261222T200000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 768.3 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 768.3 J/m² pigment-weighted
+SUMMARY:Best sun 11:30 AM-12:00 PM - 770.1 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 770.1 J/m² pigment-weighted
   dose. Absolute 24/100 (worldwide scale) · Local 99/100 (percentile within
-  this location). Peak UV 3.6 at 12:00 PM. Day total 7221.9 J/m² pigment-we
+  this location). Peak UV 3.6 at 12:00 PM. Day total 7245.1 J/m² pigment-we
  ighted (partial). SED 17.775 (standard erythema dose) (partial). POOR. Tim
  es refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2026-12-23@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
 DTSTART:20261223T193000Z
 DTEND:20261223T200000Z
@@ -32,158 +32,158 @@ DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 756.6 J/m² pigment-weighted
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2026-12-24@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
-DTSTART:20261224T203000Z
-DTEND:20261224T210000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 454.6 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 454.6 J/m² pigment-weighted 
- dose. Absolute 14/100 (worldwide scale) · Local 69/100 (percentile within 
- this location). Peak UV 3.2 at 1:00 PM. Day total 4307.7 J/m² pigment-weig
- hted (partial). SED 15.84 (standard erythema dose) (partial). POOR. Times 
- refresh with each SunStack run.
+DTSTART:20261224T193000Z
+DTEND:20261224T200000Z
+SUMMARY:Best sun 11:30 AM-12:00 PM - 536.1 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 536.1 J/m² pigment-weighted
+  dose. Absolute 17/100 (worldwide scale) · Local 78/100 (percentile within
+  this location). Peak UV 3.2 at 1:00 PM. Day total 4487.1 J/m² pigment-wei
+ ghted (partial). SED 15.84 (standard erythema dose) (partial). POOR. Times
+  refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2026-12-25@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
 DTSTART:20261225T193000Z
 DTEND:20261225T200000Z
 SUMMARY:Best sun 11:30 AM-12:00 PM - 602.3 J/m² pigment-weighted dose
 DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 602.3 J/m² pigment-weighted
   dose. Absolute 19/100 (worldwide scale) · Local 86/100 (percentile within
-  this location). Peak UV 3.65 at 12:00 PM. Day total 5502.6 J/m² pigment-w
+  this location). Peak UV 3.65 at 12:00 PM. Day total 5493.7 J/m² pigment-w
  eighted (partial). SED 18.225 (standard erythema dose) (partial). POOR. Ti
  mes refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2026-12-26@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
-DTSTART:20261226T193000Z
-DTEND:20261226T200000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 277.6 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 277.6 J/m² pigment-weighted
-  dose. Absolute 9/100 (worldwide scale) · Local 52/100 (percentile within 
- this location). Peak UV 1.6 at 12:00 PM. Day total 2062.8 J/m² pigment-wei
- ghted (partial). SED 5.94 (standard erythema dose) (partial). POOR. Times 
- refresh with each SunStack run.
+DTSTART:20261226T190000Z
+DTEND:20261226T193000Z
+SUMMARY:Best sun 11:00 AM-11:30 AM - 457.1 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 11:00 AM-11:30 AM - 457.1 J/m² pigment-weighted
+  dose. Absolute 14/100 (worldwide scale) · Local 70/100 (percentile within
+  this location). Peak UV 1.6 at 12:00 PM. Day total 3825.3 J/m² pigment-we
+ ighted (partial). SED 5.94 (standard erythema dose) (partial). POOR. Times
+  refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2026-12-27@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
 DTSTART:20261227T193000Z
 DTEND:20261227T200000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 678.7 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 678.7 J/m² pigment-weighted
-  dose. Absolute 21/100 (worldwide scale) · Local 94/100 (percentile within
-  this location). Peak UV 3.5 at 12:00 PM. Day total 6169.4 J/m² pigment-we
- ighted (partial). SED 17.82 (standard erythema dose) (partial). POOR. Time
- s refresh with each SunStack run.
+SUMMARY:Best sun 11:30 AM-12:00 PM - 679 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 679 J/m² pigment-weighted d
+ ose. Absolute 21/100 (worldwide scale) · Local 94/100 (percentile within t
+ his location). Peak UV 3.5 at 12:00 PM. Day total 6170.1 J/m² pigment-weig
+ hted (partial). SED 17.82 (standard erythema dose) (partial). POOR. Times 
+ refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2026-12-28@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
 DTSTART:20261228T193000Z
 DTEND:20261228T200000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 673.9 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 673.9 J/m² pigment-weighted
-  dose. Absolute 21/100 (worldwide scale) · Local 93/100 (percentile within
-  this location). Peak UV 3.15 at 12:00 PM. Day total 5761.6 J/m² pigment-w
+SUMMARY:Best sun 11:30 AM-12:00 PM - 686.8 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 686.8 J/m² pigment-weighted
+  dose. Absolute 21/100 (worldwide scale) · Local 95/100 (percentile within
+  this location). Peak UV 3.15 at 12:00 PM. Day total 6157.9 J/m² pigment-w
  eighted (partial). SED 15.795 (standard erythema dose) (partial). POOR. Ti
  mes refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2026-12-29@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
 DTSTART:20261229T193000Z
 DTEND:20261229T200000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 626.2 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 626.2 J/m² pigment-weighted
-  dose. Absolute 19/100 (worldwide scale) · Local 89/100 (percentile within
-  this location). Peak UV 3.05 at 12:00 PM. Day total 5770.7 J/m² pigment-w
+SUMMARY:Best sun 11:30 AM-12:00 PM - 591.6 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 591.6 J/m² pigment-weighted
+  dose. Absolute 18/100 (worldwide scale) · Local 84/100 (percentile within
+  this location). Peak UV 3.05 at 12:00 PM. Day total 5457.6 J/m² pigment-w
  eighted (partial). SED 15.84 (standard erythema dose) (partial). POOR. Tim
  es refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2026-12-30@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
 DTSTART:20261230T150000Z
 DTEND:20261230T153000Z
 SUMMARY:Best sun 7:00 AM-7:30 AM - 5.3 J/m² pigment-weighted dose
 DESCRIPTION:Best usable sun 7:00 AM-7:30 AM - 5.3 J/m² pigment-weighted dos
- e. Absolute 4/100 (worldwide scale) · Local 36/100 (percentile within this
-  location). Peak UV 0.2 at 11:00 AM. Day total 1144.8 J/m² pigment-weighte
- d (partial). SED 1.035 (standard erythema dose) (partial). strongest windo
- w is blocked by outdoor constraints. POOR. Times refresh with each SunStac
- k run.
+ e. Absolute 4/100 (worldwide scale) · Local 35/100 (percentile within this
+  location). Peak UV 0.2 at 11:00 AM. Day total 1158 J/m² pigment-weighted 
+ (partial). SED 1.035 (standard erythema dose) (partial). strongest window 
+ is blocked by outdoor constraints. POOR. Times refresh with each SunStack 
+ run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2026-12-31@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
-DTSTART:20261231T210000Z
-DTEND:20261231T213000Z
-SUMMARY:Best sun 1:00 PM-1:30 PM - 386.4 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 1:00 PM-1:30 PM - 386.4 J/m² pigment-weighted d
- ose. Absolute 12/100 (worldwide scale) · Local 64/100 (percentile within t
- his location). Peak UV 2.35 at 2:00 PM. Day total 4151.3 J/m² pigment-weig
- hted (partial). SED 12.061 (standard erythema dose) (partial). POOR. Times
-  refresh with each SunStack run.
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-best-pacific-palisades-2027-01-01@pacific-palisades
-DTSTAMP:20261222T143448Z
-SEQUENCE:0
-DTSTART:20270101T193000Z
-DTEND:20270101T200000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 675.2 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 675.2 J/m² pigment-weighted
-  dose. Absolute 21/100 (worldwide scale) · Local 92/100 (percentile within
-  this location). Peak UV 3.4 at 12:00 PM. Day total 6194 J/m² pigment-weig
- hted (partial). SED 17.505 (standard erythema dose) (partial). POOR. Times
-  refresh with each SunStack run.
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-best-pacific-palisades-2027-01-02@pacific-palisades
-DTSTAMP:20261222T143448Z
-SEQUENCE:0
-DTSTART:20270102T193000Z
-DTEND:20270102T200000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 643.4 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 643.4 J/m² pigment-weighted
-  dose. Absolute 20/100 (worldwide scale) · Local 89/100 (percentile within
-  this location). Peak UV 3.15 at 12:00 PM. Day total 5954.4 J/m² pigment-w
- eighted (partial). SED 16.2 (standard erythema dose) (partial). POOR. Time
+DTSTART:20261231T193000Z
+DTEND:20261231T200000Z
+SUMMARY:Best sun 11:30 AM-12:00 PM - 281.1 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 281.1 J/m² pigment-weighted
+  dose. Absolute 9/100 (worldwide scale) · Local 52/100 (percentile within 
+ this location). Peak UV 2.35 at 2:00 PM. Day total 2401.8 J/m² pigment-wei
+ ghted (partial). SED 12.061 (standard erythema dose) (partial). POOR. Time
  s refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
-UID:sunstack-best-pacific-palisades-2027-01-03@pacific-palisades
-DTSTAMP:20261222T143448Z
+UID:sunstack-best-pacific-palisades-2027-01-01@pacific-palisades
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
-DTSTART:20270103T193000Z
-DTEND:20270103T200000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 719 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 719 J/m² pigment-weighted d
- ose. Absolute 22/100 (worldwide scale) · Local 95/100 (percentile within t
- his location). Peak UV 3.35 at 12:00 PM. Day total 6449.2 J/m² pigment-wei
- ghted (partial). SED 17.01 (standard erythema dose) (partial). POOR. Times
-  refresh with each SunStack run.
+DTSTART:20270101T193000Z
+DTEND:20270101T200000Z
+SUMMARY:Best sun 11:30 AM-12:00 PM - 684.6 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 684.6 J/m² pigment-weighted
+  dose. Absolute 21/100 (worldwide scale) · Local 93/100 (percentile within
+  this location). Peak UV 3.4 at 12:00 PM. Day total 6146.5 J/m² pigment-we
+ ighted (partial). SED 17.505 (standard erythema dose) (partial). POOR. Tim
+ es refresh with each SunStack run.
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-best-pacific-palisades-2027-01-02@pacific-palisades
+DTSTAMP:20261222T173054Z
+SEQUENCE:0
+DTSTART:20270102T193000Z
+DTEND:20270102T200000Z
+SUMMARY:Best sun 11:30 AM-12:00 PM - 690.3 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 690.3 J/m² pigment-weighted
+  dose. Absolute 21/100 (worldwide scale) · Local 93/100 (percentile within
+  this location). Peak UV 3.15 at 12:00 PM. Day total 6383 J/m² pigment-wei
+ ghted (partial). SED 16.2 (standard erythema dose) (partial). POOR. Times 
+ refresh with each SunStack run.
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-best-pacific-palisades-2027-01-03@pacific-palisades
+DTSTAMP:20261222T173054Z
+SEQUENCE:0
+DTSTART:20270103T183000Z
+DTEND:20270103T190000Z
+SUMMARY:Best sun 10:30 AM-11:00 AM - 155.1 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 10:30 AM-11:00 AM - 155.1 J/m² pigment-weighted
+  dose. Absolute 5/100 (worldwide scale) · Local 41/100 (percentile within 
+ this location). Peak UV 3.35 at 12:00 PM. Day total 1535.8 J/m² pigment-we
+ ighted (partial). SED 17.01 (standard erythema dose) (partial). POOR. Time
+ s refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-pacific-palisades-2027-01-04@pacific-palisades
-DTSTAMP:20261222T143448Z
+DTSTAMP:20261222T173054Z
 SEQUENCE:0
 DTSTART:20270104T193000Z
 DTEND:20270104T200000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 620.1 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 620.1 J/m² pigment-weighted
-  dose. Absolute 19/100 (worldwide scale) · Local 86/100 (percentile within
-  this location). Peak UV 2.9 at 12:00 PM. Day total 5469.2 J/m² pigment-we
+SUMMARY:Best sun 11:30 AM-12:00 PM - 711.9 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 711.9 J/m² pigment-weighted
+  dose. Absolute 22/100 (worldwide scale) · Local 94/100 (percentile within
+  this location). Peak UV 2.9 at 12:00 PM. Day total 6428.1 J/m² pigment-we
  ighted (partial). SED 14.805 (standard erythema dose) (partial). POOR. Tim
  es refresh with each SunStack run.
 END:VEVENT
