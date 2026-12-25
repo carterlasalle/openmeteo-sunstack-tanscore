@@ -15,3 +15,11 @@
   zip: '90272'
   enabled: true
   default: false
+- slug: mauna-lani
+  name: Mauna Lani, HI
+  lat: 19.946023
+  lon: -155.868045
+  timezone: Pacific/Honolulu
+  zip: '96743'
+  enabled: true
+  default: false
