@@ -415,7 +415,11 @@ def run_live_inner(
     LOG.info("Fetching live Open-Meteo sources%s", " (cache bypassed)" if fresh else "")
     results = fetch_all(cache_dir, fresh=fresh)
     write_raw(results, raw_dir)
-    source_issues = validate_live_sources(results, strict=strict)
+    source_issues = validate_live_sources(
+        results,
+        strict=strict,
+        hrrr_expected=config.hrrr_conus_covers(config.LATITUDE, config.LONGITUDE),
+    )
     for issue in source_issues:
         getattr(LOG, "error" if issue.severity == "ERROR" else "warning")(
             "[%s] %s", issue.source, issue.message
@@ -1517,6 +1521,9 @@ def main() -> None:
                     if site.slug == config.default_site().slug
                     else Path(args.site_dir) / "sites" / site.slug
                 )
+                if not (page / "data.json").exists():
+                    print(f"Skipping {site.slug}: no published page at {page}")
+                    continue
                 info = reskin_static_dir(page, site.slug)
                 print(
                     f"Reskinned {site.slug}: {info['page']} (run {info['run']}, build {info['build_sha']})"

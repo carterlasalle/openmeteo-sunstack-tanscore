@@ -646,4 +646,4 @@ gates incl. spectra + reference + CAMS credentials).
 `PRECIP_PROBABILITY_PENALTY_MAX=0.55` · wind 25/35 mph · `SKIN_TILT=0`/`AZIMUTH=180` ·
 `STRICT=1`, `REQUIRE_DIRECT_CAMS=1`, `REQUIRE_CANONICAL_SPECTRUM`, `TIERB_MANIFEST`
 (unset = no A/B claims) · sites: south-bend default (41.703293, −86.238292,
-America/Indiana/Indianapolis) + pacific-palisades via `locations.yaml`.
+America/Indiana/Indianapolis) + pacific-palisades + mauna-lani via `locations.yaml`.

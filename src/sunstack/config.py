@@ -119,6 +119,22 @@ def _validate_sites(sites: list[Site]) -> None:
             raise ValueError(f"{s.slug}: unknown timezone {s.timezone}") from exc
 
 
+# ncep_hrrr_conus is a CONUS-only model; Open-Meteo returns 400 "No data is
+# available for this location" outside this box (verified for Hawaii).
+HRRR_CONUS_LAT_MIN = 21.0
+HRRR_CONUS_LAT_MAX = 53.0
+HRRR_CONUS_LON_MIN = -134.0
+HRRR_CONUS_LON_MAX = -60.0
+
+
+def hrrr_conus_covers(lat: float, lon: float) -> bool:
+    """True when ncep_hrrr_conus is expected to serve this coordinate."""
+    return (
+        HRRR_CONUS_LAT_MIN <= lat <= HRRR_CONUS_LAT_MAX
+        and HRRR_CONUS_LON_MIN <= lon <= HRRR_CONUS_LON_MAX
+    )
+
+
 def active_sites(registry: Path | None = None) -> list[Site]:
     """Enabled sites only. Single-site runs filter to the default."""
     return [s for s in load_sites(registry) if s.enabled]

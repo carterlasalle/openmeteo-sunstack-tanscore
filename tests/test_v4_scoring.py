@@ -2033,6 +2033,30 @@ def test_validate_live_sources_counts_feeds():
     assert any(i.severity == "WARN" for i in downgraded)
 
 
+def test_hrrr_is_optional_outside_conus_coverage():
+    from sunstack.config import hrrr_conus_covers
+    from sunstack.fetch import FetchResult
+    from sunstack.validation import validate_live_sources
+
+    assert hrrr_conus_covers(34.04, -118.53) is True
+    assert hrrr_conus_covers(19.946023, -155.868045) is False
+
+    def ok(name: str) -> FetchResult:
+        return FetchResult(name, "", {}, {"hourly": {}}, None)
+
+    results = [ok("deterministic__best_match"), ok("air_quality")]
+    results += [ok(f"deterministic__m{i}") for i in range(7)]
+    results += [ok("ensemble_members__a"), ok("ensemble_members__b")]
+    results += [ok(f"ensemble_mean__m{i}") for i in range(4)]
+    results += [FetchResult("hrrr_15min", "", {}, None,
+                            "400 No data is available for this location")]
+    relaxed = validate_live_sources(results, hrrr_expected=False)
+    assert not any(i.severity == "ERROR" for i in relaxed)
+    assert any(i.severity == "WARN" and i.source == "hrrr_15min" for i in relaxed)
+    strict = validate_live_sources(results, hrrr_expected=True)
+    assert any(i.severity == "ERROR" and i.source == "hrrr_15min" for i in strict)
+
+
 def test_validate_cams_direct_grades_fields():
     from sunstack.validation import validate_cams_direct
 
