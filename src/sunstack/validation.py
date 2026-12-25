@@ -45,10 +45,17 @@ class ValidationIssue:
     message: str
 
 
-def validate_live_sources(results: Sequence[FetchResult], strict: bool = True) -> list[ValidationIssue]:
+def validate_live_sources(
+    results: Sequence[FetchResult],
+    strict: bool = True,
+    hrrr_expected: bool = True,
+) -> list[ValidationIssue]:
     issues: list[ValidationIssue] = []
     by_name = {r.name: r for r in results}
-    required_exact = ["deterministic__best_match", "hrrr_15min", "air_quality"]
+    # HRRR is CONUS-only; a site outside its domain must not fail strict mode.
+    required_exact = ["deterministic__best_match", "air_quality"]
+    if hrrr_expected:
+        required_exact.insert(1, "hrrr_15min")
     for name in required_exact:
         r = by_name.get(name)
         if r is None:

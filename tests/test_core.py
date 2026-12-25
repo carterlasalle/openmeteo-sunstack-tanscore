@@ -1183,6 +1183,55 @@ def test_reskin_static_dir_needs_no_run_data(tmp_path: Path):
     assert "dry_beach_sand" in _json.loads((page / "surfaces.json").read_text())
 
 
+def test_reskin_skips_sites_without_a_published_page(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+):
+    import json as _json
+    import sys
+
+    from sunstack import cli, config
+
+    sites = [
+        config.Site(
+            slug="south-bend", name="SB", lat=41.7, lon=-86.2,
+            timezone="America/Indiana/Indianapolis", default=True,
+        ),
+        config.Site(
+            slug="mauna-lani", name="Mauna Lani", lat=19.946023,
+            lon=-155.868045, timezone="Pacific/Honolulu",
+        ),
+    ]
+    monkeypatch.setattr(config, "active_sites", lambda *a, **k: sites)
+    monkeypatch.setattr(config, "default_site", lambda *a, **k: sites[0])
+    _ = (tmp_path / "data.json").write_text(
+        _json.dumps(
+            {
+                "run": "data/latest",
+                "summary": {
+                    "run": "20260101_000000",
+                    "created_at": "2026-01-01T00:00:00+00:00",
+                },
+                "daily": [],
+                "hourly": [],
+                "half_hour": [],
+            }
+        ),
+        encoding="utf-8",
+    )
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["sunstack", "reskin", "--site-dir", str(tmp_path),
+         "--out", str(tmp_path / "data")],
+    )
+    cli.main()
+    assert (tmp_path / "index.html").exists(), "published site is still reskinned"
+    assert not (tmp_path / "sites" / "mauna-lani").exists(), (
+        "site without a published page is skipped, not created"
+    )
+
+
 def test_daily_summary_keeps_status_and_wind_peaks():
     from sunstack.opportunity import build_daily_summary
 
