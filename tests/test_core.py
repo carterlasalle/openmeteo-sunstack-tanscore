@@ -2320,6 +2320,25 @@ def test_build_sha_unknown_off_git(monkeypatch: pytest.MonkeyPatch):
     assert build_sha() == "unknown"
 
 
+def test_build_sha_off_git_result_is_not_cached(monkeypatch: pytest.MonkeyPatch):
+    import subprocess
+
+    import sunstack.ui as _ui
+    from sunstack.build_sha import build_sha
+
+    calls: list[int] = []
+
+    def _run(args: list[str], **_kwargs: object) -> subprocess.CompletedProcess[str]:
+        calls.append(1)
+        stdout = "" if len(calls) == 1 else "abc1234\n"
+        return subprocess.CompletedProcess(args, 0, stdout=stdout, stderr="")
+
+    monkeypatch.setattr(_ui, "BUILD_SHA", None)
+    monkeypatch.setattr(subprocess, "run", _run)
+    assert build_sha() == "unknown"
+    assert build_sha() == "abc1234"
+
+
 def test_calendar_builders_skip_ragged_rows():
     # Calendar builders must survive ragged frames: empty tables, missing
     # time columns, and unparseable stamps degrade to fewer events, never
@@ -2387,12 +2406,13 @@ def test_render_static_html_falls_back_to_loaddata_anchor(monkeypatch: pytest.Mo
     # Template variants without the init() anchor must still get skin
     # wiring via the legacy loadData() anchor, never a half-swapped page.
     import sunstack.serving as _serving
+    import sunstack.ui as _ui
     from sunstack.output import render_static_html
 
     variant = _serving.HTML.replace("init();\n</script>", "loadData();\n</script>")
     assert "loadData();\n</script>" in variant
     monkeypatch.setattr(_serving, "HTML", variant)
-    monkeypatch.setattr("sunstack.ui.HTML", variant)
+    monkeypatch.setattr(_ui, "HTML", variant)
     html = render_static_html("20260923_000000")
     assert "loadData().then(initSkin);\n</script>" in html
 

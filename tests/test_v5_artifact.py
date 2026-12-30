@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Protocol, cast
 
 import pandas as pd
+import pytest
 
 
 class _ValidatorModule(Protocol):
@@ -497,6 +498,52 @@ def test_serving_reference_preferred_by_forecast_lead(tmp_path: Path) -> None:
     assert _bools(out, "local_reference_fallback")[168]
     assert _floats(out, "local_tan_score_0_100")[0] == 100.0
     assert _floats(out, "local_tan_score_0_100")[24] == 0.0
+
+
+def test_bootstrap_builds_serving_references_from_previous_runs(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from sunstack import cli, config
+
+    def _previous_runs(source_dir: Path, _cache_dir: Path, force: bool = False) -> pd.DataFrame:
+        _ = force
+        _write_serving_hindcasts(source_dir / "tables" / "openmeteo_previous_runs")
+        return pd.DataFrame({"time_utc": [pd.Timestamp("2026-06-21T17:00:00Z")]})
+
+    monkeypatch.setattr(cli, "fetch_nasa_power_history", lambda *a, **k: pd.DataFrame({"x": [1]}))
+    monkeypatch.setattr(
+        cli, "fetch_openmeteo_historical_forecast", lambda *a, **k: pd.DataFrame({"x": [1]})
+    )
+    monkeypatch.setattr(cli, "fetch_openmeteo_previous_runs", _previous_runs)
+    monkeypatch.setattr(cli, "cds_credentials_present", lambda: False)
+    monkeypatch.setattr(
+        cli, "build_training_dataset", lambda *a, **k: pd.DataFrame({"x": [1]})
+    )
+    monkeypatch.setattr(
+        cli, "prepare_nasa_training", lambda *a, **k: pd.DataFrame({"x": [1]})
+    )
+    monkeypatch.setattr(cli, "train_uv_models", lambda *a, **k: {"rows": 1})
+    monkeypatch.setattr(
+        cli, "build_local_reference", lambda *a, **k: pd.DataFrame({"x": [1]})
+    )
+    monkeypatch.setattr(
+        cli, "compute_openmeteo_model_skill", lambda *a, **k: pd.DataFrame({"x": [1]})
+    )
+
+    with config.use_site(config.default_site()):
+        _ = cli._bootstrap_inner(tmp_path, strict=False)
+
+    calibration_dir = tmp_path / "calibration"
+    manifest = cast(
+        dict[str, object],
+        json.loads((calibration_dir / "lead_reference_manifest.json").read_text(encoding="utf-8")),
+    )
+    bands = cast(list[object], manifest["bands"])
+    assert bands, "bootstrap must build lead-band serving references from fetched previous runs"
+    assert all(
+        (calibration_dir / f"local_reference_serving_{band}.parquet").exists()
+        for band in bands
+    )
 
 
 def test_serving_reference_absence_falls_back_to_legacy(

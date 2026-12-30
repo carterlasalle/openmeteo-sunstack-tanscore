@@ -240,7 +240,11 @@ def _bootstrap_inner(
     # Lead-aware serving references rebuild alongside the legacy reference so
     # fresh bootstraps never ship without them; missing hindcast inputs fall
     # back to legacy percentiles loudly at score time (no silent failure).
-    build_serving_reference(source_dir, calibration_dir, config.TIMEZONE)
+    build_serving_reference(
+        source_dir / "tables" / "openmeteo_previous_runs",
+        calibration_dir,
+        config.TIMEZONE,
+    )
     if strict and local_ref.empty:
         raise DataValidationError("Local TanScore reference climatology is empty")
 
