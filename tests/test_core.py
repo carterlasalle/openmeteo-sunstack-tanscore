@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 import time
 from collections.abc import Iterator, Mapping
 from datetime import UTC, date, datetime
@@ -1735,9 +1736,10 @@ def test_site_refresh_workflow_is_ui_only_and_secret_free():
     push_paths = (on.get("push", {}) or {}).get("paths", []) or []
     assert "src/sunstack/ui.py" in push_paths, "UI fixes publish without a forecast run"
     assert "locations.yaml" in push_paths, "registry changes re-export the picker"
-    assert "secrets." not in text and "CDSAPI" not in text, (
-        "refresh touches no credentials"
+    assert set(re.findall(r"secrets\.(\w+)", text)) <= {"PUBLISH_DEPLOY_KEY"}, (
+        "refresh holds no data-provider credentials, only the publish key"
     )
+    assert "CDSAPI" not in text
     runs = " ".join(str(s.get("run", "")) for s in wf["jobs"]["refresh"]["steps"])
     assert "sunstack reskin" in runs, (
         "refresh re-renders committed docs, never needs data/latest"

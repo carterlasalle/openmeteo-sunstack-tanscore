@@ -894,3 +894,10 @@ Surface/posture after the fix, on the same 30-min row, in the UI:
 horizontal E_DP bit-identical at 0.63116 for unknown / dry sand / fresh snow
 while the reflected term goes 0 -> 9.15 -> 48.78. Contract DoD item 6 is now
 demonstrable in the product rather than only in a fixture.
+
+## 2026-12-30 - Publish pushes rejected by branch protection
+Forecast, site-refresh and calibration jobs failed with GH006: `main`
+requires a pull request and `GITHUB_TOKEN` cannot bypass that rule. The
+publishing jobs now push over SSH with a write deploy key that the `main`
+ruleset lists as a bypass actor. The key is a `publish` environment secret
+limited to `main`. Dependabot also required uv 0.14.0, so the pin moved.
