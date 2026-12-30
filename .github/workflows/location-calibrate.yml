@@ -9,10 +9,13 @@ name: location-calibrate
     branches: [main]
     paths:
       - "locations.yaml"
+      - "src/sunstack/**"
+      - "scripts/calibrate_missing_sites.py"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: location-calibrate
@@ -39,11 +42,67 @@ jobs:
           CDSAPI_KEY: ${{ secrets.CDSAPI_KEY }}
 
       - name: Publish calibrations
+        id: publish
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f data/calibration data/sites
-          git diff --quiet --cached && echo "no changes" || git commit -m "Auto-calibrate new locations $(date -u +%Y%m%d_%H%M)"
-          git checkout -- uv.lock 2>/dev/null || true
-          git pull --rebase -X ours || git pull --rebase -X theirs
-          git push
+          auto_commit() {
+            git add -f data/calibration
+            for dir in data/sites/*/calibration; do
+              if [ -d "$dir" ]; then
+                git add -f "$dir"
+              fi
+            done
+            if git diff --quiet --cached; then
+              return 0
+            fi
+            subject="$(git log -1 --format=%s)"
+            if [[ "$subject" == "Auto-calibrate new locations"* ]]; then
+              git commit --amend --no-edit
+            else
+              git commit -m "Auto-calibrate new locations $(date -u +%Y%m%d_%H%M)"
+            fi
+          }
+
+          # Commit the first pass so rebasing onto newer main can carry it.
+          auto_commit
+          synced=false
+          for attempt in 1 2 3 4 5; do
+            git checkout -- uv.lock 2>/dev/null || true
+            git pull --rebase -X ours || {
+              git rebase --abort 2>/dev/null || true
+              git pull --rebase -X theirs
+            }
+            # Re-run against the just-updated tree: this catches sites added
+            # to locations.yaml while the job was offline and training-code
+            # fingerprint changes that invalidate existing bundles.
+            uv run python scripts/calibrate_missing_sites.py
+            auto_commit
+            git fetch origin main
+            if git merge-base --is-ancestor origin/main HEAD; then
+              synced=true
+              break
+            fi
+          done
+          if [ "$synced" != true ]; then
+            echo "main moved while calibrating; refusing stale publish" >&2
+            exit 1
+          fi
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Trigger forecast publish after calibration reconciliation
+        uses: actions/github-script@v8.0.0
+        with:
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'run.yml',
+              ref: 'main',
+            })

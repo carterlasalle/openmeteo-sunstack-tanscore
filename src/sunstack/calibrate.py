@@ -4,6 +4,9 @@ import ast
 import hashlib
 import json
 import math
+import os
+import shutil
+import uuid
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Protocol, SupportsFloat, TypedDict, cast
@@ -429,6 +432,16 @@ def build_local_reference(training: pd.DataFrame, calibration_dir: Path) -> pd.D
     )
     return ref
 
+def _write_manifest_atomic(path: Path, payload: dict[str, object]) -> None:
+    """Replace the lead-reference manifest only after its bands are complete."""
+    tmp = path.with_name(f".{path.name}.{uuid.uuid4().hex}.tmp")
+    try:
+        _ = tmp.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+        os.replace(tmp, path)
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
 def build_serving_reference(
     previous_runs_dir: Path,
     calibration_dir: Path,
@@ -461,7 +474,10 @@ def build_serving_reference(
         toa = num(out, "terrestrial_radiation")
         out["kt"] = out["ghi"] / toa.where(toa > 1)
         out["cloud"] = num(out, "cloud_cover")
-        out["temp_c"] = (num(out, "temperature_2m") - 32.0) * (5.0 / 9.0)
+        # Previous-runs tables are requested with temperature_unit=celsius
+        # (history.fetch_openmeteo_previous_runs); unlike the live Open-Meteo
+        # feed they must not go through the Fahrenheit->Celsius conversion.
+        out["temp_c"] = num(out, "temperature_2m")
         out["rh"] = num(out, "relative_humidity_2m")
         out["pressure_kpa"] = num(out, "surface_pressure") / 10.0
         out["aod55"] = num(out, "air__aerosol_optical_depth")
@@ -617,26 +633,51 @@ def build_serving_reference(
         ref["local_hour"] = local.dt.hour + local.dt.minute / 60.0
         ref["solar_elevation_deg"] = 90.0 - num(ref, "sza")
         ref["year"] = local.dt.year
-        ref.to_parquet(calibration_dir / f"local_reference_serving_{band}.parquet",
-                       index=False)
         refs[band] = ref
 
-    _ = (calibration_dir / "lead_reference_manifest.json").write_text(
-        json.dumps({
-            "bands": list(refs),
-            "row_counts": {band: len(ref) for band, ref in refs.items()},
-            "tan_score_model_version": config.TAN_SCORE_MODEL_VERSION,
-            "action_spectrum_version": config.ACTION_SPECTRUM_VERSION,
-            "spectral_backend_version": config.SPECTRAL_DEGRADED_BACKEND,
-            "temporal_semantics_version": config.TEMPORAL_SEMANTICS_VERSION,
-            "global_reference_version": config.GLOBAL_MELANOGENIC_REFERENCE_VERSION,
-            "global_reference_e_mel_wm2": config.GLOBAL_MELANOGENIC_REFERENCE_WM2,
-            "fallback": (
-                "Use local_reference.parquet when the serving lead band is unavailable."
-            ),
-        }, indent=2),
-        encoding="utf-8",
-    )
+    generations_dir = calibration_dir / "serving_reference_generations"
+    generation: str | None = None
+    if refs:
+        generation = uuid.uuid4().hex
+        gen_dir = generations_dir / generation
+        gen_dir.mkdir(parents=True, exist_ok=False)
+        try:
+            for band, ref in refs.items():
+                ref.to_parquet(gen_dir / f"local_reference_serving_{band}.parquet",
+                               index=False)
+        except BaseException:
+            # A failed rewrite must leave the previously referenced generation
+            # untouched; switch the manifest only after every band is durable.
+            shutil.rmtree(gen_dir, ignore_errors=True)
+            raise
+
+    _write_manifest_atomic(calibration_dir / "lead_reference_manifest.json", {
+        "generation": generation,
+        "bands": list(refs),
+        "row_counts": {band: len(ref) for band, ref in refs.items()},
+        "tan_score_model_version": config.TAN_SCORE_MODEL_VERSION,
+        "action_spectrum_version": config.ACTION_SPECTRUM_VERSION,
+        "spectral_backend_version": config.SPECTRAL_DEGRADED_BACKEND,
+        "temporal_semantics_version": config.TEMPORAL_SEMANTICS_VERSION,
+        "global_reference_version": config.GLOBAL_MELANOGENIC_REFERENCE_VERSION,
+        "global_reference_e_mel_wm2": config.GLOBAL_MELANOGENIC_REFERENCE_WM2,
+        "fallback": (
+            "Use local_reference.parquet when the serving lead band is unavailable."
+        ),
+    })
+    # Old generations and flat files are no longer referenced by the manifest.
+    if generations_dir.exists():
+        for child in generations_dir.iterdir():
+            if generation is not None and child.name == generation:
+                continue
+            if child.is_dir():
+                shutil.rmtree(child, ignore_errors=True)
+            else:
+                child.unlink(missing_ok=True)
+        if generation is None:
+            shutil.rmtree(generations_dir, ignore_errors=True)
+    for stale in calibration_dir.glob("local_reference_serving_*.parquet"):
+        stale.unlink(missing_ok=True)
     return refs
 
 

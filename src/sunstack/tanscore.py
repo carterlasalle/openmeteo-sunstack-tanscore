@@ -875,10 +875,23 @@ def score_forecast(
             _lead_ok = (_lead_model_ok and _lead_spec_ok and _lead_tier_ok
                         and _lead_temp_ok and _lead_refver_ok and _lead_refval_ok)
             if _lead_ok and _lead_bands is not None:
+                _lead_base = calibration_dir
+                _lead_generation = _lead_manifest.get("generation")
+                if (
+                    isinstance(_lead_generation, str)
+                    and _lead_generation
+                    and _lead_generation not in {".", ".."}
+                    and Path(_lead_generation).name == _lead_generation
+                ):
+                    _lead_base = (
+                        calibration_dir
+                        / "serving_reference_generations"
+                        / _lead_generation
+                    )
                 for _band in _lead_bands:
                     if _band not in SERVING_REFERENCE_BANDS:
                         continue
-                    _band_path = calibration_dir / f"local_reference_serving_{_band}.parquet"
+                    _band_path = _lead_base / f"local_reference_serving_{_band}.parquet"
                     if _band_path.exists():
                         _band_ref = pd.read_parquet(_band_path)
                         if not _band_ref.empty:
