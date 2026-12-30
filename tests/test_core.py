@@ -1557,8 +1557,24 @@ def test_location_calibrate_workflow_is_post_merge_only():
     assert "pull-requests" not in perms, "calibrate job needs no PR write scope"
     steps = wf["jobs"]["calibrate"]["steps"]
     runs = " ".join(str(s.get("run", "")) for s in steps)
-    assert "calibrate_missing_sites.py" in runs, (
-        "calibration bootstraps only missing sites"
+    assert runs.count("calibrate_missing_sites.py") >= 2, (
+        "calibration must rerun after syncing to latest main"
+    )
+    assert "git fetch origin main" in runs and (
+        "git merge-base --is-ancestor origin/main HEAD" in runs
+    ), "stale training code or newly added sites must be reconciled before publish"
+    assert "data/calibration_sources" not in runs, (
+        "calibration publish must not commit generated source caches"
+    )
+    assert perms.get("actions") == "write", (
+        "calibration dispatches the forecast workflow after reconciling"
+    )
+    dispatch = [
+        s for s in steps
+        if str(s.get("uses", "")).startswith("actions/github-script")
+    ]
+    assert len(dispatch) == 1 and "if" not in dispatch[0], (
+        "forecast dispatch must also retry when a previous run committed without dispatching"
     )
     assert "CDSAPI_URL" in runs or any(
         "CDSAPI_URL" in str(s.get("env", "")) for s in steps
@@ -2323,6 +2339,7 @@ def test_build_sha_unknown_off_git(monkeypatch: pytest.MonkeyPatch):
 def test_build_sha_off_git_result_is_not_cached(monkeypatch: pytest.MonkeyPatch):
     import subprocess
 
+    import sunstack.build_sha as _build_sha
     import sunstack.ui as _ui
     from sunstack.build_sha import build_sha
 
@@ -2333,7 +2350,8 @@ def test_build_sha_off_git_result_is_not_cached(monkeypatch: pytest.MonkeyPatch)
         stdout = "" if len(calls) == 1 else "abc1234\n"
         return subprocess.CompletedProcess(args, 0, stdout=stdout, stderr="")
 
-    monkeypatch.setattr(_ui, "BUILD_SHA", None)
+    monkeypatch.delitem(_ui.__dict__, "BUILD_SHA", raising=False)
+    monkeypatch.setattr(_build_sha, "_build_sha_cache", None)
     monkeypatch.setattr(subprocess, "run", _run)
     assert build_sha() == "unknown"
     assert build_sha() == "abc1234"

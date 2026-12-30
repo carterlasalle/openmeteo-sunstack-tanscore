@@ -11,7 +11,7 @@ from __future__ import annotations
 import importlib.util
 import json
 from pathlib import Path
-from typing import Protocol, cast
+from typing import Any, Protocol, cast
 
 import pandas as pd
 import pytest
@@ -446,6 +446,14 @@ def _write_serving_hindcasts(previous_runs_dir: Path) -> None:
         )
 
 
+def _serving_band_path(calibration_dir: Path, manifest: dict[str, object], band: str) -> Path:
+    generation = manifest.get("generation")
+    base = calibration_dir
+    if isinstance(generation, str) and generation:
+        base = calibration_dir / "serving_reference_generations" / generation
+    return base / f"local_reference_serving_{band}.parquet"
+
+
 def _write_legacy_reference(calibration_dir: Path) -> None:
     from sunstack import config
 
@@ -488,7 +496,7 @@ def test_serving_reference_preferred_by_forecast_lead(tmp_path: Path) -> None:
     assert set(bands) == set(refs)
     assert all(band in row_counts and row_counts[band] > 0 for band in refs)
     assert all(
-        (calibration_dir / f"local_reference_serving_{band}.parquet").exists()
+        _serving_band_path(calibration_dir, manifest, band).exists()
         for band in refs
     )
 
@@ -538,12 +546,166 @@ def test_bootstrap_builds_serving_references_from_previous_runs(
         dict[str, object],
         json.loads((calibration_dir / "lead_reference_manifest.json").read_text(encoding="utf-8")),
     )
-    bands = cast(list[object], manifest["bands"])
+    bands_raw = cast(list[object], manifest["bands"])
+    assert all(isinstance(band, str) for band in bands_raw)
+    bands = cast(list[str], bands_raw)
     assert bands, "bootstrap must build lead-band serving references from fetched previous runs"
     assert all(
-        (calibration_dir / f"local_reference_serving_{band}.parquet").exists()
+        _serving_band_path(calibration_dir, manifest, band).exists()
         for band in bands
     )
+
+
+def test_serving_reference_uses_celsius_previous_run_temperature(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import numpy as np
+
+    from sunstack import calibrate, config
+
+    previous_runs_dir = tmp_path / "previous_runs"
+    previous_runs_dir.mkdir()
+    rows = 32
+    frame = {
+        "time_utc": pd.date_range("2026-06-21T17:00:00Z", periods=rows, freq="min"),
+        "elevation_m": [220.0] * rows,
+        "cloud_cover": [20.0] * rows,
+        "shortwave_radiation": [600.0] * rows,
+        "diffuse_radiation": [100.0] * rows,
+        "direct_normal_irradiance": [500.0] * rows,
+        "terrestrial_radiation": [800.0] * rows,
+        "uv_index": [5.0] * rows,
+        "temperature_2m": [20.0] * rows,
+        "relative_humidity_2m": [50.0] * rows,
+        "surface_pressure": [1010.0] * rows,
+    }
+    for model in config.PREVIOUS_RUN_MODELS:
+        _ = pd.DataFrame(frame).to_parquet(
+            previous_runs_dir / f"previous_runs__{model}.parquet", index=False
+        )
+
+    class _TempModel:
+        def predict(self, x: pd.DataFrame) -> np.ndarray:
+            return x["temp_c"].to_numpy() * 0.1
+
+    class _ConstModel:
+        def predict(self, x: pd.DataFrame) -> np.ndarray:
+            return np.full(len(x), 0.5)
+
+    bundle = {
+        "features": ["temp_c"],
+        "uva_model": _TempModel(),
+        "uvb_model": _ConstModel(),
+        "manifest": {"model_version": config.TAN_SCORE_MODEL_VERSION},
+    }
+    calibration_dir = tmp_path / "calibration"
+    calibration_dir.mkdir()
+    _ = (calibration_dir / "uva_uvb_models.joblib").write_bytes(b"fake")
+    monkeypatch.setattr(calibrate.joblib, "load", lambda _path: bundle)
+
+    refs = calibrate.build_serving_reference(
+        previous_runs_dir, calibration_dir, "America/Indiana/Indianapolis"
+    )
+    assert refs
+    for frame_ref in refs.values():
+        # 20 C -> 2.0 UVA; the old Fahrenheit conversion produced -6.7 C and 0.
+        assert _floats(frame_ref, "uva")[0] == pytest.approx(2.0)
+
+
+def test_serving_reference_failed_band_write_keeps_previous_generation(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from sunstack.calibrate import build_serving_reference
+    from sunstack.tanscore import score_forecast
+
+    calibration_dir = tmp_path / "calibration"
+    previous_runs_dir = tmp_path / "previous_runs"
+    _write_serving_hindcasts(previous_runs_dir)
+    _ = build_serving_reference(
+        previous_runs_dir, calibration_dir, "America/Indiana/Indianapolis"
+    )
+    manifest_path = calibration_dir / "lead_reference_manifest.json"
+    before = manifest_path.read_text(encoding="utf-8")
+    generations_dir = calibration_dir / "serving_reference_generations"
+    old_generations = {p.name for p in generations_dir.iterdir()}
+
+    original = pd.DataFrame.to_parquet
+
+    def _fail_second_band(self: pd.DataFrame, path: Any, *args: Any, **kwargs: Any) -> None:
+        if str(path).endswith("local_reference_serving_24_72h.parquet"):
+            raise OSError("disk full")
+        _ = original(self, path, *args, **kwargs)
+
+    monkeypatch.setattr(pd.DataFrame, "to_parquet", _fail_second_band)
+    with pytest.raises(OSError, match="disk full"):
+        _ = build_serving_reference(
+            previous_runs_dir, calibration_dir, "America/Indiana/Indianapolis"
+        )
+
+    assert manifest_path.read_text(encoding="utf-8") == before
+    assert {p.name for p in generations_dir.iterdir()} == old_generations
+    out = score_forecast(_reference_forecast(169), calibration_dir)
+    assert not _bools(out, "local_reference_fallback")[0]
+
+
+def test_calibrate_missing_sites_rejects_incomplete_serving_references(tmp_path: Path) -> None:
+    import importlib.util
+    import sys
+
+    import joblib
+    import sklearn
+
+    from sunstack import config
+    from sunstack.calibrate import build_serving_reference, training_code_fingerprint
+
+    spec = importlib.util.spec_from_file_location(
+        "calibrate_missing_sites", "scripts/calibrate_missing_sites.py"
+    )
+    assert spec is not None and spec.loader is not None
+    raw = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = raw
+    spec.loader.exec_module(raw)
+
+    class _CalibrationScript(Protocol):
+        def _calibration_complete(self, calibration_dir: Path) -> bool: ...
+
+    script = cast(_CalibrationScript, cast(object, raw))
+
+    calibration_dir = tmp_path / "calibration"
+    previous_runs_dir = tmp_path / "previous_runs"
+    _write_serving_hindcasts(previous_runs_dir)
+    _ = build_serving_reference(
+        previous_runs_dir, calibration_dir, "America/Indiana/Indianapolis"
+    )
+    _write_legacy_reference(calibration_dir)
+    _ = joblib.dump(
+        {
+            "manifest": {
+                "model_version": config.TAN_SCORE_MODEL_VERSION,
+                "training_code_sha256": training_code_fingerprint(),
+                "sklearn_version": sklearn.__version__,
+            }
+        },
+        calibration_dir / "uva_uvb_models.joblib",
+    )
+
+    assert script._calibration_complete(calibration_dir) is True
+
+    manifest_path = calibration_dir / "lead_reference_manifest.json"
+    manifest = cast(dict[str, object], json.loads(manifest_path.read_text(encoding="utf-8")))
+    _ = manifest_path.write_text(json.dumps({**manifest, "bands": []}), encoding="utf-8")
+    assert script._calibration_complete(calibration_dir) is False
+
+    _ = manifest_path.write_text(json.dumps({**manifest, "generation": "missing"}), encoding="utf-8")
+    assert script._calibration_complete(calibration_dir) is False
+
+    _ = manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+    version_path = calibration_dir / "local_reference_version.json"
+    version = cast(dict[str, object], json.loads(version_path.read_text(encoding="utf-8")))
+    _ = version_path.write_text(
+        json.dumps({**version, "tan_score_model_version": "stale"}), encoding="utf-8"
+    )
+    assert script._calibration_complete(calibration_dir) is False
 
 
 def test_serving_reference_absence_falls_back_to_legacy(
