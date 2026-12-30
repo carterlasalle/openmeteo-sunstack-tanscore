@@ -1736,7 +1736,7 @@ def test_site_refresh_workflow_is_ui_only_and_secret_free():
     push_paths = (on.get("push", {}) or {}).get("paths", []) or []
     assert "src/sunstack/ui.py" in push_paths, "UI fixes publish without a forecast run"
     assert "locations.yaml" in push_paths, "registry changes re-export the picker"
-    assert set(re.findall(r"secrets\.(\w+)", text)) <= {"PUBLISH_DEPLOY_KEY"}, (
+    assert set(re.findall(r"secrets(?:\.|\[\W)(\w+)", text)) <= {"PUBLISH_DEPLOY_KEY"}, (
         "refresh holds no data-provider credentials, only the publish key"
     )
     assert "CDSAPI" not in text

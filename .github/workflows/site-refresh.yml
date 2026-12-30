@@ -1,9 +1,10 @@
 name: site-refresh
 
 # UI/backend only: re-export the static site from the latest forecast data.
-# No fetch, no secrets, no forecast — runs fast (~1 min). Fires after every
-# successful forecast-run via workflow_run (fresh data is in docs/ by then),
-# on push touching UI/export code, and on manual dispatch.
+# No fetch, no provider credentials, no forecast; runs fast (~1 min). Fires after
+# every successful forecast-run outside pull requests via workflow_run (fresh
+# data is in docs/ by then), on push touching UI/export code, and on manual
+# dispatch.
 "on":
   push:
     branches: [main]
@@ -35,7 +36,10 @@ concurrency:
 
 jobs:
   refresh:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event != 'pull_request')
     environment: ${{ github.ref == 'refs/heads/main' && 'publish' || '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
