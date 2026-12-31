@@ -35,13 +35,12 @@ jobs:
         id: validate
         env:
           GH_TOKEN: ${{ github.token }}
-          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         # The proposal is read as data through the API, so no commit from the
         # pull request ever enters this checkout.
         run: |
           gh api -H "Accept: application/vnd.github.raw+json" \
-            "repos/$HEAD_REPO/contents/locations.yaml?ref=$HEAD_SHA" > /tmp/proposed.yaml
+            "repos/$GITHUB_REPOSITORY/contents/locations.yaml?ref=refs/pull/$PR_NUMBER/head" > /tmp/proposed.yaml
           uv run python scripts/validate_locations.py --base locations.yaml --proposed /tmp/proposed.yaml > /tmp/intake.md
           cat /tmp/intake.md >> "$GITHUB_STEP_SUMMARY"
 
