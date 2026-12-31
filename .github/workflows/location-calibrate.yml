@@ -55,6 +55,14 @@ jobs:
           key: cams-eac4-${{ hashFiles('locations.yaml', 'src/sunstack/config.py', 'src/sunstack/history.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: cams-eac4-${{ hashFiles('locations.yaml', 'src/sunstack/config.py', 'src/sunstack/history.py') }}-
 
+      - name: Delete abandoned Copernicus requests
+        timeout-minutes: 5
+        continue-on-error: true
+        run: uv run python scripts/purge_abandoned_ads.py
+        env:
+          CDSAPI_URL: ${{ secrets.CDSAPI_URL }}
+          CDSAPI_KEY: ${{ secrets.CDSAPI_KEY }}
+
       - name: Bootstrap missing site calibrations
         id: bootstrap
         timeout-minutes: 300
