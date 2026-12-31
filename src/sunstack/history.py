@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import contextlib
 import importlib
 import json
 import math
@@ -505,6 +506,7 @@ class _CdsResult(Protocol):
 
     def update(self) -> None: ...
     def download(self, target: str) -> None: ...
+    def delete(self) -> object: ...
 
 
 class _CdsClient(Protocol):
@@ -673,8 +675,21 @@ def retrieve_cams(
             raise
         req["format"] = req.pop("data_format")
         result = client.retrieve(dataset, req)
-    rid = result.reply.get("request_id", "unknown")
+    rid = str(result.reply.get("request_id", "unknown"))
     print(f"Request ID is {rid}")
+    try:
+        _await_cams(result, dataset, rid, target, limit)
+    except BaseException:
+        # An abandoned job stays in the account's ADS queue, and a full queue
+        # rejects every later submission.
+        with contextlib.suppress(Exception):
+            _ = result.delete()
+        raise
+
+
+def _await_cams(
+    result: _CdsResult, dataset: str, rid: str, target: Path, limit: int
+) -> None:
     start = time.monotonic()
     # Opaque status token from the CDS client, compared for change only.
     last_state: object = None
@@ -822,7 +837,9 @@ def fetch_cams_cycle(
     """One cycle attempt: group requests with per-variable fallback.
 
     Returns (frames, complete); complete means every group yielded data
-    (already-downloaded files count). Manifest entries get a cycle tag.
+    (already-downloaded files count). Manifest entries get a cycle tag. A
+    request that times out ends the attempt, so the caller moves to an older
+    cycle.
     """
     frames: list[pd.DataFrame] = []
     entries: list[dict[str, Any]] = []
@@ -839,18 +856,32 @@ def fetch_cams_cycle(
             "area": _cams_area(),
         }
 
+    def retrieve(variables: list[str], destination: Path) -> None:
+        retrieve_cams(
+            client, CAMS_FORECAST_DATASET, request_for(variables), destination,
+            timeout_s=config.CAMS_FORECAST_TIMEOUT_S,
+        )
+
+    stalled = False
     for group, variables in config.CAMS_FORECAST_VARIABLE_GROUPS.items():
+        if stalled:
+            complete = False
+            break
         target = raw_dir / f"cams_{cycle_date:%Y%m%d}_{cycle[:2]}z__{group}.netcdf_zip"
         extract = raw_dir / f"extract__{group}"
         group_ok = target.exists() and not force
         yielded = False
         if not group_ok:
             try:
-                retrieve_cams(client, CAMS_FORECAST_DATASET, request_for(variables), target)
+                retrieve(variables, target)
                 group_ok = True
                 entries.append({"group": group, "variables": variables, "ok": True, "mode": "group"})
             except (OSError, RuntimeError, ValueError) as exc:  # ADS/network/provider failure: record entry, try singles or next cycle
                 entries.append({"group": group, "variables": variables, "ok": False, "mode": "group", "error": str(exc)})
+                if isinstance(exc, TimeoutError):
+                    print(f"WARN direct CAMS group {group} timed out; leaving this cycle: {exc}")
+                    stalled, complete = True, False
+                    continue
                 if _is_unpublished_cycle_error(exc):
                     print(f"WARN direct CAMS group {group} hit unpublished cycle; skipping single-variable retries.")
                     complete = False
@@ -868,7 +899,7 @@ def fetch_cams_cycle(
             vextract = raw_dir / f"extract__{group}__{_sanitize(variable)}"
             try:
                 if not vtarget.exists() or force:
-                    retrieve_cams(client, CAMS_FORECAST_DATASET, request_for([variable]), vtarget)
+                    retrieve([variable], vtarget)
                 frame = normalize_cams_netcdf_zip(vtarget, vextract, "cams_direct_forecast")
                 if frame.empty:
                     raise RuntimeError("download parsed to an empty table")
@@ -878,6 +909,9 @@ def fetch_cams_cycle(
             except (OSError, RuntimeError, ValueError) as exc:  # per-variable CAMS failure: record entry, continue with other variables
                 entries.append({"group": group, "variable": variable, "ok": False, "mode": "single-variable", "error": str(exc)})
                 print(f"ERROR direct CAMS variable {variable}: {exc}")
+                if isinstance(exc, TimeoutError):
+                    stalled = True
+                    break
         complete = complete and yielded
     tag = f"{cycle_date.isoformat()}T{cycle}Z"
     for entry in entries:

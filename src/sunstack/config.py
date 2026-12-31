@@ -413,6 +413,9 @@ CAMS_EAC4_START_YEAR = int(os.getenv("SUNSTACK_CAMS_EAC4_START_YEAR", "2003"))
 CAMS_EAC4_END_YEAR = int(os.getenv("SUNSTACK_CAMS_EAC4_END_YEAR", "2025"))
 CAMS_REQUEST_TIMEOUT_S = int(os.getenv("SUNSTACK_CAMS_TIMEOUT_S", "1800"))
 CAMS_EAC4_WORKERS = int(os.getenv("SUNSTACK_CAMS_WORKERS", "3"))
+# A forecast-cycle request that ADS serves finishes within two minutes; one it
+# accepts and never starts would otherwise hold the run until the long timeout.
+CAMS_FORECAST_TIMEOUT_S = 600
 # ADS rejects a submission outright while the account already has too many
 # requests queued, so an EAC4 year waits and submits again.
 CAMS_REJECTED_WAIT_S = 600

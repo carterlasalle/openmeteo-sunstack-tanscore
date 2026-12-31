@@ -5,7 +5,7 @@ import time
 from collections.abc import Iterator, Mapping
 from datetime import UTC, date, datetime
 from pathlib import Path
-from typing import Required, TypedDict, cast, override
+from typing import Never, Required, TypedDict, cast, override
 
 import numpy as np
 import pandas as pd
@@ -559,7 +559,8 @@ def test_cams_group_unpublished_skips_single_retries(monkeypatch: pytest.MonkeyP
     calls: list[str | list[str]] = []
 
     def fake_retrieve(
-        _client: object, _dataset: str, request: dict[str, object], _target: Path
+        _client: object, _dataset: str, request: dict[str, object], _target: Path,
+        timeout_s: int | None = None,
     ) -> None:
         variable = request["variable"]
         # `list[str]` is a parameterized generic and cannot be passed to
@@ -585,6 +586,9 @@ def test_cams_group_unpublished_skips_single_retries(monkeypatch: pytest.MonkeyP
         def __init__(self) -> None:
             self.reply: dict[str, object] = {}
 
+        def delete(self) -> None:
+            raise AssertionError("the inert job is never deleted")
+
         def update(self) -> None:
             raise AssertionError("the inert job is never polled")
 
@@ -607,6 +611,31 @@ def test_cams_group_unpublished_skips_single_retries(monkeypatch: pytest.MonkeyP
     assert len(group_calls) == len(history.config.CAMS_FORECAST_VARIABLE_GROUPS)
     assert single_calls == []
     assert frames == [] and complete is False
+
+
+def test_cams_cycle_stops_at_the_first_stalled_request(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
+    from sunstack import history
+
+    calls: list[int | None] = []
+
+    def stalled(
+        _client: object, _dataset: str, _request: dict[str, object], _target: Path,
+        timeout_s: int | None = None,
+    ) -> None:
+        calls.append(timeout_s)
+        raise TimeoutError("still 'accepted'")
+
+    class Unused:
+        def retrieve(self, dataset: str, request: dict[str, object]) -> Never:
+            raise AssertionError(f"retrieve_cams is replaced: {dataset} {request}")
+
+    monkeypatch.setattr(history, "retrieve_cams", stalled)
+    frames, complete = history.fetch_cams_cycle(
+        tmp_path, Unused(), [], date(2026, 12, 30), "12:00", False,
+    )
+
+    assert frames == [] and complete is False
+    assert calls == [history.config.CAMS_FORECAST_TIMEOUT_S]
 
 
 def test_cams_forecast_falls_back_to_older_cycle(monkeypatch: pytest.MonkeyPatch, tmp_path: Path):
@@ -670,12 +699,17 @@ def test_cams_retrieve_abandons_stalled_request(tmp_path: Path, monkeypatch: pyt
 
     monkeypatch.setattr(time, "sleep", _no_sleep)
 
+    deleted: list[bool] = []
+
     class Stuck:
         def __init__(self) -> None:
             self.reply: dict[str, object] = {"state": "queued", "request_id": "r1"}
 
         def update(self) -> None:
             pass
+
+        def delete(self) -> None:
+            deleted.append(True)
 
         def download(self, target: str) -> None:
             raise AssertionError(f"must not download a stalled job to {target}")
@@ -694,6 +728,7 @@ def test_cams_retrieve_abandons_stalled_request(tmp_path: Path, monkeypatch: pyt
         assert "r1" in str(exc)
     else:
         raise AssertionError("stalled request must raise TimeoutError")
+    assert deleted, "an abandoned job must leave the ADS queue"
 
 
 def test_request_diagnoses_empty_and_garbled_bodies():
@@ -764,6 +799,9 @@ def test_cams_retrieve_polls_to_completion(tmp_path: Path, monkeypatch: pytest.M
             self.reply: dict[str, object] = {"state": "accepted", "request_id": "r2"}
             self.states: Iterator[str] = iter(["queued", "running", "completed"])
 
+        def delete(self) -> None:
+            raise AssertionError("a completed job is not abandoned")
+
         def update(self) -> None:
             self.reply = {"state": next(self.states), "request_id": "r2"}
 
@@ -796,6 +834,9 @@ def test_cams_retrieve_falls_back_on_format_rejection(tmp_path: Path, monkeypatc
         def __init__(self) -> None:
             self.reply: dict[str, object] = {"state": "completed", "request_id": "r3"}
 
+        def delete(self) -> None:
+            raise AssertionError("a completed job is not abandoned")
+
         def update(self) -> None:
             pass
 
@@ -825,7 +866,7 @@ def test_cams_manifest_records_failed_attempts(tmp_path: Path, monkeypatch: pyte
 
     def boom(
         _client: object, _dataset: str, _request: dict[str, object], _target: Path,
-        _timeout_s: int | None = None,
+        timeout_s: int | None = None,
     ) -> None:
         raise RuntimeError("simulated ADS outage")
 
