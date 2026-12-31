@@ -2883,3 +2883,14 @@ def test_ads_purge_deletes_only_old_queued_reanalysis_requests():
 
     assert module.purge(Queue(), datetime(2026, 12, 31, 12, tzinfo=UTC)) == 1
     assert deleted == ["old"]
+
+
+@pytest.mark.parametrize(("rows", "approximate"), [(0, True), (67208, False), (None, False)])
+def test_calibration_without_cams_history_is_approximate(
+    tmp_path: Path, rows: int | None, approximate: bool
+):
+    from sunstack.cli import calibration_is_approximate
+
+    if rows is not None:
+        _ = (tmp_path / "calibration_summary.json").write_text(f'{{"cams_eac4_rows": {rows}}}')
+    assert calibration_is_approximate(tmp_path) is approximate

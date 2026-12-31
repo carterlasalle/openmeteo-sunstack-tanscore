@@ -159,6 +159,17 @@ def calibration_paths(
     return _calibration_paths(root, site_slug)
 
 
+def calibration_is_approximate(calibration_dir: Path) -> bool:
+    """True when the models were trained without the CAMS EAC4 history."""
+    try:
+        raw = cast(object, json.loads(
+            (calibration_dir / "calibration_summary.json").read_text(encoding="utf-8")
+        ))
+    except (OSError, ValueError):
+        return False
+    return isinstance(raw, dict) and cast("dict[str, object]", raw).get("cams_eac4_rows") == 0
+
+
 def bootstrap(
     root: Path,
     force: bool = False,
@@ -678,6 +689,7 @@ def run_live_inner(
         # All cycles contributing rows (audit: iloc[0] hid mixed-cycle runs).
         "cams_cycles_used": sorted(cams_direct["cams_cycle"].dropna().astype(str).unique().tolist()) if "cams_cycle" in cams_direct and len(cams_direct) else [],
         "calibration_available": (calibration_dir / "uva_uvb_models.joblib").exists(),
+        "calibration_approximate": calibration_is_approximate(calibration_dir),
         "calibration_tier": str(tan_hourly["tan_calibration_tier"].iloc[0]) if "tan_calibration_tier" in tan_hourly and len(tan_hourly) else None,
         "source_health": source_health,
         "validation_issues": _issue_dicts(
