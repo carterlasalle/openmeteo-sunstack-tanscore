@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import contextlib
 import importlib
 import json
 import math
@@ -505,6 +506,7 @@ class _CdsResult(Protocol):
 
     def update(self) -> None: ...
     def download(self, target: str) -> None: ...
+    def delete(self) -> object: ...
 
 
 class _CdsClient(Protocol):
@@ -673,8 +675,21 @@ def retrieve_cams(
             raise
         req["format"] = req.pop("data_format")
         result = client.retrieve(dataset, req)
-    rid = result.reply.get("request_id", "unknown")
+    rid = str(result.reply.get("request_id", "unknown"))
     print(f"Request ID is {rid}")
+    try:
+        _await_cams(result, dataset, rid, target, limit)
+    except BaseException:
+        # An abandoned job stays in the account's ADS queue, and a full queue
+        # rejects every later submission.
+        with contextlib.suppress(Exception):
+            _ = result.delete()
+        raise
+
+
+def _await_cams(
+    result: _CdsResult, dataset: str, rid: str, target: Path, limit: int
+) -> None:
     start = time.monotonic()
     # Opaque status token from the CDS client, compared for change only.
     last_state: object = None
