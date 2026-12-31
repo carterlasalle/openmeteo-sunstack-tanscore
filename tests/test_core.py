@@ -638,6 +638,39 @@ def test_cams_cycle_stops_at_the_first_stalled_request(tmp_path: Path, monkeypat
     assert calls == [history.config.CAMS_FORECAST_TIMEOUT_S]
 
 
+def test_cams_cycle_is_incomplete_after_a_stalled_single_variable(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+):
+    from sunstack import history
+
+    last = list(history.config.CAMS_FORECAST_VARIABLE_GROUPS.values())[-1]
+
+    def retrieve(
+        _client: object, _dataset: str, request: dict[str, object], _target: Path,
+        timeout_s: int | None = None,
+    ) -> None:
+        variables = request["variable"]
+        if variables == last:
+            raise RuntimeError("group rejected")
+        if variables == [last[-1]]:
+            raise TimeoutError("still 'accepted'")
+
+    def parsed(*_args: object) -> pd.DataFrame:
+        return pd.DataFrame({"time_utc": [pd.Timestamp("2026-12-30T12:00Z")]})
+
+    class Unused:
+        def retrieve(self, dataset: str, request: dict[str, object]) -> Never:
+            raise AssertionError(f"retrieve_cams is replaced: {dataset} {request}")
+
+    monkeypatch.setattr(history, "retrieve_cams", retrieve)
+    monkeypatch.setattr(history, "normalize_cams_netcdf_zip", parsed)
+    frames, complete = history.fetch_cams_cycle(
+        tmp_path, Unused(), [], date(2026, 12, 30), "12:00", True,
+    )
+
+    assert frames and complete is False
+
+
 def test_cams_forecast_falls_back_to_older_cycle(monkeypatch: pytest.MonkeyPatch, tmp_path: Path):
     from sunstack import history
 

@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import contextlib
 import importlib
 import json
 import math
@@ -681,9 +680,13 @@ def retrieve_cams(
         _await_cams(result, dataset, rid, target, limit)
     except BaseException:
         # An abandoned job stays in the account's ADS queue, and a full queue
-        # rejects every later submission.
-        with contextlib.suppress(Exception):
-            _ = result.delete()
+        # rejects every later submission. A completed job holds no queue slot,
+        # and ADS can serve its result to the next identical request.
+        if result.reply.get("state") != "completed":
+            try:
+                _ = result.delete()
+            except Exception as exc:  # noqa: BLE001 - keep the original error
+                print(f"WARN CAMS request {rid} was not deleted: {exc}")
         raise
 
 
@@ -910,7 +913,7 @@ def fetch_cams_cycle(
                 entries.append({"group": group, "variable": variable, "ok": False, "mode": "single-variable", "error": str(exc)})
                 print(f"ERROR direct CAMS variable {variable}: {exc}")
                 if isinstance(exc, TimeoutError):
-                    stalled = True
+                    stalled, complete = True, False
                     break
         complete = complete and yielded
     tag = f"{cycle_date.isoformat()}T{cycle}Z"
