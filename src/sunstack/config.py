@@ -593,7 +593,6 @@ CAMS_FORECAST_VARIABLE_GROUPS = {
     "uv": [
         "uv_biologically_effective_dose",
         "uv_biologically_effective_dose_clear_sky",
-        "downward_uv_radiation_at_the_surface",
     ],
     "spectral_aod": [
         "total_aerosol_optical_depth_340nm", "total_aerosol_optical_depth_355nm",
@@ -617,7 +616,11 @@ CAMS_FORECAST_VARIABLE_GROUPS = {
     "radiation_context": [
         "direct_solar_radiation", "surface_solar_radiation_downwards",
     ],
+    "uv_downward": ["downward_uv_radiation_at_the_surface"],
 }
+# Diagnostic fields that scoring does without. A failure here neither costs the
+# cycle nor triggers further requests. Keep these groups last.
+CAMS_FORECAST_OPTIONAL_GROUPS = frozenset({"uv_downward"})
 
 CAMS_EAC4_VARIABLES = [
     "total_aerosol_optical_depth_469nm", "total_aerosol_optical_depth_550nm",
