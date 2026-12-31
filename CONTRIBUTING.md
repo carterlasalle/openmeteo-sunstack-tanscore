@@ -131,3 +131,10 @@ Do not disclose credentials, token values, or sensitive incident data in a
 public issue or pull request. Revoke exposed credentials immediately. For a
 security-sensitive change, document the trust boundary and rollback plan in
 the pull request. See [SECURITY.md](SECURITY.md).
+
+## Publishing from Actions
+
+The publishing workflows push generated data to `main` with the write deploy
+key in the `PUBLISH_DEPLOY_KEY` secret of the `publish` environment. The
+`main` ruleset lets deploy keys bypass the pull-request requirement. A fork
+must create its own key, or leave `main` unprotected.
