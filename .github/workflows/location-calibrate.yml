@@ -11,6 +11,10 @@ name: location-calibrate
       - "locations.yaml"
       - "src/sunstack/**"
       - "scripts/calibrate_missing_sites.py"
+  # Copernicus can queue EAC4 years past one job; each scheduled run resumes
+  # from the cached years and does nothing once every site is calibrated.
+  schedule:
+    - cron: "41 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -138,8 +142,11 @@ jobs:
 
       - name: Trigger forecast publish after calibration reconciliation
         uses: actions/github-script@v8.0.0
+        env:
+          PUSHED: ${{ steps.publish.outputs.pushed }}
         with:
           script: |
+            if (context.eventName === 'schedule' && process.env.PUSHED !== 'true') return
             await github.rest.actions.createWorkflowDispatch({
               owner: context.repo.owner,
               repo: context.repo.repo,
