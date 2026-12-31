@@ -115,14 +115,16 @@ note in the log records that display rounding can hide sub-threshold spreads.
 
 ### 1.3 Direct CAMS (Copernicus ADS — the spectral backbone)
 
-Dataset `cams-global-atmospheric-composition-forecasts` via `cdsapi`, 5 request
+Dataset `cams-global-atmospheric-composition-forecasts` via `cdsapi`, 6 request
 groups isolating incompatibilities (`config.CAMS_FORECAST_VARIABLE_GROUPS`):
 
-- **uv**: `uv_biologically_effective_dose`, `..._clear_sky`, `downward_uv_radiation_at_the_surface`
+- **uv**: `uv_biologically_effective_dose`, `..._clear_sky`
 - **spectral_aod**: total + absorption AOD at **340/355/380/400 nm** (8 fields)
 - **aerosol_optics**: SSA + asymmetry factor at 340/355/380/400 nm (8 fields)
 - **columns**: total-column ozone, water vapour, cloud liquid/ice water, forecast albedo, total cloud
 - **radiation_context**: direct + downward surface solar radiation
+- **uv_downward** (optional): `downward_uv_radiation_at_the_surface`, requested
+  last; its failure does not make a cycle incomplete
 
 Strict mode requires the spectral AOD pair around the UVA band plus total-column
 ozone; without ADS credentials the run fails loudly (`DataValidationError` + FATAL

@@ -898,7 +898,8 @@ def fetch_cams_cycle(
             if not frame.empty:
                 frames.append(frame)
                 yielded = True
-            complete = complete and yielded
+            if group not in config.CAMS_FORECAST_OPTIONAL_GROUPS:
+                complete = complete and yielded
             continue
         for variable in variables:
             vtarget = raw_dir / f"cams_{cycle_date:%Y%m%d}_{cycle[:2]}z__{group}__{_sanitize(variable)}.netcdf_zip"
