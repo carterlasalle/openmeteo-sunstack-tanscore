@@ -881,6 +881,9 @@ def fetch_cams_cycle(
                 entries.append({"group": group, "variables": variables, "ok": True, "mode": "group"})
             except (OSError, RuntimeError, ValueError) as exc:  # ADS/network/provider failure: record entry, try singles or next cycle
                 entries.append({"group": group, "variables": variables, "ok": False, "mode": "group", "error": str(exc)})
+                if group in config.CAMS_FORECAST_OPTIONAL_GROUPS:
+                    print(f"WARN direct CAMS optional group {group} failed: {exc}")
+                    continue
                 if isinstance(exc, TimeoutError):
                     print(f"WARN direct CAMS group {group} timed out; leaving this cycle: {exc}")
                     stalled, complete = True, False

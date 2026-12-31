@@ -606,10 +606,7 @@ def test_cams_group_unpublished_skips_single_retries(monkeypatch: pytest.MonkeyP
         Path("/tmp/nonexistent-cams-test"),
         InertClient(), manifest, date(2026, 9, 24), "12:00", True,
     )
-    group_calls = [c for c in calls if len(c) > 1]
-    single_calls = [c for c in calls if len(c) == 1]
-    assert len(group_calls) == len(history.config.CAMS_FORECAST_VARIABLE_GROUPS)
-    assert single_calls == []
+    assert calls == list(history.config.CAMS_FORECAST_VARIABLE_GROUPS.values())
     assert frames == [] and complete is False
 
 
@@ -643,7 +640,7 @@ def test_cams_cycle_is_incomplete_after_a_stalled_single_variable(
 ):
     from sunstack import history
 
-    last = list(history.config.CAMS_FORECAST_VARIABLE_GROUPS.values())[-1]
+    last = history.config.CAMS_FORECAST_VARIABLE_GROUPS["radiation_context"]
 
     def retrieve(
         _client: object, _dataset: str, request: dict[str, object], _target: Path,
@@ -669,6 +666,39 @@ def test_cams_cycle_is_incomplete_after_a_stalled_single_variable(
     )
 
     assert frames and complete is False
+
+
+def test_cams_cycle_stays_complete_when_only_an_optional_group_stalls(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+):
+    from sunstack import history
+
+    optional = history.config.CAMS_FORECAST_VARIABLE_GROUPS["uv_downward"]
+    calls: list[object] = []
+
+    def retrieve(
+        _client: object, _dataset: str, request: dict[str, object], _target: Path,
+        timeout_s: int | None = None,
+    ) -> None:
+        calls.append(request["variable"])
+        if request["variable"] == optional:
+            raise TimeoutError("still 'accepted'")
+
+    def parsed(*_args: object) -> pd.DataFrame:
+        return pd.DataFrame({"time_utc": [pd.Timestamp("2026-12-30T12:00Z")]})
+
+    class Unused:
+        def retrieve(self, dataset: str, request: dict[str, object]) -> Never:
+            raise AssertionError(f"retrieve_cams is replaced: {dataset} {request}")
+
+    monkeypatch.setattr(history, "retrieve_cams", retrieve)
+    monkeypatch.setattr(history, "normalize_cams_netcdf_zip", parsed)
+    frames, complete = history.fetch_cams_cycle(
+        tmp_path, Unused(), [], date(2026, 12, 30), "12:00", True,
+    )
+
+    assert frames and complete is True
+    assert calls.count(optional) == 1
 
 
 def test_cams_forecast_falls_back_to_older_cycle(monkeypatch: pytest.MonkeyPatch, tmp_path: Path):
