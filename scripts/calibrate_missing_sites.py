@@ -177,7 +177,12 @@ def main() -> int:
         _, calibration_dir, _ = calibration_paths(Path("data"), slug)
         if _bundle_complete(calibration_dir) and _local_reference_complete(calibration_dir):
             print(f"--- serving references for {site.slug} ({site.name}) ---", flush=True)
-            _rebuild_serving_references(site, slug)
+            try:
+                _rebuild_serving_references(site, slug)
+            except Exception as exc:  # noqa: BLE001 - one site must not stop the others
+                print(f"FAILED serving references for {site.slug}: {exc}")
+                failed.append(site.slug)
+                continue
         else:
             print(f"--- bootstrap --site {site.slug} ({site.name}) ---", flush=True)
             proc = subprocess.run(

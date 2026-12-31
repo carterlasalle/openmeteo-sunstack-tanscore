@@ -917,11 +917,15 @@ def fetch_cams_eac4_history(out_dir: Path, force: bool = False) -> pd.DataFrame:
                 "area": _cams_area(0.8),
             }
             print(f"CAMS EAC4 {year}: requesting...", flush=True)
-            try:
-                retrieve_cams(_cds_client(), CAMS_EAC4_DATASET, request, target)
-            except (OSError, RuntimeError, ValueError) as exc:  # EAC4 download failure: warn, treat year as missing
-                print(f"WARN CAMS EAC4 {year}: {exc}", flush=True)
-                return pd.DataFrame()
+            for attempt in range(1, config.CAMS_REJECTED_ATTEMPTS + 1):
+                try:
+                    retrieve_cams(_cds_client(), CAMS_EAC4_DATASET, request, target)
+                    break
+                except (OSError, RuntimeError, ValueError) as exc:  # EAC4 download failure: warn, treat year as missing
+                    print(f"WARN CAMS EAC4 {year}: {exc}", flush=True)
+                    if "'rejected'" not in str(exc) or attempt == config.CAMS_REJECTED_ATTEMPTS:
+                        return pd.DataFrame()
+                    time.sleep(config.CAMS_REJECTED_WAIT_S)
         try:
             frame = normalize_cams_netcdf_zip(target, extract, "cams_eac4")
         except (OSError, ValueError, KeyError) as exc:  # EAC4 normalize failure: warn, treat year as missing

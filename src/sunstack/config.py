@@ -413,6 +413,10 @@ CAMS_EAC4_START_YEAR = int(os.getenv("SUNSTACK_CAMS_EAC4_START_YEAR", "2003"))
 CAMS_EAC4_END_YEAR = int(os.getenv("SUNSTACK_CAMS_EAC4_END_YEAR", "2025"))
 CAMS_REQUEST_TIMEOUT_S = int(os.getenv("SUNSTACK_CAMS_TIMEOUT_S", "1800"))
 CAMS_EAC4_WORKERS = int(os.getenv("SUNSTACK_CAMS_WORKERS", "3"))
+# ADS rejects a submission outright while the account already has too many
+# requests queued, so an EAC4 year waits and submits again.
+CAMS_REJECTED_WAIT_S = 600
+CAMS_REJECTED_ATTEMPTS = 30
 
 DETERMINISTIC_MODELS = [
     "best_match",
