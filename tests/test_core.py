@@ -5,7 +5,7 @@ import time
 from collections.abc import Iterator, Mapping
 from datetime import UTC, date, datetime
 from pathlib import Path
-from typing import Required, TypedDict, cast, override
+from typing import Never, Required, TypedDict, cast, override
 
 import numpy as np
 import pandas as pd
@@ -559,7 +559,8 @@ def test_cams_group_unpublished_skips_single_retries(monkeypatch: pytest.MonkeyP
     calls: list[str | list[str]] = []
 
     def fake_retrieve(
-        _client: object, _dataset: str, request: dict[str, object], _target: Path
+        _client: object, _dataset: str, request: dict[str, object], _target: Path,
+        timeout_s: int | None = None,
     ) -> None:
         variable = request["variable"]
         # `list[str]` is a parameterized generic and cannot be passed to
@@ -610,6 +611,31 @@ def test_cams_group_unpublished_skips_single_retries(monkeypatch: pytest.MonkeyP
     assert len(group_calls) == len(history.config.CAMS_FORECAST_VARIABLE_GROUPS)
     assert single_calls == []
     assert frames == [] and complete is False
+
+
+def test_cams_cycle_stops_at_the_first_stalled_request(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
+    from sunstack import history
+
+    calls: list[int | None] = []
+
+    def stalled(
+        _client: object, _dataset: str, _request: dict[str, object], _target: Path,
+        timeout_s: int | None = None,
+    ) -> None:
+        calls.append(timeout_s)
+        raise TimeoutError("still 'accepted'")
+
+    class Unused:
+        def retrieve(self, dataset: str, request: dict[str, object]) -> Never:
+            raise AssertionError(f"retrieve_cams is replaced: {dataset} {request}")
+
+    monkeypatch.setattr(history, "retrieve_cams", stalled)
+    frames, complete = history.fetch_cams_cycle(
+        tmp_path, Unused(), [], date(2026, 12, 30), "12:00", False,
+    )
+
+    assert frames == [] and complete is False
+    assert calls == [history.config.CAMS_FORECAST_TIMEOUT_S]
 
 
 def test_cams_forecast_falls_back_to_older_cycle(monkeypatch: pytest.MonkeyPatch, tmp_path: Path):
@@ -840,7 +866,7 @@ def test_cams_manifest_records_failed_attempts(tmp_path: Path, monkeypatch: pyte
 
     def boom(
         _client: object, _dataset: str, _request: dict[str, object], _target: Path,
-        _timeout_s: int | None = None,
+        timeout_s: int | None = None,
     ) -> None:
         raise RuntimeError("simulated ADS outage")
 
