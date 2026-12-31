@@ -8,7 +8,7 @@ license = { text = "MIT" }
 dependencies = [
   "numpy>=2.0",
   "pandas>=2.2",
-  "pyarrow>=18",
+  "pyarrow>=26.0.1",
   "requests>=2.32",
   "requests-cache>=1.2",
   "retry-requests>=2.0",

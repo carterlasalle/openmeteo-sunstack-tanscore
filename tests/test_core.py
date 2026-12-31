@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import importlib.util
 import re
 import time
 from collections.abc import Iterator, Mapping
@@ -2558,7 +2559,7 @@ def test_rendered_page_javascript_parses(tmp_path: Path) -> None:
     node = shutil.which("node")
     if node is None:
         pytest.skip("node is not available to parse the page script")
-    scripts: list[str] = re.findall(r"<script>(.*?)</script>", render_static_html("20260923_000000"), re.DOTALL)
+    scripts: list[str] = re.findall(r"<script>(.*?)</script\b[^>]*>", render_static_html("20260923_000000"), re.DOTALL | re.IGNORECASE)
     assert scripts, "the page must ship an inline script"
     for n, src in enumerate(scripts):
         path = tmp_path / f"page{n}.js"
@@ -2853,3 +2854,32 @@ def test_sun_adjusted_comfort_rewards_calm_sun_punishes_wind():
     hot = apply_outdoor_feasibility(row(65.0, 5.5, 3, 55)).iloc[0]
     assert hot['overall_tan_opportunity_0_100'] >= 65, (
         f"65F sun must stay GOOD, got {hot['overall_tan_opportunity_0_100']}")
+
+
+def test_ads_purge_deletes_only_old_queued_reanalysis_requests():
+    spec = importlib.util.spec_from_file_location("purge_abandoned_ads", "scripts/purge_abandoned_ads.py")
+    assert spec and spec.loader
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    jobs = [
+        {"jobID": "old", "processID": module.DATASET, "created": "2026-12-31T09:00:00"},
+        {"jobID": "fresh", "processID": module.DATASET, "created": "2026-12-31T11:50:00"},
+        {"jobID": "other", "processID": "cams-global-atmospheric-composition-forecasts",
+         "created": "2026-12-31T09:00:00"},
+    ]
+    deleted: list[str] = []
+
+    class Queue:
+        @property
+        def json(self) -> dict[str, list[dict[str, str]]]:
+            return {"jobs": jobs}
+
+        def get_jobs(self, *, limit: int, status: str) -> Queue:
+            assert status == "accepted" and limit
+            return self
+
+        def delete(self, *job_ids: str) -> None:
+            deleted.extend(job_ids)
+
+    assert module.purge(Queue(), datetime(2026, 12, 31, 12, tzinfo=UTC)) == 1
+    assert deleted == ["old"]

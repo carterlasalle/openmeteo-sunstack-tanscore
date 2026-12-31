@@ -33,11 +33,15 @@ jobs:
 
       - name: Validate proposed registry
         id: validate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        # The proposal is read as data through the API, so no commit from the
+        # pull request ever enters this checkout.
         run: |
-          git fetch origin pull/${{ github.event.pull_request.number }}/head:pr-head 2>/dev/null || \
-            git fetch origin ${{ github.event.pull_request.head.sha }}
-          git show pr-head:locations.yaml > /tmp/proposed.yaml 2>/dev/null || \
-            git show ${{ github.event.pull_request.head.sha }}:locations.yaml > /tmp/proposed.yaml
+          gh api -H "Accept: application/vnd.github.raw+json" \
+            "repos/$HEAD_REPO/contents/locations.yaml?ref=$HEAD_SHA" > /tmp/proposed.yaml
           uv run python scripts/validate_locations.py --base locations.yaml --proposed /tmp/proposed.yaml > /tmp/intake.md
           cat /tmp/intake.md >> "$GITHUB_STEP_SUMMARY"
 
