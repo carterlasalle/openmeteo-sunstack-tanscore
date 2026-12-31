@@ -1,7 +1,8 @@
 """Bootstrap calibration for registry sites missing artifacts.
 
 Post-merge automation only: runs on main with secrets after owner approval.
-An enabled site with no current model bundle or local reference runs
+An enabled site with no current model bundle or local reference, or whose
+models were trained without CAMS history, runs
 `sunstack bootstrap --site <slug>` (full NASA POWER + Open-Meteo history +
 CAMS EAC4 + model training). A site lacking only the lead-aware serving
 references rebuilds them from Open-Meteo Previous Runs, without CAMS history.
@@ -27,7 +28,7 @@ from sunstack.calibrate import (
     build_serving_reference,
     training_code_fingerprint,
 )
-from sunstack.cli import calibration_paths
+from sunstack.cli import calibration_is_approximate, calibration_paths
 from sunstack.history import fetch_openmeteo_previous_runs
 
 
@@ -139,6 +140,11 @@ def _calibration_complete(calibration_dir: Path) -> bool:
     )
 
 
+def _approximate(site_slug: str | None) -> bool:
+    _, calibration_dir, _ = calibration_paths(Path("data"), site_slug)
+    return calibration_is_approximate(calibration_dir)
+
+
 def _missing(site_slug: str | None) -> bool:
     _, calibration_dir, _ = calibration_paths(Path("data"), site_slug)
     return not _calibration_complete(calibration_dir)
@@ -166,7 +172,11 @@ def main() -> int:
     _parse_args()
     sites = config.active_sites()
     default_slug = config.default_site().slug
-    pending = [s for s in sites if _missing(None if s.slug == default_slug else s.slug)]
+    # An approximate calibration stays pending until the full one replaces it.
+    pending = [
+        s for s in sites
+        if _missing(slug_ := None if s.slug == default_slug else s.slug) or _approximate(slug_)
+    ]
     if not pending:
         print("All enabled sites already calibrated; nothing to do.")
         return 0
@@ -175,7 +185,11 @@ def main() -> int:
     for site in pending:
         slug = None if site.slug == default_slug else site.slug
         _, calibration_dir, _ = calibration_paths(Path("data"), slug)
-        if _bundle_complete(calibration_dir) and _local_reference_complete(calibration_dir):
+        if (
+            not calibration_is_approximate(calibration_dir)
+            and _bundle_complete(calibration_dir)
+            and _local_reference_complete(calibration_dir)
+        ):
             print(f"--- serving references for {site.slug} ({site.name}) ---", flush=True)
             try:
                 _rebuild_serving_references(site, slug)

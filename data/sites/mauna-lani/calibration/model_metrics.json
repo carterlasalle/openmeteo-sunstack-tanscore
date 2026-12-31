@@ -1,0 +1,21 @@
+{
+  "rows": 113247,
+  "validation_split_year": 2024,
+  "dropped_constant_features": [
+    "ozone_du",
+    "aod340",
+    "aod380"
+  ],
+  "uva": {
+    "mae": 0.23849767107289732,
+    "rmse": 0.3360114514346703,
+    "r2": 0.9996082040914029,
+    "median_absolute_error": 0.18025302368974483
+  },
+  "uvb": {
+    "mae": 0.02832788338971186,
+    "rmse": 0.04226580419882245,
+    "r2": 0.9956477524233549,
+    "median_absolute_error": 0.017500181530641146
+  }
+}
