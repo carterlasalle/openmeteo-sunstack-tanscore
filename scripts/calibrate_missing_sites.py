@@ -1,10 +1,12 @@
 """Bootstrap calibration for registry sites missing artifacts.
 
 Post-merge automation only: runs on main with secrets after owner approval.
-For each enabled site lacking uva_uvb_models.joblib or local_reference.parquet,
-runs `sunstack bootstrap --site <slug>` (full NASA POWER + Open-Meteo history +
-CAMS EAC4 + model training). Already-calibrated sites are skipped, so normal
-registry edits cost nothing and a new location self-provisions on merge.
+An enabled site with no current model bundle or local reference runs
+`sunstack bootstrap --site <slug>` (full NASA POWER + Open-Meteo history +
+CAMS EAC4 + model training). A site lacking only the lead-aware serving
+references rebuilds them from Open-Meteo Previous Runs, without CAMS history.
+Calibrated sites are skipped, so normal registry edits cost nothing and a new
+location self-provisions on merge.
 """
 
 from __future__ import annotations
@@ -20,8 +22,13 @@ import joblib
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
 from sunstack import config
-from sunstack.calibrate import SERVING_REFERENCE_BANDS, training_code_fingerprint
+from sunstack.calibrate import (
+    SERVING_REFERENCE_BANDS,
+    build_serving_reference,
+    training_code_fingerprint,
+)
 from sunstack.cli import calibration_paths
+from sunstack.history import fetch_openmeteo_previous_runs
 
 
 def _versions_ok(manifest: dict[str, object]) -> bool:
@@ -137,6 +144,17 @@ def _missing(site_slug: str | None) -> bool:
     return not _calibration_complete(calibration_dir)
 
 
+def _rebuild_serving_references(site: config.Site, site_slug: str | None) -> None:
+    source_dir, calibration_dir, cache_dir = calibration_paths(Path("data"), site_slug)
+    with config.use_site(site):
+        _ = fetch_openmeteo_previous_runs(source_dir, cache_dir)
+        _ = build_serving_reference(
+            source_dir / "tables" / "openmeteo_previous_runs",
+            calibration_dir,
+            config.TIMEZONE,
+        )
+
+
 def _parse_args(argv: list[str] | None = None) -> None:
     import argparse
 
@@ -155,16 +173,21 @@ def main() -> int:
     print(f"Calibrating {len(pending)} site(s): {', '.join(s.slug for s in pending)}")
     failed: list[str] = []
     for site in pending:
-        print(f"--- bootstrap --site {site.slug} ({site.name}) ---", flush=True)
-        proc = subprocess.run(
-            ["uv", "run", "sunstack", "bootstrap", "--site", site.slug],
-            check=False,
-        )
-        if proc.returncode != 0:
-            print(f"FAILED calibration for {site.slug} (exit {proc.returncode})")
-            failed.append(site.slug)
-            continue
         slug = None if site.slug == default_slug else site.slug
+        _, calibration_dir, _ = calibration_paths(Path("data"), slug)
+        if _bundle_complete(calibration_dir) and _local_reference_complete(calibration_dir):
+            print(f"--- serving references for {site.slug} ({site.name}) ---", flush=True)
+            _rebuild_serving_references(site, slug)
+        else:
+            print(f"--- bootstrap --site {site.slug} ({site.name}) ---", flush=True)
+            proc = subprocess.run(
+                ["uv", "run", "sunstack", "bootstrap", "--site", site.slug],
+                check=False,
+            )
+            if proc.returncode != 0:
+                print(f"FAILED calibration for {site.slug} (exit {proc.returncode})")
+                failed.append(site.slug)
+                continue
         if _missing(slug):
             print(f"FAILED calibration for {site.slug}: artifacts still incomplete")
             failed.append(site.slug)

@@ -38,11 +38,32 @@ jobs:
       - name: Install dependencies
         run: uv sync --locked
 
+      # Copernicus queues EAC4 years for a long time. Each finished year is
+      # cached, so a rerun only asks for the years that are still missing.
+      - name: Restore downloaded CAMS history
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            data/calibration_sources/tables/cams_eac4
+            data/sites/*/calibration_sources/tables/cams_eac4
+          key: cams-eac4-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: cams-eac4-
+
       - name: Bootstrap missing site calibrations
         run: uv run python scripts/calibrate_missing_sites.py
         env:
           CDSAPI_URL: ${{ secrets.CDSAPI_URL }}
           CDSAPI_KEY: ${{ secrets.CDSAPI_KEY }}
+          SUNSTACK_CAMS_TIMEOUT_S: "14400"
+
+      - name: Save downloaded CAMS history
+        if: always()
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            data/calibration_sources/tables/cams_eac4
+            data/sites/*/calibration_sources/tables/cams_eac4
+          key: cams-eac4-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Publish calibrations
         id: publish

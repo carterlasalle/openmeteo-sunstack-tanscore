@@ -708,6 +708,62 @@ def test_calibrate_missing_sites_rejects_incomplete_serving_references(tmp_path:
     assert script._calibration_complete(calibration_dir) is False
 
 
+def test_calibrate_missing_sites_rebuilds_only_serving_references(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import importlib.util
+    import sys
+
+    import joblib
+    import sklearn
+    from sklearn.dummy import DummyRegressor
+
+    from sunstack import config
+    from sunstack.calibrate import training_code_fingerprint
+
+    spec = importlib.util.spec_from_file_location(
+        "calibrate_missing_sites", "scripts/calibrate_missing_sites.py"
+    )
+    assert spec is not None and spec.loader is not None
+    script = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = script
+    spec.loader.exec_module(script)
+
+    site = config.default_site()
+    monkeypatch.chdir(tmp_path)
+    calibration_dir = tmp_path / "data" / "calibration"
+    calibration_dir.mkdir(parents=True)
+    _write_legacy_reference(calibration_dir)
+    constant = DummyRegressor(strategy="constant", constant=1.0).fit([[0.0]], [1.0])
+    _ = joblib.dump(
+        {
+            "features": ["sza"],
+            "uva_model": constant,
+            "uvb_model": constant,
+            "manifest": {
+                "model_version": config.TAN_SCORE_MODEL_VERSION,
+                "training_code_sha256": training_code_fingerprint(),
+                "sklearn_version": sklearn.__version__,
+            },
+        },
+        calibration_dir / "uva_uvb_models.joblib",
+    )
+
+    def _fetch(out_dir: Path, cache_dir: Path) -> None:
+        _write_serving_hindcasts(out_dir / "tables" / "openmeteo_previous_runs")
+
+    def _no_bootstrap(*args: object, **kwargs: object) -> None:
+        raise AssertionError("a serving-only gap must not run a full bootstrap")
+
+    monkeypatch.setattr(config, "active_sites", lambda: [site])
+    monkeypatch.setattr(script, "fetch_openmeteo_previous_runs", _fetch)
+    monkeypatch.setattr(script.subprocess, "run", _no_bootstrap)
+    monkeypatch.setattr(sys, "argv", ["calibrate_missing_sites.py"])
+
+    assert script.main() == 0
+    assert (calibration_dir / "lead_reference_manifest.json").is_file()
+
+
 def test_serving_reference_absence_falls_back_to_legacy(
     tmp_path: Path,
     caplog: _CaptureLog,
