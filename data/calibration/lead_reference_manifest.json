@@ -1,6 +1,15 @@
 {
-  "bands": [],
-  "row_counts": {},
+  "generation": "4d192712785040ebbd49a6fe47f907d2",
+  "bands": [
+    "0_24h",
+    "24_72h",
+    "3_7d"
+  ],
+  "row_counts": {
+    "0_24h": 72247,
+    "24_72h": 32802,
+    "3_7d": 66017
+  },
   "tan_score_model_version": "action-spectrum-v2",
   "action_spectrum_version": "parrish-fda-3630-v1",
   "spectral_backend_version": "tierC-broadband-proxy-v2",
