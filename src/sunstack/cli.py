@@ -224,6 +224,11 @@ def _bootstrap_inner(
         LOG.info("CAMS EAC4 rows: %s", f"{len(cams_eac4):,}")
         if strict and cams_eac4.empty:
             raise DataValidationError("CAMS EAC4 retrieval produced no usable rows")
+        if strict:
+            years = set(range(config.CAMS_EAC4_START_YEAR, config.CAMS_EAC4_END_YEAR + 1))
+            missing = sorted(years - set(pd.to_datetime(cams_eac4["time_utc"], utc=True).dt.year))
+            if missing:
+                raise DataValidationError(f"CAMS EAC4 history is missing years: {missing}")
     else:
         LOG.warning("[4/5] CAMS EAC4 skipped — degraded calibration tier")
 

@@ -38,14 +38,38 @@ jobs:
       - name: Install dependencies
         run: uv sync --locked
 
+      # Copernicus queues EAC4 years for a long time. Each finished year is
+      # cached, so a rerun only asks for the years that are still missing. The
+      # step limits stay under the six-hour job limit of hosted runners, so the
+      # cache is saved.
+      - name: Restore downloaded CAMS history
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            data/calibration_sources/tables/cams_eac4
+            data/sites/*/calibration_sources/tables/cams_eac4
+          key: cams-eac4-${{ hashFiles('locations.yaml', 'src/sunstack/config.py', 'src/sunstack/history.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: cams-eac4-${{ hashFiles('locations.yaml', 'src/sunstack/config.py', 'src/sunstack/history.py') }}-
+
       - name: Bootstrap missing site calibrations
+        id: bootstrap
+        timeout-minutes: 300
         run: uv run python scripts/calibrate_missing_sites.py
         env:
           CDSAPI_URL: ${{ secrets.CDSAPI_URL }}
           CDSAPI_KEY: ${{ secrets.CDSAPI_KEY }}
+          SUNSTACK_CAMS_TIMEOUT_S: "14400"
+          SUNSTACK_CAMS_WORKERS: "2"
 
+      # Runs after a failed bootstrap too: finished sites still publish.
       - name: Publish calibrations
         id: publish
+        if: ${{ !cancelled() && steps.bootstrap.outcome != 'skipped' }}
+        timeout-minutes: 30
+        env:
+          BOOTSTRAP_OUTCOME: ${{ steps.bootstrap.outcome }}
+          CDSAPI_URL: ${{ secrets.CDSAPI_URL }}
+          CDSAPI_KEY: ${{ secrets.CDSAPI_KEY }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -57,15 +81,17 @@ jobs:
                 git add -f "$dir"
               fi
             done
-            if git diff --quiet --cached; then
-              return 0
+            if ! git diff --quiet --cached; then
+              subject="$(git log -1 --format=%s)"
+              if [[ "$subject" == "Auto-calibrate new locations"* ]]; then
+                git commit --amend --no-edit
+              else
+                git commit -m "Auto-calibrate new locations $(date -u +%Y%m%d_%H%M)"
+              fi
             fi
-            subject="$(git log -1 --format=%s)"
-            if [[ "$subject" == "Auto-calibrate new locations"* ]]; then
-              git commit --amend --no-edit
-            else
-              git commit -m "Auto-calibrate new locations $(date -u +%Y%m%d_%H%M)"
-            fi
+            # Calibration rewrites some tracked source tables; a rebase
+            # refuses to start while they are modified.
+            git checkout -- .
           }
 
           # Commit the first pass so rebasing onto newer main can carry it.
@@ -80,7 +106,9 @@ jobs:
             # Re-run against the just-updated tree: this catches sites added
             # to locations.yaml while the job was offline and training-code
             # fingerprint changes that invalidate existing bundles.
-            uv run python scripts/calibrate_missing_sites.py
+            if [ "$BOOTSTRAP_OUTCOME" = success ]; then
+              uv run python scripts/calibrate_missing_sites.py
+            fi
             auto_commit
             git fetch origin main
             if git merge-base --is-ancestor origin/main HEAD; then
@@ -98,6 +126,15 @@ jobs:
           else
             echo "pushed=false" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Save downloaded CAMS history
+        if: always()
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            data/calibration_sources/tables/cams_eac4
+            data/sites/*/calibration_sources/tables/cams_eac4
+          key: cams-eac4-${{ hashFiles('locations.yaml', 'src/sunstack/config.py', 'src/sunstack/history.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Trigger forecast publish after calibration reconciliation
         uses: actions/github-script@v8.0.0
