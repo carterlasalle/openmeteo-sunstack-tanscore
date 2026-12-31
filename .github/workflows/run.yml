@@ -8,6 +8,11 @@ name: forecast-run
     - cron: "23 0,9,12,21 * * *"
       timezone: "America/Indiana/Indianapolis"
   workflow_dispatch:
+    inputs:
+      allow_degraded:
+        description: "Publish without Copernicus data (lower accuracy)"
+        type: boolean
+        default: false
   push:
     # NOT "docs/**": site-refresh commits the regenerated site back to main, so
     # matching it here makes every forecast-run trigger the next one. The run
@@ -227,11 +232,12 @@ jobs:
       - name: Install dependencies
         run: uv sync --locked
 
+      # A manual degraded run gets no Copernicus key, so it never waits on ADS.
       - name: Forecast + export + publish, one site at a time
-        run: uv run sunstack run
+        run: uv run sunstack run ${{ inputs.allow_degraded && '--allow-degraded' || '' }}
         env:
-          CDSAPI_URL: ${{ secrets.CDSAPI_URL }}
-          CDSAPI_KEY: ${{ secrets.CDSAPI_KEY }}
+          CDSAPI_URL: ${{ !inputs.allow_degraded && secrets.CDSAPI_URL || '' }}
+          CDSAPI_KEY: ${{ !inputs.allow_degraded && secrets.CDSAPI_KEY || '' }}
 
       - name: Bundle run data for download
         if: always()
