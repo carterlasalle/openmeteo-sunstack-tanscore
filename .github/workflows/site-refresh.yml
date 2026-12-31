@@ -30,16 +30,15 @@ name: site-refresh
 permissions:
   contents: write
 
-concurrency:
-  group: site-refresh
-  cancel-in-progress: false
-
 jobs:
   refresh:
     if: >-
       github.event_name != 'workflow_run' ||
       (github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event != 'pull_request')
+    concurrency:
+      group: site-refresh
+      cancel-in-progress: false
     environment: ${{ github.ref == 'refs/heads/main' && 'publish' || '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10

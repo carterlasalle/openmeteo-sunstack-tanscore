@@ -1723,7 +1723,7 @@ def test_run_one_site_skips_cold_calibration_without_failing(tmp_path: Path, mon
     assert sb.slug == "south-bend"
 
 
-def test_site_refresh_workflow_is_ui_only_and_secret_free():
+def test_site_refresh_workflow_is_ui_only_without_provider_credentials():
     text = Path(".github/workflows/site-refresh.yml").read_text(encoding="utf-8")
     wf = cast(_Workflow, _load_yaml(Path(".github/workflows/site-refresh.yml")))
     on = wf["on"]
@@ -1739,6 +1739,7 @@ def test_site_refresh_workflow_is_ui_only_and_secret_free():
     assert set(re.findall(r"secrets(?:\.|\[\W)(\w+)", text)) <= {"PUBLISH_DEPLOY_KEY"}, (
         "refresh holds no data-provider credentials, only the publish key"
     )
+    assert not any(s in text for s in ("secrets[", "secrets: inherit", "toJSON(secrets)"))
     assert "CDSAPI" not in text
     runs = " ".join(str(s.get("run", "")) for s in wf["jobs"]["refresh"]["steps"])
     assert "sunstack reskin" in runs, (
