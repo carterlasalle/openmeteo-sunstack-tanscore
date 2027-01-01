@@ -6,672 +6,671 @@ METHOD:PUBLISH
 X-WR-CALNAME:SunStack 30-min doses
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T0700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T150000Z
 DTEND:20270101T153000Z
 SUMMARY:Sun 07:00 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 30. native HRRR. tier C. cold\; 74
- % precipitation risk\; windy
+ D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 30. interpolated hourly. tier C. h
+ eavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T153000Z
 DTEND:20270101T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 3/100. TanDose30 5.148 J/m² mel
- . SED30 0.01134. UVA30 1494 J/m². UVB30 1.8 J/m². Conf 29. native HRRR. ti
- er C. cold\; 72% precipitation risk\; windy
+ . SED30 0.03384. UVA30 1490.4 J/m². UVB30 1.8 J/m². Conf 29. interpolated 
+ hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T160000Z
 DTEND:20270101T163000Z
 SUMMARY:Sun 08:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 3/100. TanDose30 5.328 J/m² mel
- . SED30 0.0225. UVA30 1922.4 J/m². UVB30 0 J/m². Conf 27. native HRRR. tie
- r C. cold\; 71% precipitation risk\; windy
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 3/100. TanDose30 5.31 J/m² mel.
+  SED30 0.0675. UVA30 1917 J/m². UVB30 0 J/m². Conf 27. interpolated hourly
+ . tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T163000Z
 DTEND:20270101T170000Z
-SUMMARY:Sun 08:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 14.94 J/m² mel
- . SED30 0.0225. UVA30 3148.53 J/m². UVB30 11.0464 J/m². Conf 24. native HR
- RR. tier C. cold\; 69% precipitation risk\; windy
+SUMMARY:Sun 08:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 20/100. TanDose30 36.504 J/m² m
+ el. SED30 0.135. UVA30 4437.82 J/m². UVB30 43.0376 J/m². Conf 24. interpol
+ ated hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T170000Z
 DTEND:20270101T173000Z
-SUMMARY:Sun 09:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 18/100. TanDose30 23.886 J/m² m
- el. SED30 0.0225. UVA30 4197.6 J/m². UVB30 21.78 J/m². Conf 21. native HRR
- R. tier C. heavy precipitation in interval/code
+SUMMARY:Sun 09:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 24/100. TanDose30 73.458 J/m² m
+ el. SED30 0.2025. UVA30 8020.8 J/m². UVB30 91.08 J/m². Conf 21. interpolat
+ ed hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T173000Z
 DTEND:20270101T180000Z
-SUMMARY:Sun 09:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 20/100. TanDose30 33.246 J/m² m
- el. SED30 0.0675. UVA30 2401.99 J/m². UVB30 47.2791 J/m². Conf 27. native 
- HRRR. tier C. heavy precipitation in interval/code
+SUMMARY:Sun 09:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 38/100. TanDose30 130.068 J/m² 
+ mel. SED30 0.225. UVA30 12456.4 J/m². UVB30 169.858 J/m². Conf 29. interpo
+ lated hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T180000Z
 DTEND:20270101T183000Z
-SUMMARY:Sun 10:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 1/100. Local 30/100. TanDose30 97.362 J/m² m
- el. SED30 0.1125. UVA30 8156.68 J/m². UVB30 132.9 J/m². Conf 34. native HR
- RR. tier C. heavy precipitation in interval/code
+SUMMARY:Sun 10:00 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 1/100. Local 42/100. TanDose30 181.224 J/m² 
+ mel. SED30 0.2475. UVA30 16072.2 J/m². UVB30 243 J/m². Conf 37. interpolat
+ ed hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T183000Z
 DTEND:20270101T190000Z
-SUMMARY:Sun 10:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 1/100. Local 40/100. TanDose30 139.032 J/m² 
- mel. SED30 0.10134. UVA30 10123.7 J/m². UVB30 197.324 J/m². Conf 34. nativ
- e HRRR. tier C. heavy precipitation in interval/code
+SUMMARY:Sun 10:30 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 40/100. TanDose30 147.24 J/m² m
+ el. SED30 0.1575. UVA30 11931.5 J/m². UVB30 202.983 J/m². Conf 36. interpo
+ lated hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T190000Z
 DTEND:20270101T193000Z
-SUMMARY:Sun 11:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 1/100. Local 42/100. TanDose30 175.158 J/m² 
- mel. SED30 0.09. UVA30 11588.6 J/m². UVB30 254.333 J/m². Conf 34. native H
- RRR. tier C. heavy precipitation in interval/code
+SUMMARY:Sun 11:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 34/100. TanDose30 109.044 J/m² 
+ mel. SED30 0.0675. UVA30 7236 J/m². UVB30 158.22 J/m². Conf 34. interpolat
+ ed hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T193000Z
 DTEND:20270101T200000Z
-SUMMARY:Sun 11:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 49/100. TanDose30 264.69 J/m² m
- el. SED30 0.1125. UVA30 20137.4 J/m². UVB30 371.384 J/m². Conf 36. native 
- HRRR. tier C. heavy precipitation in interval/code
+SUMMARY:Sun 11:30 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 42/100. TanDose30 173.898 J/m² 
+ mel. SED30 0.10134. UVA30 11740.2 J/m². UVB30 251.329 J/m². Conf 36. inter
+ polated hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T200000Z
 DTEND:20270101T203000Z
-SUMMARY:Sun 12:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 49/100. TanDose30 262.998 J/m² 
- mel. SED30 0.135. UVA30 17754.4 J/m². UVB30 380.109 J/m². Conf 38. native 
- HRRR. tier C. light precipitation — usable\, expect damp\; cold\; 100% pre
- cipitation risk
+SUMMARY:Sun 12:00 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 46/100. TanDose30 235.998 J/m² 
+ mel. SED30 0.135. UVA30 15933.6 J/m². UVB30 341.1 J/m². Conf 38. interpola
+ ted hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T203000Z
 DTEND:20270101T210000Z
-SUMMARY:Sun 12:30 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 2/100. Local 63/100. TanDose30 368.028 J/m²
-  mel. SED30 0.14616. UVA30 30986.2 J/m². UVB30 501.643 J/m². Conf 39. nati
- ve HRRR. tier C. heavy precipitation in interval/code
+SUMMARY:Sun 12:30 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 42/100. TanDose30 171.972 J/m² 
+ mel. SED30 0.23634. UVA30 11329.6 J/m². UVB30 249.948 J/m². Conf 37. inter
+ polated hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T210000Z
 DTEND:20270101T213000Z
-SUMMARY:Sun 13:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 2/100. Local 47/100. TanDose30 247.68 J/m² m
- el. SED30 0.1575. UVA30 16042 J/m². UVB30 361.339 J/m². Conf 40. native HR
- RR. tier C. heavy precipitation in interval/code
+SUMMARY:Sun 13:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 32/100. TanDose30 105.282 J/m² 
+ mel. SED30 0.3375. UVA30 6429.6 J/m². UVB30 155.52 J/m². Conf 35. interpol
+ ated hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T213000Z
 DTEND:20270101T220000Z
-SUMMARY:Sun 13:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 46/100. TanDose30 238.932 J/m² 
- mel. SED30 0.16884. UVA30 19510.6 J/m². UVB30 328.663 J/m². Conf 40. nativ
- e HRRR. tier C. heavy precipitation in interval/code
+SUMMARY:Sun 13:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 1/100. Local 36/100. TanDose30 119.934 J/m² 
+ mel. SED30 0.3825. UVA30 9832.91 J/m². UVB30 164.766 J/m². Conf 34. native
+  HRRR. tier C. light precipitation — usable\, expect damp\; cold\; 91% pre
+ cipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T220000Z
 DTEND:20270101T223000Z
-SUMMARY:Sun 14:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 2/100. Local 44/100. TanDose30 218.106 J/m² 
- mel. SED30 0.18. UVA30 23166.7 J/m². UVB30 273.598 J/m². Conf 39. native H
- RRR. tier C. light precipitation — usable\, expect damp\; cold\; 92% preci
+SUMMARY:Sun 14:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 28/100. TanDose30 89.91 J/m² me
+ l. SED30 0.4275. UVA30 6759.45 J/m². UVB30 126.544 J/m². Conf 33. native H
+ RRR. tier C. light precipitation — usable\, expect damp\; cold\; 95% preci
  pitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T223000Z
 DTEND:20270101T230000Z
-SUMMARY:Sun 14:30 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 2/100. Local 44/100. TanDose30 208.584 J/m² 
- mel. SED30 0.14616. UVA30 26776.1 J/m². UVB30 238.863 J/m². Conf 36. nativ
- e HRRR. tier C. light precipitation — usable\, expect damp\; cold\; 92% pr
- ecipitation risk
+SUMMARY:Sun 14:30 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 1/100. Local 41/100. TanDose30 152.352 J/m² 
+ mel. SED30 0.27. UVA30 19755.8 J/m². UVB30 173.482 J/m². Conf 33. native H
+ RRR. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T230000Z
 DTEND:20270101T233000Z
-SUMMARY:Sun 15:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 4/100. Local 42/100. TanDose30 169.308 J/m² 
- mel. SED30 0.1125. UVA30 24924.4 J/m². UVB30 178.144 J/m². Conf 32. native
-  HRRR. tier C. cold\; 93% precipitation risk
+SUMMARY:Sun 15:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 2/100. Local 27/100. TanDose30 86.598 J/m² m
+ el. SED30 0.1125. UVA30 11435.7 J/m². UVB30 97.5857 J/m². Conf 32. native 
+ HRRR. tier C. cold\; 90% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270101T233000Z
 DTEND:20270102T000000Z
 SUMMARY:Sun 15:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 1/100. Local 20/100. TanDose30 47.952 J/m² m
- el. SED30 0.07866. UVA30 5550.59 J/m². UVB30 57.8871 J/m². Conf 36. native
-  HRRR. tier C. light precipitation — usable\, expect damp\; cold\; 81% pre
- cipitation risk
+DESCRIPTION:Abs 2/100. Overall 1/100. Local 25/100. TanDose30 76.734 J/m² m
+ el. SED30 0.07866. UVA30 13230.6 J/m². UVB30 71.2053 J/m². Conf 36. native
+  HRRR. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T000000Z
 DTEND:20270102T003000Z
 SUMMARY:Sun 16:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 0/100. Local 19/100. TanDose30 26.766 J/m² m
- el. SED30 0.045. UVA30 6076.8 J/m². UVB30 17.64 J/m². Conf 41. native HRRR
- . tier C. light precipitation — usable\, expect damp\; cold\; 69% precipit
- ation risk
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 20/100. TanDose30 28.8 J/m² mel
+ . SED30 0.045. UVA30 6661.8 J/m². UVB30 18.36 J/m². Conf 41. native HRRR. 
+ tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270101T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T003000Z
 DTEND:20270102T010000Z
 SUMMARY:Sun 16:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 3/100. TanDose30 12.69 J/m² mel
- . SED30 0.03384. UVA30 2845.09 J/m². UVB30 8.53481 J/m². Conf 41. native H
- RRR. tier C. heavy precipitation in interval/code
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 3/100. TanDose30 12.96 J/m² mel
+ . SED30 0.0225. UVA30 2927.21 J/m². UVB30 8.60575 J/m². Conf 42. native HR
+ RR. tier C. light precipitation — usable\, expect damp\; cold\; 78% precip
+ itation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T0700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T150000Z
 DTEND:20270102T153000Z
 SUMMARY:Sun 07:00 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 37. interpolated hourly. tier C. t
- emperature < 50F
+ D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 39. native HRRR. tier C. temperatu
+ re < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T153000Z
 DTEND:20270102T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 8.64 J/m² mel.
-  SED30 0.045. UVA30 2784.83 J/m². UVB30 1.64392 J/m². Conf 36. interpolate
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 9.396 J/m² mel
+ . SED30 0.045. UVA30 2456.48 J/m². UVB30 4.6054 J/m². Conf 37. interpolate
  d hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T160000Z
 DTEND:20270102T163000Z
 SUMMARY:Sun 08:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 15.642 J/m² me
- l. SED30 0.09. UVA30 4948.2 J/m². UVB30 3.42 J/m². Conf 36. interpolated h
- ourly. tier C. temperature < 50F
+DESCRIPTION:Abs 0/100. Overall 1/100. Local 6/100. TanDose30 17.406 J/m² me
+ l. SED30 0.09. UVA30 4338 J/m². UVB30 9.54 J/m². Conf 36. interpolated hou
+ rly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T163000Z
 DTEND:20270102T170000Z
 SUMMARY:Sun 08:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 5/100. Local 24/100. TanDose30 74.286 J/m² m
- el. SED30 0.28116. UVA30 12637.8 J/m². UVB30 69.7563 J/m². Conf 37. interp
+DESCRIPTION:Abs 2/100. Overall 5/100. Local 23/100. TanDose30 71.622 J/m² m
+ el. SED30 0.28116. UVA30 11276.6 J/m². UVB30 71.7427 J/m². Conf 38. interp
  olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T170000Z
 DTEND:20270102T173000Z
 SUMMARY:Sun 09:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 5/100. Local 38/100. TanDose30 133.452 J/m² 
- mel. SED30 0.4725. UVA30 20453.4 J/m². UVB30 136.44 J/m². Conf 39. interpo
- lated hourly. tier C. cold
+DESCRIPTION:Abs 4/100. Overall 8/100. Local 39/100. TanDose30 135.486 J/m² 
+ mel. SED30 0.4725. UVA30 20349 J/m². UVB30 140.58 J/m². Conf 40. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T173000Z
 DTEND:20270102T180000Z
 SUMMARY:Sun 09:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 8/100. Local 45/100. TanDose30 224.37 J/m² m
- el. SED30 0.70884. UVA30 29163.8 J/m². UVB30 255.141 J/m². Conf 35. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 7/100. Overall 8/100. Local 45/100. TanDose30 232.722 J/m² 
+ mel. SED30 0.70884. UVA30 29205.8 J/m². UVB30 269.781 J/m². Conf 36. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T180000Z
 DTEND:20270102T183000Z
 SUMMARY:Sun 10:00 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 11/100. Local 55/100. TanDose30 311.004 J/m
- ² mel. SED30 0.945. UVA30 37058.4 J/m². UVB30 370.26 J/m². Conf 32. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 10/100. Overall 11/100. Local 58/100. TanDose30 326.052 J/m
+ ² mel. SED30 0.945. UVA30 37341 J/m². UVB30 395.64 J/m². Conf 32. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T183000Z
 DTEND:20270102T190000Z
 SUMMARY:Sun 10:30 (Abs 13/100)
-DESCRIPTION:Abs 13/100. Overall 14/100. Local 65/100. TanDose30 411.966 J/m
- ² mel. SED30 1.1475. UVA30 42346.7 J/m². UVB30 523.748 J/m². Conf 25. inte
- rpolated hourly. tier C. cold
+DESCRIPTION:Abs 13/100. Overall 14/100. Local 66/100. TanDose30 426.78 J/m²
+  mel. SED30 1.1475. UVA30 42876.6 J/m². UVB30 547.467 J/m². Conf 26. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T190000Z
 DTEND:20270102T193000Z
 SUMMARY:Sun 11:00 (Abs 16/100)
-DESCRIPTION:Abs 16/100. Overall 16/100. Local 74/100. TanDose30 506.7 J/m² 
- mel. SED30 1.35. UVA30 46636.2 J/m². UVB30 671.04 J/m². Conf 19. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 16/100. Overall 16/100. Local 75/100. TanDose30 521.064 J/m
+ ² mel. SED30 1.35. UVA30 47401.2 J/m². UVB30 692.82 J/m². Conf 20. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T193000Z
 DTEND:20270102T200000Z
 SUMMARY:Sun 11:30 (Abs 18/100)
-DESCRIPTION:Abs 18/100. Overall 18/100. Local 80/100. TanDose30 569.016 J/m
- ² mel. SED30 1.47384. UVA30 51276.7 J/m². UVB30 758.966 J/m². Conf 17. int
+DESCRIPTION:Abs 18/100. Overall 18/100. Local 81/100. TanDose30 573.984 J/m
+ ² mel. SED30 1.47384. UVA30 51703.2 J/m². UVB30 765.713 J/m². Conf 17. int
  erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T200000Z
 DTEND:20270102T203000Z
 SUMMARY:Sun 12:00 (Abs 19/100)
-DESCRIPTION:Abs 19/100. Overall 19/100. Local 87/100. TanDose30 623.25 J/m²
-  mel. SED30 1.5975. UVA30 54754.2 J/m². UVB30 838.26 J/m². Conf 15. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 19/100. Overall 19/100. Local 86/100. TanDose30 618.174 J/m
+ ² mel. SED30 1.5975. UVA30 54747 J/m². UVB30 829.26 J/m². Conf 14. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T203000Z
 DTEND:20270102T210000Z
 SUMMARY:Sun 12:30 (Abs 18/100)
-DESCRIPTION:Abs 18/100. Overall 19/100. Local 84/100. TanDose30 594.522 J/m
- ² mel. SED30 1.58616. UVA30 54339.9 J/m². UVB30 789.212 J/m². Conf 14. int
+DESCRIPTION:Abs 18/100. Overall 18/100. Local 82/100. TanDose30 585.432 J/m
+ ² mel. SED30 1.58616. UVA30 52874.4 J/m². UVB30 780.294 J/m². Conf 14. int
  erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T210000Z
 DTEND:20270102T213000Z
 SUMMARY:Sun 13:00 (Abs 17/100)
-DESCRIPTION:Abs 17/100. Overall 18/100. Local 79/100. TanDose30 559.494 J/m
- ² mel. SED30 1.575. UVA30 53010 J/m². UVB30 733.5 J/m². Conf 13. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 17/100. Overall 17/100. Local 78/100. TanDose30 544.122 J/m
+ ² mel. SED30 1.575. UVA30 49762.8 J/m². UVB30 722.16 J/m². Conf 13. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T213000Z
 DTEND:20270102T220000Z
-SUMMARY:Sun 13:30 (Abs 13/100)
-DESCRIPTION:Abs 13/100. Overall 13/100. Local 66/100. TanDose30 425.43 J/m²
-  mel. SED30 1.4625. UVA30 41460.9 J/m². UVB30 552.039 J/m². Conf 14. inter
- polated hourly. tier C. cold
+SUMMARY:Sun 13:30 (Abs 14/100)
+DESCRIPTION:Abs 14/100. Overall 15/100. Local 69/100. TanDose30 460.746 J/m
+ ² mel. SED30 1.4625. UVA30 47319 J/m². UVB30 585.964 J/m². Conf 14. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T220000Z
 DTEND:20270102T223000Z
-SUMMARY:Sun 14:00 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 9/100. Local 52/100. TanDose30 285.228 J/m² 
- mel. SED30 1.35. UVA30 28974.6 J/m². UVB30 364.32 J/m². Conf 15. interpola
+SUMMARY:Sun 14:00 (Abs 11/100)
+DESCRIPTION:Abs 11/100. Overall 12/100. Local 62/100. TanDose30 369.45 J/m²
+  mel. SED30 1.35. UVA30 43608.6 J/m². UVB30 441.9 J/m². Conf 15. interpola
  ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T223000Z
 DTEND:20270102T230000Z
-SUMMARY:Sun 14:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 8/100. Local 47/100. TanDose30 244.08 J/m² m
- el. SED30 1.13616. UVA30 31473 J/m². UVB30 278.803 J/m². Conf 15. interpol
- ated hourly. tier C. cold
+SUMMARY:Sun 14:30 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 10/100. Local 52/100. TanDose30 286.974 J/m²
+  mel. SED30 1.13616. UVA30 38237.9 J/m². UVB30 321.732 J/m². Conf 15. inte
+ rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T230000Z
 DTEND:20270102T233000Z
 SUMMARY:Sun 15:00 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 7/100. Local 43/100. TanDose30 192.726 J/m² 
- mel. SED30 0.9225. UVA30 32043.6 J/m². UVB30 184.68 J/m². Conf 14. interpo
+DESCRIPTION:Abs 6/100. Overall 7/100. Local 43/100. TanDose30 199.728 J/m² 
+ mel. SED30 0.9225. UVA30 31937.4 J/m². UVB30 197.64 J/m². Conf 15. interpo
  lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270102T233000Z
 DTEND:20270103T000000Z
 SUMMARY:Sun 15:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 5/100. Local 38/100. TanDose30 130.194 J/m² 
- mel. SED30 0.68616. UVA30 22837.7 J/m². UVB30 118.874 J/m². Conf 20. inter
+DESCRIPTION:Abs 4/100. Overall 5/100. Local 38/100. TanDose30 131.976 J/m² 
+ mel. SED30 0.68616. UVA30 23003.8 J/m². UVB30 121.225 J/m². Conf 20. inter
  polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T000000Z
 DTEND:20270103T003000Z
 SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 5/100. Local 23/100. TanDose30 70.344 J/m² m
- el. SED30 0.45. UVA30 14268.6 J/m². UVB30 54.72 J/m². Conf 26. interpolate
- d hourly. tier C. cold
+DESCRIPTION:Abs 2/100. Overall 3/100. Local 22/100. TanDose30 65.988 J/m² m
+ el. SED30 0.45. UVA30 14484.6 J/m². UVB30 45.9 J/m². Conf 26. interpolated
+  hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270102T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T003000Z
 DTEND:20270103T010000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 3/100. Local 20/100. TanDose30 31.302 J/m² m
- el. SED30 0.27. UVA30 6137.71 J/m². UVB30 25.3772 J/m². Conf 32. interpola
+DESCRIPTION:Abs 1/100. Overall 3/100. Local 20/100. TanDose30 29.358 J/m² m
+ el. SED30 0.27. UVA30 6261.26 J/m². UVB30 21.3391 J/m². Conf 32. interpola
  ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T0700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T150000Z
 DTEND:20270103T153000Z
 SUMMARY:Sun 07:00 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 34. interpolated hourly. tier C. c
- old
+ D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 34. interpolated hourly. tier C. t
+ emperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T153000Z
 DTEND:20270103T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 5.922 J/m² mel
- . SED30 0.045. UVA30 2135.31 J/m². UVB30 0 J/m². Conf 33. interpolated hou
- rly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 9.756 J/m² mel
+ . SED30 0.045. UVA30 2626.64 J/m². UVB30 4.39328 J/m². Conf 34. interpolat
+ ed hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T160000Z
 DTEND:20270103T163000Z
 SUMMARY:Sun 08:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 1/100. Local 2/100. TanDose30 10.134 J/m² me
- l. SED30 0.09. UVA30 3650.4 J/m². UVB30 0 J/m². Conf 32. interpolated hour
- ly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 6/100. TanDose30 17.496 J/m² me
+ l. SED30 0.09. UVA30 4482 J/m². UVB30 9 J/m². Conf 33. interpolated hourly
+ . tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T163000Z
 DTEND:20270103T170000Z
 SUMMARY:Sun 08:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 3/100. Local 21/100. TanDose30 56.124 J/m² m
- el. SED30 0.28116. UVA30 9998.78 J/m². UVB30 50.4754 J/m². Conf 35. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 2/100. Overall 0/100. Local 21/100. TanDose30 55.098 J/m² m
+ el. SED30 0.2925. UVA30 8465.52 J/m². UVB30 56.2396 J/m². Conf 37. interpo
+ lated hourly. tier C. temperature < 50F
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T170000Z
 DTEND:20270103T173000Z
 SUMMARY:Sun 09:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 5/100. Local 33/100. TanDose30 108.522 J/m² 
- mel. SED30 0.4725. UVA30 17884.8 J/m². UVB30 104.76 J/m². Conf 38. interpo
- lated hourly. tier C. cold
+DESCRIPTION:Abs 3/100. Overall 4/100. Local 28/100. TanDose30 88.758 J/m² m
+ el. SED30 0.495. UVA30 11599.2 J/m². UVB30 100.62 J/m². Conf 41. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T173000Z
 DTEND:20270103T180000Z
-SUMMARY:Sun 09:30 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 8/100. Local 42/100. TanDose30 190.602 J/m² 
- mel. SED30 0.72. UVA30 25520 J/m². UVB30 213.061 J/m². Conf 38. interpolat
- ed hourly. tier C. cold
+SUMMARY:Sun 09:30 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 3/100. Local 41/100. TanDose30 157.752 J/m² 
+ mel. SED30 0.73116. UVA30 18898.6 J/m². UVB30 187.326 J/m². Conf 40. inter
+ polated hourly. tier C. light precipitation — usable\, expect damp\; cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T180000Z
 DTEND:20270103T183000Z
-SUMMARY:Sun 10:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 10/100. Local 50/100. TanDose30 271.062 J/m²
-  mel. SED30 0.9675. UVA30 32839.2 J/m². UVB30 320.04 J/m². Conf 38. interp
- olated hourly. tier C. cold
+SUMMARY:Sun 10:00 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 2/100. Local 45/100. TanDose30 230.328 J/m² 
+ mel. SED30 0.9675. UVA30 26839.8 J/m². UVB30 277.2 J/m². Conf 40. interpol
+ ated hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T183000Z
 DTEND:20270103T190000Z
-SUMMARY:Sun 10:30 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 12/100. Local 61/100. TanDose30 356.472 J/m
- ² mel. SED30 1.17. UVA30 38915 J/m². UVB30 441.963 J/m². Conf 28. interpol
- ated hourly. tier C. cold
+SUMMARY:Sun 10:30 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 2/100. Local 59/100. TanDose30 334.368 J/m²
+  mel. SED30 1.17. UVA30 35535.2 J/m². UVB30 419.347 J/m². Conf 29. interpo
+ lated hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T190000Z
 DTEND:20270103T193000Z
 SUMMARY:Sun 11:00 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 11/100. Local 67/100. TanDose30 436.086 J/m
- ² mel. SED30 1.3725. UVA30 44020.8 J/m². UVB30 558.36 J/m². Conf 18. inter
- polated hourly. tier C. cold\; 50% precipitation risk
+DESCRIPTION:Abs 14/100. Overall 15/100. Local 67/100. TanDose30 437.04 J/m²
+  mel. SED30 1.3725. UVA30 44004.6 J/m². UVB30 560.16 J/m². Conf 18. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T193000Z
 DTEND:20270103T200000Z
 SUMMARY:Sun 11:30 (Abs 15/100)
-DESCRIPTION:Abs 15/100. Overall 12/100. Local 71/100. TanDose30 481.716 J/m
- ² mel. SED30 1.4625. UVA30 46820.4 J/m². UVB30 625.712 J/m². Conf 16. inte
- rpolated hourly. tier C. cold\; 50% precipitation risk
+DESCRIPTION:Abs 15/100. Overall 17/100. Local 71/100. TanDose30 478.53 J/m²
+  mel. SED30 1.44. UVA30 46687 J/m². UVB30 620.71 J/m². Conf 16. interpolat
+ ed hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T200000Z
 DTEND:20270103T203000Z
 SUMMARY:Sun 12:00 (Abs 16/100)
-DESCRIPTION:Abs 16/100. Overall 14/100. Local 75/100. TanDose30 519.57 J/m²
-  mel. SED30 1.5525. UVA30 48429 J/m². UVB30 685.08 J/m². Conf 14. interpol
- ated hourly. tier C. cold\; 50% precipitation risk
+DESCRIPTION:Abs 16/100. Overall 18/100. Local 74/100. TanDose30 509.688 J/m
+ ² mel. SED30 1.5075. UVA30 47784.6 J/m². UVB30 670.68 J/m². Conf 15. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T203000Z
 DTEND:20270103T210000Z
-SUMMARY:Sun 12:30 (Abs 15/100)
-DESCRIPTION:Abs 15/100. Overall 13/100. Local 71/100. TanDose30 483.3 J/m² 
- mel. SED30 1.5075. UVA30 46810.8 J/m². UVB30 628.559 J/m². Conf 14. interp
- olated hourly. tier C. cold\; 50% precipitation risk
+SUMMARY:Sun 12:30 (Abs 11/100)
+DESCRIPTION:Abs 11/100. Overall 11/100. Local 62/100. TanDose30 365.796 J/m
+ ² mel. SED30 1.125. UVA30 33820.8 J/m². UVB30 483.671 J/m². Conf 21. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T210000Z
 DTEND:20270103T213000Z
-SUMMARY:Sun 13:00 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 12/100. Local 68/100. TanDose30 441.054 J/m
- ² mel. SED30 1.4625. UVA30 44283.6 J/m². UVB30 565.92 J/m². Conf 13. inter
- polated hourly. tier C. cold\; 50% precipitation risk
+SUMMARY:Sun 13:00 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 6/100. Local 44/100. TanDose30 221.364 J/m² 
+ mel. SED30 0.7425. UVA30 19778.4 J/m². UVB30 296.1 J/m². Conf 28. interpol
+ ated hourly. tier C. cold\; 66% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T213000Z
 DTEND:20270103T220000Z
-SUMMARY:Sun 13:30 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 10/100. Local 59/100. TanDose30 341.838 J/m
- ² mel. SED30 1.26. UVA30 36588.5 J/m². UVB30 427.44 J/m². Conf 15. interpo
- lated hourly. tier C. cold\; 50% precipitation risk
+SUMMARY:Sun 13:30 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 4/100. Local 41/100. TanDose30 158.544 J/m² 
+ mel. SED30 0.57384. UVA30 15054.4 J/m². UVB30 207.687 J/m². Conf 33. inter
+ polated hourly. tier C. cold\; 66% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T220000Z
 DTEND:20270103T223000Z
-SUMMARY:Sun 14:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 7/100. Local 47/100. TanDose30 247.806 J/m² 
- mel. SED30 1.0575. UVA30 29748.6 J/m². UVB30 293.94 J/m². Conf 16. interpo
- lated hourly. tier C. cold\; 50% precipitation risk
+SUMMARY:Sun 14:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 3/100. Local 29/100. TanDose30 96.66 J/m² me
+ l. SED30 0.405. UVA30 10470.6 J/m². UVB30 120.24 J/m². Conf 38. interpolat
+ ed hourly. tier C. cold\; 66% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T223000Z
 DTEND:20270103T230000Z
-SUMMARY:Sun 14:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 5/100. Local 40/100. TanDose30 142.2 J/m² me
- l. SED30 0.675. UVA30 17686.5 J/m². UVB30 165.629 J/m². Conf 24. interpola
- ted hourly. tier C. cold\; 50% precipitation risk
+SUMMARY:Sun 14:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 2/100. Local 21/100. TanDose30 62.442 J/m² m
+ el. SED30 0.32616. UVA30 8506.54 J/m². UVB30 69.0865 J/m². Conf 35. interp
+ olated hourly. tier C. cold\; 66% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T230000Z
 DTEND:20270103T233000Z
-SUMMARY:Sun 15:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 2/100. Local 20/100. TanDose30 49.302 J/m² m
- el. SED30 0.2925. UVA30 7995.6 J/m². UVB30 48.24 J/m². Conf 32. interpolat
- ed hourly. tier C. cold\; 50% precipitation risk
+SUMMARY:Sun 15:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 1/100. Local 20/100. TanDose30 30.114 J/m² m
+ el. SED30 0.2475. UVA30 6915.6 J/m². UVB30 19.44 J/m². Conf 32. interpolat
+ ed hourly. tier C. cold\; 66% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270103T233000Z
 DTEND:20270104T000000Z
-SUMMARY:Sun 15:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 1/100. Local 19/100. TanDose30 26.838 J/m² m
- el. SED30 0.2025. UVA30 4920.73 J/m². UVB30 23.4507 J/m². Conf 33. interpo
- lated hourly. tier C. cold\; 50% precipitation risk
+SUMMARY:Sun 15:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 1/100. Local 6/100. TanDose30 16.812 J/m² me
+ l. SED30 0.1575. UVA30 4157.52 J/m². UVB30 9.38892 J/m². Conf 34. interpol
+ ated hourly. tier C. cold\; 66% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T000000Z
 DTEND:20270104T003000Z
 SUMMARY:Sun 16:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 6.696 J/m² mel
- . SED30 0.1125. UVA30 2415.6 J/m². UVB30 0 J/m². Conf 35. interpolated hou
- rly. tier C. cold\; 50% precipitation risk
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 5.544 J/m² mel
+ . SED30 0.0675. UVA30 1996.2 J/m². UVB30 0 J/m². Conf 36. interpolated hou
+ rly. tier C. cold\; 66% precipitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270103T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T003000Z
 DTEND:20270104T010000Z
 SUMMARY:Sun 16:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 3.366 J/m² mel
- . SED30 0.0675. UVA30 1216.51 J/m². UVB30 0 J/m². Conf 36. interpolated ho
- urly. tier C. cold\; 68% precipitation risk
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 2.772 J/m² mel
+ . SED30 0.03384. UVA30 998.1 J/m². UVB30 0 J/m². Conf 37. interpolated hou
+ rly. tier C. light precipitation — usable\, expect damp\; cold\; 78% preci
+ pitation risk
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T0700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T150000Z
 DTEND:20270104T153000Z
@@ -682,843 +681,843 @@ DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T153000Z
 DTEND:20270104T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 8.766 J/m² mel
- . SED30 0.03384. UVA30 2301.49 J/m². UVB30 4.22353 J/m². Conf 35. interpol
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 8.532 J/m² mel
+ . SED30 0.03384. UVA30 2291.46 J/m². UVB30 3.87515 J/m². Conf 35. interpol
  ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T160000Z
 DTEND:20270104T163000Z
 SUMMARY:Sun 08:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 1/100. Local 6/100. TanDose30 15.912 J/m² me
- l. SED30 0.0675. UVA30 3949.2 J/m². UVB30 8.82 J/m². Conf 34. interpolated
-  hourly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 1/100. Local 6/100. TanDose30 15.516 J/m² me
+ l. SED30 0.0675. UVA30 3949.2 J/m². UVB30 8.1 J/m². Conf 34. interpolated 
+ hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T163000Z
 DTEND:20270104T170000Z
 SUMMARY:Sun 08:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 2/100. Local 20/100. TanDose30 47.7 J/m² mel
- . SED30 0.16884. UVA30 6539.71 J/m². UVB30 52.5757 J/m². Conf 34. interpol
- ated hourly. tier C. cold
+DESCRIPTION:Abs 2/100. Overall 2/100. Local 21/100. TanDose30 54.126 J/m² m
+ el. SED30 0.225. UVA30 7948.04 J/m². UVB30 57.043 J/m². Conf 33. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T170000Z
 DTEND:20270104T173000Z
-SUMMARY:Sun 09:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 3/100. Local 25/100. TanDose30 79.452 J/m² m
- el. SED30 0.27. UVA30 9122.4 J/m². UVB30 96.3 J/m². Conf 35. interpolated 
- hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270104T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270104T173000Z
-DTEND:20270104T180000Z
-SUMMARY:Sun 09:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 6/100. Local 41/100. TanDose30 159.498 J/m² 
- mel. SED30 0.54. UVA30 17158.9 J/m². UVB30 199.005 J/m². Conf 31. interpol
+SUMMARY:Sun 09:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 4/100. Local 29/100. TanDose30 96.174 J/m² m
+ el. SED30 0.3825. UVA30 12666.6 J/m². UVB30 108.54 J/m². Conf 32. interpol
  ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270104T0930@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270104T173000Z
+DTEND:20270104T180000Z
+SUMMARY:Sun 09:30 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 7/100. Local 42/100. TanDose30 182.61 J/m² m
+ el. SED30 0.63. UVA30 21672.1 J/m². UVB30 217.827 J/m². Conf 30. interpola
+ ted hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T180000Z
 DTEND:20270104T183000Z
 SUMMARY:Sun 10:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 8/100. Local 46/100. TanDose30 241.2 J/m² me
- l. SED30 0.81. UVA30 25470 J/m². UVB30 303.3 J/m². Conf 27. interpolated h
- ourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270104T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270104T183000Z
-DTEND:20270104T190000Z
-SUMMARY:Sun 10:30 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 10/100. Local 55/100. TanDose30 309.222 J/m
- ² mel. SED30 0.9225. UVA30 29829.9 J/m². UVB30 402.769 J/m². Conf 25. inte
- rpolated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270104T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270104T190000Z
-DTEND:20270104T193000Z
-SUMMARY:Sun 11:00 (Abs 12/100)
-DESCRIPTION:Abs 12/100. Overall 12/100. Local 62/100. TanDose30 371.628 J/m
- ² mel. SED30 1.035. UVA30 33334.2 J/m². UVB30 496.44 J/m². Conf 23. interp
- olated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270104T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270104T193000Z
-DTEND:20270104T200000Z
-SUMMARY:Sun 11:30 (Abs 12/100)
-DESCRIPTION:Abs 12/100. Overall 12/100. Local 64/100. TanDose30 394.254 J/m
- ² mel. SED30 1.09116. UVA30 34479.8 J/m². UVB30 531.026 J/m². Conf 19. int
- erpolated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270104T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270104T200000Z
-DTEND:20270104T203000Z
-SUMMARY:Sun 12:00 (Abs 13/100)
-DESCRIPTION:Abs 13/100. Overall 13/100. Local 65/100. TanDose30 411.012 J/m
- ² mel. SED30 1.1475. UVA30 34803 J/m². UVB30 559.26 J/m². Conf 15. interpo
+DESCRIPTION:Abs 8/100. Overall 9/100. Local 49/100. TanDose30 269.172 J/m² 
+ mel. SED30 0.8775. UVA30 30702.6 J/m². UVB30 327.24 J/m². Conf 27. interpo
  lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270104T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+UID:sunstack-30m-pacific-palisades-20270104T1030@pacific-palisades
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
-DTSTART:20270104T203000Z
-DTEND:20270104T210000Z
-SUMMARY:Sun 12:30 (Abs 13/100)
-DESCRIPTION:Abs 13/100. Overall 13/100. Local 65/100. TanDose30 410.958 J/m
- ² mel. SED30 1.17. UVA30 35829.5 J/m². UVB30 554.098 J/m². Conf 15. interp
+DTSTART:20270104T183000Z
+DTEND:20270104T190000Z
+SUMMARY:Sun 10:30 (Abs 11/100)
+DESCRIPTION:Abs 11/100. Overall 12/100. Local 60/100. TanDose30 349.02 J/m²
+  mel. SED30 1.0125. UVA30 34768.8 J/m². UVB30 449.17 J/m². Conf 22. interp
  olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270104T1100@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270104T190000Z
+DTEND:20270104T193000Z
+SUMMARY:Sun 11:00 (Abs 13/100)
+DESCRIPTION:Abs 13/100. Overall 13/100. Local 66/100. TanDose30 421.416 J/m
+ ² mel. SED30 1.1475. UVA30 37675.8 J/m². UVB30 563.58 J/m². Conf 16. inter
+ polated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270104T1130@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270104T193000Z
+DTEND:20270104T200000Z
+SUMMARY:Sun 11:30 (Abs 13/100)
+DESCRIPTION:Abs 13/100. Overall 13/100. Local 66/100. TanDose30 433.854 J/m
+ ² mel. SED30 1.18116. UVA30 37882 J/m². UVB30 584.668 J/m². Conf 15. inter
+ polated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270104T1200@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270104T200000Z
+DTEND:20270104T203000Z
+SUMMARY:Sun 12:00 (Abs 14/100)
+DESCRIPTION:Abs 14/100. Overall 14/100. Local 67/100. TanDose30 440.1 J/m² 
+ mel. SED30 1.215. UVA30 37220.4 J/m². UVB30 599.04 J/m². Conf 15. interpol
+ ated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270104T1230@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270104T203000Z
+DTEND:20270104T210000Z
+SUMMARY:Sun 12:30 (Abs 14/100)
+DESCRIPTION:Abs 14/100. Overall 14/100. Local 68/100. TanDose30 453.24 J/m²
+  mel. SED30 1.31616. UVA30 41097.4 J/m². UVB30 603.287 J/m². Conf 14. inte
+ rpolated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T210000Z
 DTEND:20270104T213000Z
-SUMMARY:Sun 13:00 (Abs 12/100)
-DESCRIPTION:Abs 12/100. Overall 13/100. Local 64/100. TanDose30 403.848 J/m
- ² mel. SED30 1.1925. UVA30 35866.8 J/m². UVB30 541.26 J/m². Conf 14. inter
+SUMMARY:Sun 13:00 (Abs 14/100)
+DESCRIPTION:Abs 14/100. Overall 14/100. Local 69/100. TanDose30 458.064 J/m
+ ² mel. SED30 1.4175. UVA30 43772.4 J/m². UVB30 598.68 J/m². Conf 12. inter
  polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T213000Z
 DTEND:20270104T220000Z
-SUMMARY:Sun 13:30 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 12/100. Local 62/100. TanDose30 365.472 J/m
- ² mel. SED30 1.20384. UVA30 36551.2 J/m². UVB30 469.623 J/m². Conf 14. int
- erpolated hourly. tier C. cold
+SUMMARY:Sun 13:30 (Abs 13/100)
+DESCRIPTION:Abs 13/100. Overall 14/100. Local 65/100. TanDose30 412.038 J/m
+ ² mel. SED30 1.395. UVA30 43090.9 J/m². UVB30 520.181 J/m². Conf 13. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T220000Z
 DTEND:20270104T223000Z
-SUMMARY:Sun 14:00 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 11/100. Local 56/100. TanDose30 317.97 J/m²
-  mel. SED30 1.215. UVA30 35812.8 J/m². UVB30 388.8 J/m². Conf 14. interpol
- ated hourly. tier C. cold
+SUMMARY:Sun 14:00 (Abs 11/100)
+DESCRIPTION:Abs 11/100. Overall 13/100. Local 61/100. TanDose30 360.342 J/m
+ ² mel. SED30 1.3725. UVA30 41493.6 J/m². UVB30 436.14 J/m². Conf 13. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T223000Z
 DTEND:20270104T230000Z
 SUMMARY:Sun 14:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 9/100. Local 47/100. TanDose30 255.276 J/m² 
- mel. SED30 1.06884. UVA30 32532.6 J/m². UVB30 293.495 J/m². Conf 14. inter
+DESCRIPTION:Abs 8/100. Overall 10/100. Local 48/100. TanDose30 258.624 J/m²
+  mel. SED30 1.1025. UVA30 32573.6 J/m². UVB30 299.232 J/m². Conf 15. inter
  polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T230000Z
 DTEND:20270104T233000Z
-SUMMARY:Sun 15:00 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 8/100. Local 42/100. TanDose30 187.074 J/m² 
- mel. SED30 0.9225. UVA30 28216.8 J/m². UVB30 193.5 J/m². Conf 14. interpol
- ated hourly. tier C. cold
+SUMMARY:Sun 15:00 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 7/100. Local 41/100. TanDose30 159.444 J/m² 
+ mel. SED30 0.8325. UVA30 24132.6 J/m². UVB30 164.52 J/m². Conf 18. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270104T233000Z
 DTEND:20270105T000000Z
-SUMMARY:Sun 15:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 5/100. Local 36/100. TanDose30 119.61 J/m² m
- el. SED30 0.6975. UVA30 20232.6 J/m². UVB30 112.911 J/m². Conf 18. interpo
+SUMMARY:Sun 15:30 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 5/100. Local 29/100. TanDose30 97.65 J/m² me
+ l. SED30 0.61884. UVA30 16846.8 J/m². UVB30 90.5674 J/m². Conf 23. interpo
  lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T000000Z
 DTEND:20270105T003000Z
-SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 3/100. Local 21/100. TanDose30 54.234 J/m² m
- el. SED30 0.4725. UVA30 12729.6 J/m². UVB30 33.66 J/m². Conf 23. interpola
- ted hourly. tier C. cold
+SUMMARY:Sun 16:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 20/100. TanDose30 39.528 J/m² m
+ el. SED30 0.405. UVA30 10416.6 J/m². UVB30 18.9 J/m². Conf 28. interpolate
+ d hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270104T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T003000Z
 DTEND:20270105T010000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 19/100. TanDose30 24.678 J/m² m
- el. SED30 0.28116. UVA30 5673.9 J/m². UVB30 15.8903 J/m². Conf 29. interpo
- lated hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 1/100. Local 13/100. TanDose30 18.252 J/m² m
+ el. SED30 0.23634. UVA30 4750.07 J/m². UVB30 9.02472 J/m². Conf 31. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T153000Z
 DTEND:20270105T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 0 J/m² mel. SE
- D30 0.03384. UVA30 1687.99 J/m². UVB30 0 J/m². Conf 35. interpolated hourl
- y. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 0 J/m² mel. SE
+ D30 0.045. UVA30 1866.85 J/m². UVB30 0 J/m². Conf 35. interpolated hourly.
+  tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T160000Z
 DTEND:20270105T163000Z
 SUMMARY:Sun 08:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 9.63 J/m² mel.
-  SED30 0.0675. UVA30 3472.2 J/m². UVB30 0 J/m². Conf 35. interpolated hour
- ly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 11.088 J/m² me
+ l. SED30 0.09. UVA30 3996 J/m². UVB30 0 J/m². Conf 34. interpolated hourly
+ . tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T163000Z
 DTEND:20270105T170000Z
 SUMMARY:Sun 08:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 3/100. Local 20/100. TanDose30 52.326 J/m² m
- el. SED30 0.27. UVA30 9556.29 J/m². UVB30 45.9038 J/m². Conf 32. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 2/100. Overall 3/100. Local 21/100. TanDose30 55.026 J/m² m
+ el. SED30 0.28116. UVA30 10537.8 J/m². UVB30 45.8642 J/m². Conf 31. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T170000Z
 DTEND:20270105T173000Z
 SUMMARY:Sun 09:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 5/100. Local 30/100. TanDose30 104.13 J/m² m
- el. SED30 0.4725. UVA30 17872.2 J/m². UVB30 97.02 J/m². Conf 29. interpola
+DESCRIPTION:Abs 3/100. Overall 5/100. Local 30/100. TanDose30 99.414 J/m² m
+ el. SED30 0.4725. UVA30 17195.4 J/m². UVB30 91.98 J/m². Conf 28. interpola
  ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T173000Z
 DTEND:20270105T180000Z
-SUMMARY:Sun 09:30 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 7/100. Local 42/100. TanDose30 177.678 J/m² 
- mel. SED30 0.70884. UVA30 25278.7 J/m². UVB30 191.291 J/m². Conf 26. inter
- polated hourly. tier C. cold
+SUMMARY:Sun 09:30 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 6/100. Local 40/100. TanDose30 148.68 J/m² m
+ el. SED30 0.64134. UVA30 21225.8 J/m². UVB30 159.714 J/m². Conf 26. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T180000Z
 DTEND:20270105T183000Z
-SUMMARY:Sun 10:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 10/100. Local 46/100. TanDose30 249.732 J/m²
-  mel. SED30 0.945. UVA30 32378.4 J/m². UVB30 284.4 J/m². Conf 23. interpol
- ated hourly. tier C. cold
+SUMMARY:Sun 10:00 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 8/100. Local 43/100. TanDose30 195.246 J/m² 
+ mel. SED30 0.81. UVA30 24703.2 J/m². UVB30 225.36 J/m². Conf 25. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T183000Z
 DTEND:20270105T190000Z
-SUMMARY:Sun 10:30 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 13/100. Local 58/100. TanDose30 336.816 J/m
- ² mel. SED30 1.15884. UVA30 39150 J/m². UVB30 405.861 J/m². Conf 18. inter
+SUMMARY:Sun 10:30 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 11/100. Local 50/100. TanDose30 278.496 J/m²
+  mel. SED30 1.00134. UVA30 30984.1 J/m². UVB30 342.43 J/m². Conf 20. inter
  polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T190000Z
 DTEND:20270105T193000Z
-SUMMARY:Sun 11:00 (Abs 13/100)
-DESCRIPTION:Abs 13/100. Overall 16/100. Local 65/100. TanDose30 418.662 J/m
- ² mel. SED30 1.3725. UVA30 45001.8 J/m². UVB30 522.54 J/m². Conf 13. inter
- polated hourly. tier C. cold
+SUMMARY:Sun 11:00 (Abs 11/100)
+DESCRIPTION:Abs 11/100. Overall 14/100. Local 61/100. TanDose30 359.496 J/m
+ ² mel. SED30 1.1925. UVA30 36882 J/m². UVB30 457.38 J/m². Conf 14. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T193000Z
 DTEND:20270105T200000Z
-SUMMARY:Sun 11:30 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 18/100. Local 69/100. TanDose30 460.44 J/m²
-  mel. SED30 1.45116. UVA30 47212.7 J/m². UVB30 585.934 J/m². Conf 12. inte
- rpolated hourly. tier C. cold
+SUMMARY:Sun 11:30 (Abs 13/100)
+DESCRIPTION:Abs 13/100. Overall 16/100. Local 65/100. TanDose30 420.696 J/m
+ ² mel. SED30 1.36116. UVA30 42473.2 J/m². UVB30 538.637 J/m². Conf 13. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T200000Z
 DTEND:20270105T203000Z
 SUMMARY:Sun 12:00 (Abs 15/100)
-DESCRIPTION:Abs 15/100. Overall 19/100. Local 72/100. TanDose30 495.072 J/m
- ² mel. SED30 1.53. UVA30 48285 J/m². UVB30 642.24 J/m². Conf 11. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 15/100. Overall 18/100. Local 70/100. TanDose30 476.352 J/m
+ ² mel. SED30 1.53. UVA30 47190.6 J/m². UVB30 614.34 J/m². Conf 11. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T203000Z
 DTEND:20270105T210000Z
 SUMMARY:Sun 12:30 (Abs 15/100)
-DESCRIPTION:Abs 15/100. Overall 19/100. Local 70/100. TanDose30 480.114 J/m
- ² mel. SED30 1.5525. UVA30 48884.8 J/m². UVB30 612.671 J/m². Conf 11. inte
- rpolated hourly. tier C. cold
+DESCRIPTION:Abs 15/100. Overall 18/100. Local 70/100. TanDose30 480.852 J/m
+ ² mel. SED30 1.58616. UVA30 48782.8 J/m². UVB30 614.472 J/m². Conf 11. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T210000Z
 DTEND:20270105T213000Z
-SUMMARY:Sun 13:00 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 18/100. Local 68/100. TanDose30 457.488 J/m
- ² mel. SED30 1.575. UVA30 48268.8 J/m². UVB30 575.46 J/m². Conf 11. interp
- olated hourly. tier C
+SUMMARY:Sun 13:00 (Abs 15/100)
+DESCRIPTION:Abs 15/100. Overall 18/100. Local 70/100. TanDose30 477.684 J/m
+ ² mel. SED30 1.6425. UVA30 49165.2 J/m². UVB30 606.96 J/m². Conf 10. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T213000Z
 DTEND:20270105T220000Z
 SUMMARY:Sun 13:30 (Abs 12/100)
-DESCRIPTION:Abs 12/100. Overall 16/100. Local 64/100. TanDose30 390.528 J/m
- ² mel. SED30 1.485. UVA30 45128.4 J/m². UVB30 471.896 J/m². Conf 11. inter
- polated hourly. tier C. cold
+DESCRIPTION:Abs 12/100. Overall 16/100. Local 64/100. TanDose30 398.448 J/m
+ ² mel. SED30 1.5075. UVA30 45225.4 J/m². UVB30 485.483 J/m². Conf 11. inte
+ rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T220000Z
 DTEND:20270105T223000Z
 SUMMARY:Sun 14:00 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 14/100. Local 55/100. TanDose30 317.628 J/m
- ² mel. SED30 1.395. UVA30 40948.2 J/m². UVB30 362.88 J/m². Conf 12. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 10/100. Overall 13/100. Local 55/100. TanDose30 313.524 J/m
+ ² mel. SED30 1.3725. UVA30 40307.4 J/m². UVB30 358.74 J/m². Conf 13. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T223000Z
 DTEND:20270105T230000Z
 SUMMARY:Sun 14:30 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 11/100. Local 46/100. TanDose30 240.03 J/m² 
- mel. SED30 1.17. UVA30 34827.7 J/m². UVB30 255.06 J/m². Conf 12. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 7/100. Overall 10/100. Local 46/100. TanDose30 239.004 J/m²
+  mel. SED30 1.17. UVA30 34836.1 J/m². UVB30 253.181 J/m². Conf 13. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T230000Z
 DTEND:20270105T233000Z
 SUMMARY:Sun 15:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 8/100. Local 41/100. TanDose30 160.29 J/m² m
- el. SED30 0.945. UVA30 28265.4 J/m². UVB30 145.62 J/m². Conf 13. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 5/100. Overall 8/100. Local 41/100. TanDose30 162.756 J/m² 
+ mel. SED30 0.9675. UVA30 29012.4 J/m². UVB30 146.34 J/m². Conf 13. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270105T233000Z
 DTEND:20270106T000000Z
 SUMMARY:Sun 15:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 5/100. Local 29/100. TanDose30 96.192 J/m² m
- el. SED30 0.70884. UVA30 20015.5 J/m². UVB30 72.3181 J/m². Conf 17. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 3/100. Overall 5/100. Local 29/100. TanDose30 96.57 J/m² me
+ l. SED30 0.72. UVA30 20118.4 J/m². UVB30 72.4822 J/m². Conf 17. interpolat
+ ed hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T000000Z
 DTEND:20270106T003000Z
 SUMMARY:Sun 16:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 3/100. Local 20/100. TanDose30 34.146 J/m² m
- el. SED30 0.4725. UVA30 12312 J/m². UVB30 0 J/m². Conf 22. interpolated ho
- urly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 20/100. TanDose30 33.264 J/m² m
+ el. SED30 0.4725. UVA30 11991.6 J/m². UVB30 0 J/m². Conf 22. interpolated 
+ hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270105T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T003000Z
 DTEND:20270106T010000Z
 SUMMARY:Sun 16:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 1/100. Local 5/100. TanDose30 15.804 J/m² me
- l. SED30 0.28116. UVA30 5697.75 J/m². UVB30 0 J/m². Conf 28. interpolated 
- hourly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 1/100. Local 5/100. TanDose30 15.408 J/m² me
+ l. SED30 0.28116. UVA30 5557 J/m². UVB30 0 J/m². Conf 27. interpolated hou
+ rly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T153000Z
 DTEND:20270106T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 2152.16 J/m². UVB30 10.7987 J/m². Conf 26. interpolated 
+ D30 0.0675. UVA30 2138.71 J/m². UVB30 11.9238 J/m². Conf 26. interpolated 
  hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T160000Z
 DTEND:20270106T163000Z
 SUMMARY:Sun 08:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 18/100. TanDose30 25.308 J/m² m
- el. SED30 0.135. UVA30 4597.2 J/m². UVB30 22.32 J/m². Conf 26. interpolate
- d hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 18/100. TanDose30 26.55 J/m² me
+ l. SED30 0.135. UVA30 4573.8 J/m². UVB30 24.66 J/m². Conf 26. interpolated
+  hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T163000Z
 DTEND:20270106T170000Z
 SUMMARY:Sun 08:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 4/100. Local 26/100. TanDose30 84.96 J/m² me
- l. SED30 0.36. UVA30 11969.5 J/m². UVB30 92.0488 J/m². Conf 26. interpolat
- ed hourly. tier C. cold
+DESCRIPTION:Abs 3/100. Overall 4/100. Local 26/100. TanDose30 85.104 J/m² m
+ el. SED30 0.36. UVA30 11841.3 J/m². UVB30 92.9464 J/m². Conf 26. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T170000Z
 DTEND:20270106T173000Z
 SUMMARY:Sun 09:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 7/100. Local 39/100. TanDose30 145.836 J/m² 
- mel. SED30 0.585. UVA30 19587.6 J/m². UVB30 162.72 J/m². Conf 25. interpol
+DESCRIPTION:Abs 4/100. Overall 7/100. Local 39/100. TanDose30 145.098 J/m² 
+ mel. SED30 0.585. UVA30 19396.8 J/m². UVB30 162.36 J/m². Conf 27. interpol
  ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T173000Z
 DTEND:20270106T180000Z
 SUMMARY:Sun 09:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 11/100. Local 47/100. TanDose30 256.338 J/m²
-  mel. SED30 0.81. UVA30 27827 J/m². UVB30 318.609 J/m². Conf 28. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 8/100. Overall 11/100. Local 48/100. TanDose30 259.002 J/m²
+  mel. SED30 0.81. UVA30 27599.3 J/m². UVB30 324.462 J/m². Conf 30. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T180000Z
 DTEND:20270106T183000Z
-SUMMARY:Sun 10:00 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 16/100. Local 61/100. TanDose30 364.212 J/m
- ² mel. SED30 1.035. UVA30 35623.8 J/m². UVB30 471.96 J/m². Conf 32. interp
- olated hourly. tier C. cold
+SUMMARY:Sun 10:00 (Abs 12/100)
+DESCRIPTION:Abs 12/100. Overall 16/100. Local 62/100. TanDose30 370.278 J/m
+ ² mel. SED30 1.035. UVA30 35370 J/m². UVB30 484.02 J/m². Conf 33. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T183000Z
 DTEND:20270106T190000Z
 SUMMARY:Sun 10:30 (Abs 15/100)
-DESCRIPTION:Abs 15/100. Overall 21/100. Local 70/100. TanDose30 476.316 J/m
- ² mel. SED30 1.2375. UVA30 42477.4 J/m². UVB30 637.511 J/m². Conf 32. inte
+DESCRIPTION:Abs 15/100. Overall 21/100. Local 70/100. TanDose30 481.284 J/m
+ ² mel. SED30 1.2375. UVA30 42236.3 J/m². UVB30 647.549 J/m². Conf 33. inte
  rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T190000Z
 DTEND:20270106T193000Z
 SUMMARY:Sun 11:00 (Abs 18/100)
-DESCRIPTION:Abs 18/100. Overall 25/100. Local 81/100. TanDose30 581.976 J/m
- ² mel. SED30 1.44. UVA30 48411 J/m². UVB30 796.14 J/m². Conf 32. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 18/100. Overall 25/100. Local 81/100. TanDose30 585.81 J/m²
+  mel. SED30 1.44. UVA30 48189.6 J/m². UVB30 804.06 J/m². Conf 32. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T193000Z
 DTEND:20270106T200000Z
 SUMMARY:Sun 11:30 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 28/100. Local 87/100. TanDose30 643.32 J/m²
-  mel. SED30 1.51884. UVA30 51926.3 J/m². UVB30 887.9 J/m². Conf 32. interp
- olated hourly. tier C
+DESCRIPTION:Abs 20/100. Overall 28/100. Local 87/100. TanDose30 641.322 J/m
+ ² mel. SED30 1.51884. UVA30 51426.4 J/m². UVB30 886.823 J/m². Conf 32. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T200000Z
 DTEND:20270106T203000Z
-SUMMARY:Sun 12:00 (Abs 22/100)
-DESCRIPTION:Abs 22/100. Overall 30/100. Local 92/100. TanDose30 695.322 J/m
- ² mel. SED30 1.5975. UVA30 54212.4 J/m². UVB30 969.12 J/m². Conf 32. inter
+SUMMARY:Sun 12:00 (Abs 21/100)
+DESCRIPTION:Abs 21/100. Overall 29/100. Local 92/100. TanDose30 687.528 J/m
+ ² mel. SED30 1.5975. UVA30 53443.8 J/m². UVB30 959.04 J/m². Conf 32. inter
  polated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T203000Z
 DTEND:20270106T210000Z
 SUMMARY:Sun 12:30 (Abs 21/100)
-DESCRIPTION:Abs 21/100. Overall 29/100. Local 90/100. TanDose30 675.846 J/m
- ² mel. SED30 1.58616. UVA30 54411.2 J/m². UVB30 933.502 J/m². Conf 32. int
+DESCRIPTION:Abs 21/100. Overall 28/100. Local 90/100. TanDose30 668.232 J/m
+ ² mel. SED30 1.58616. UVA30 53670.6 J/m². UVB30 923.609 J/m². Conf 32. int
  erpolated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T210000Z
 DTEND:20270106T213000Z
 SUMMARY:Sun 13:00 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 28/100. Local 88/100. TanDose30 646.614 J/m
- ² mel. SED30 1.575. UVA30 53328.6 J/m². UVB30 886.86 J/m². Conf 32. interp
+DESCRIPTION:Abs 20/100. Overall 27/100. Local 87/100. TanDose30 639.342 J/m
+ ² mel. SED30 1.575. UVA30 52639.2 J/m². UVB30 877.32 J/m². Conf 32. interp
  olated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T213000Z
 DTEND:20270106T220000Z
 SUMMARY:Sun 13:30 (Abs 17/100)
-DESCRIPTION:Abs 17/100. Overall 24/100. Local 78/100. TanDose30 554.22 J/m²
-  mel. SED30 1.4625. UVA30 49221.2 J/m². UVB30 742.785 J/m². Conf 32. inter
+DESCRIPTION:Abs 17/100. Overall 24/100. Local 77/100. TanDose30 549.63 J/m²
+  mel. SED30 1.4625. UVA30 48657.3 J/m². UVB30 737.414 J/m². Conf 32. inter
  polated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T220000Z
 DTEND:20270106T223000Z
 SUMMARY:Sun 14:00 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 20/100. Local 68/100. TanDose30 454.086 J/m
- ² mel. SED30 1.35. UVA30 44015.4 J/m². UVB30 590.4 J/m². Conf 32. interpol
- ated hourly. tier C
+DESCRIPTION:Abs 14/100. Overall 20/100. Local 68/100. TanDose30 452.322 J/m
+ ² mel. SED30 1.35. UVA30 43597.8 J/m². UVB30 589.32 J/m². Conf 32. interpo
+ lated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T223000Z
 DTEND:20270106T230000Z
 SUMMARY:Sun 14:30 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 16/100. Local 59/100. TanDose30 345.924 J/m
- ² mel. SED30 1.1925. UVA30 38220.3 J/m². UVB30 426.637 J/m². Conf 28. inte
+DESCRIPTION:Abs 11/100. Overall 16/100. Local 59/100. TanDose30 344.394 J/m
+ ² mel. SED30 1.1925. UVA30 37750.6 J/m². UVB30 426.245 J/m². Conf 28. inte
  rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T230000Z
 DTEND:20270106T233000Z
 SUMMARY:Sun 15:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 12/100. Local 45/100. TanDose30 233.874 J/m²
-  mel. SED30 1.035. UVA30 31768.2 J/m². UVB30 259.2 J/m². Conf 24. interpol
- ated hourly. tier C. cold
+DESCRIPTION:Abs 7/100. Overall 12/100. Local 45/100. TanDose30 232.488 J/m²
+  mel. SED30 1.035. UVA30 31233.6 J/m². UVB30 259.38 J/m². Conf 24. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270106T233000Z
 DTEND:20270107T000000Z
 SUMMARY:Sun 15:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 8/100. Local 40/100. TanDose30 152.784 J/m² 
- mel. SED30 0.82116. UVA30 22690.5 J/m². UVB30 159.774 J/m². Conf 24. inter
+DESCRIPTION:Abs 5/100. Overall 9/100. Local 40/100. TanDose30 152.892 J/m² 
+ mel. SED30 0.82116. UVA30 22381.9 J/m². UVB30 161.501 J/m². Conf 24. inter
  polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T000000Z
 DTEND:20270107T003000Z
 SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 4/100. Local 23/100. TanDose30 74.07 J/m² me
- l. SED30 0.6075. UVA30 14112 J/m². UVB30 62.1 J/m². Conf 24. interpolated 
- hourly. tier C. cold
+DESCRIPTION:Abs 2/100. Overall 5/100. Local 23/100. TanDose30 75.6 J/m² mel
+ . SED30 0.6075. UVA30 14007.6 J/m². UVB30 65.34 J/m². Conf 24. interpolate
+ d hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270106T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T003000Z
 DTEND:20270107T010000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 3/100. Local 20/100. TanDose30 35.352 J/m² m
- el. SED30 0.37116. UVA30 6638.43 J/m². UVB30 30.1172 J/m². Conf 24. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 3/100. Local 20/100. TanDose30 36.09 J/m² me
+ l. SED30 0.37116. UVA30 6587.08 J/m². UVB30 31.6832 J/m². Conf 24. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T153000Z
 DTEND:20270107T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 2201.45 J/m². UVB30 11.503 J/m². Conf 24. interpolated h
+ D30 0.0675. UVA30 2223.32 J/m². UVB30 10.372 J/m². Conf 24. interpolated h
  ourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T160000Z
 DTEND:20270107T163000Z
 SUMMARY:Sun 08:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 18/100. TanDose30 26.388 J/m² m
- el. SED30 0.135. UVA30 4696.2 J/m². UVB30 23.76 J/m². Conf 24. interpolate
- d hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 18/100. TanDose30 25.2 J/m² mel
+ . SED30 0.135. UVA30 4741.2 J/m². UVB30 21.42 J/m². Conf 24. interpolated 
+ hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T163000Z
 DTEND:20270107T170000Z
 SUMMARY:Sun 08:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 4/100. Local 25/100. TanDose30 85.518 J/m² m
- el. SED30 0.36. UVA30 12082.1 J/m². UVB30 92.4875 J/m². Conf 24. interpola
+DESCRIPTION:Abs 3/100. Overall 4/100. Local 25/100. TanDose30 82.728 J/m² m
+ el. SED30 0.36. UVA30 11998.4 J/m². UVB30 87.9425 J/m². Conf 24. interpola
  ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T170000Z
 DTEND:20270107T173000Z
 SUMMARY:Sun 09:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 7/100. Local 39/100. TanDose30 145.89 J/m² m
- el. SED30 0.585. UVA30 19720.8 J/m². UVB30 162.18 J/m². Conf 24. interpola
+DESCRIPTION:Abs 4/100. Overall 6/100. Local 39/100. TanDose30 141.66 J/m² m
+ el. SED30 0.585. UVA30 19544.4 J/m². UVB30 155.52 J/m². Conf 24. interpola
  ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T173000Z
 DTEND:20270107T180000Z
 SUMMARY:Sun 09:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 10/100. Local 47/100. TanDose30 256.716 J/m²
-  mel. SED30 0.82116. UVA30 27986.4 J/m². UVB30 318.492 J/m². Conf 27. inte
- rpolated hourly. tier C. cold
+DESCRIPTION:Abs 8/100. Overall 10/100. Local 47/100. TanDose30 253.908 J/m²
+  mel. SED30 0.81. UVA30 27888.5 J/m². UVB30 313.979 J/m². Conf 27. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T180000Z
 DTEND:20270107T183000Z
 SUMMARY:Sun 10:00 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 14/100. Local 61/100. TanDose30 364.95 J/m²
-  mel. SED30 1.0575. UVA30 35816.4 J/m². UVB30 472.32 J/m². Conf 30. interp
+DESCRIPTION:Abs 11/100. Overall 14/100. Local 61/100. TanDose30 363.564 J/m
+ ² mel. SED30 1.035. UVA30 35796.6 J/m². UVB30 469.98 J/m². Conf 30. interp
  olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T183000Z
 DTEND:20270107T190000Z
 SUMMARY:Sun 10:30 (Abs 15/100)
-DESCRIPTION:Abs 15/100. Overall 19/100. Local 69/100. TanDose30 475.686 J/m
- ² mel. SED30 1.26. UVA30 42921.5 J/m². UVB30 634.221 J/m². Conf 30. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 15/100. Overall 18/100. Local 69/100. TanDose30 475.47 J/m²
+  mel. SED30 1.2375. UVA30 42732.1 J/m². UVB30 634.776 J/m². Conf 30. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T190000Z
 DTEND:20270107T193000Z
 SUMMARY:Sun 11:00 (Abs 18/100)
-DESCRIPTION:Abs 18/100. Overall 23/100. Local 80/100. TanDose30 580.05 J/m²
-  mel. SED30 1.4625. UVA30 49105.8 J/m². UVB30 789.3 J/m². Conf 30. interpo
+DESCRIPTION:Abs 18/100. Overall 23/100. Local 80/100. TanDose30 580.986 J/m
+ ² mel. SED30 1.44. UVA30 48747.6 J/m². UVB30 792.72 J/m². Conf 30. interpo
  lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T193000Z
 DTEND:20270107T200000Z
 SUMMARY:Sun 11:30 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 26/100. Local 87/100. TanDose30 646.11 J/m²
-  mel. SED30 1.54116. UVA30 52552.3 J/m². UVB30 889.789 J/m². Conf 30. inte
- rpolated hourly. tier C. cold
+DESCRIPTION:Abs 20/100. Overall 25/100. Local 88/100. TanDose30 648.684 J/m
+ ² mel. SED30 1.51884. UVA30 52264.4 J/m². UVB30 895.771 J/m². Conf 30. int
+ erpolated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T200000Z
 DTEND:20270107T203000Z
 SUMMARY:Sun 12:00 (Abs 22/100)
-DESCRIPTION:Abs 22/100. Overall 28/100. Local 92/100. TanDose30 702.81 J/m²
-  mel. SED30 1.62. UVA30 54757.8 J/m². UVB30 979.74 J/m². Conf 30. interpol
- ated hourly. tier C
+DESCRIPTION:Abs 22/100. Overall 28/100. Local 93/100. TanDose30 706.986 J/m
+ ² mel. SED30 1.5975. UVA30 54545.4 J/m². UVB30 988.2 J/m². Conf 30. interp
+ olated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T203000Z
 DTEND:20270107T210000Z
 SUMMARY:Sun 12:30 (Abs 21/100)
-DESCRIPTION:Abs 21/100. Overall 28/100. Local 91/100. TanDose30 681.12 J/m²
-  mel. SED30 1.5975. UVA30 54884 J/m². UVB30 940.526 J/m². Conf 30. interpo
- lated hourly. tier C
+DESCRIPTION:Abs 21/100. Overall 27/100. Local 91/100. TanDose30 682.578 J/m
+ ² mel. SED30 1.58616. UVA30 54369.1 J/m². UVB30 945.675 J/m². Conf 30. int
+ erpolated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T210000Z
 DTEND:20270107T213000Z
 SUMMARY:Sun 13:00 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 26/100. Local 88/100. TanDose30 649.656 J/m
- ² mel. SED30 1.575. UVA30 53726.4 J/m². UVB30 890.28 J/m². Conf 30. interp
+DESCRIPTION:Abs 20/100. Overall 25/100. Local 88/100. TanDose30 648.432 J/m
+ ² mel. SED30 1.575. UVA30 52923.6 J/m². UVB30 892.08 J/m². Conf 30. interp
  olated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T213000Z
 DTEND:20270107T220000Z
 SUMMARY:Sun 13:30 (Abs 17/100)
-DESCRIPTION:Abs 17/100. Overall 23/100. Local 77/100. TanDose30 556.398 J/m
- ² mel. SED30 1.4625. UVA30 49522.8 J/m². UVB30 745.197 J/m². Conf 30. inte
+DESCRIPTION:Abs 17/100. Overall 22/100. Local 77/100. TanDose30 556.686 J/m
+ ² mel. SED30 1.4625. UVA30 48819.3 J/m². UVB30 749.173 J/m². Conf 30. inte
  rpolated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T220000Z
 DTEND:20270107T223000Z
 SUMMARY:Sun 14:00 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 20/100. Local 68/100. TanDose30 455.472 J/m
- ² mel. SED30 1.35. UVA30 44222.4 J/m². UVB30 591.84 J/m². Conf 30. interpo
- lated hourly. tier C
+DESCRIPTION:Abs 14/100. Overall 19/100. Local 68/100. TanDose30 457.29 J/m²
+  mel. SED30 1.35. UVA30 43635.6 J/m². UVB30 597.96 J/m². Conf 30. interpol
+ ated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T223000Z
 DTEND:20270107T230000Z
 SUMMARY:Sun 14:30 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 16/100. Local 59/100. TanDose30 348.93 J/m²
-  mel. SED30 1.1925. UVA30 38626.2 J/m². UVB30 429.983 J/m². Conf 27. inter
- polated hourly. tier C
+DESCRIPTION:Abs 11/100. Overall 15/100. Local 59/100. TanDose30 350.37 J/m²
+  mel. SED30 1.18116. UVA30 38089.1 J/m². UVB30 435.202 J/m². Conf 27. inte
+ rpolated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T230000Z
 DTEND:20270107T233000Z
 SUMMARY:Sun 15:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 12/100. Local 45/100. TanDose30 238.266 J/m²
-  mel. SED30 1.035. UVA30 32333.4 J/m². UVB30 264.24 J/m². Conf 23. interpo
- lated hourly. tier C
+DESCRIPTION:Abs 7/100. Overall 11/100. Local 45/100. TanDose30 239.22 J/m² 
+ mel. SED30 1.0125. UVA30 31833 J/m². UVB30 268.38 J/m². Conf 24. interpola
+ ted hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270107T233000Z
 DTEND:20270108T000000Z
 SUMMARY:Sun 15:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 9/100. Local 40/100. TanDose30 157.032 J/m² 
- mel. SED30 0.82116. UVA30 23075.8 J/m². UVB30 165.431 J/m². Conf 23. inter
- polated hourly. tier C
+DESCRIPTION:Abs 5/100. Overall 8/100. Local 40/100. TanDose30 157.554 J/m² 
+ mel. SED30 0.81. UVA30 22783.3 J/m². UVB30 167.789 J/m². Conf 23. interpol
+ ated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T000000Z
 DTEND:20270108T003000Z
 SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 5/100. Local 24/100. TanDose30 77.922 J/m² m
- el. SED30 0.6075. UVA30 14265 J/m². UVB30 68.22 J/m². Conf 23. interpolate
- d hourly. tier C
+DESCRIPTION:Abs 2/100. Overall 5/100. Local 24/100. TanDose30 77.94 J/m² me
+ l. SED30 0.6075. UVA30 14158.8 J/m². UVB30 68.76 J/m². Conf 23. interpolat
+ ed hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T003000Z
 DTEND:20270108T010000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 3/100. Local 20/100. TanDose30 43.092 J/m² m
- el. SED30 0.37116. UVA30 8387.47 J/m². UVB30 35.2696 J/m². Conf 23. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 3/100. Local 20/100. TanDose30 43.29 J/m² me
+ l. SED30 0.37116. UVA30 8289.48 J/m². UVB30 36.08 J/m². Conf 23. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T010000Z
 DTEND:20270108T013000Z
@@ -1529,7 +1528,7 @@ DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270107T1730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T013000Z
 DTEND:20270108T020000Z
@@ -1540,909 +1539,909 @@ DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T153000Z
 DTEND:20270108T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 2/100. TanDose30 0 J/m² mel. SE
- D30 0.05616. UVA30 2184.86 J/m². UVB30 11.4343 J/m². Conf 24. interpolated
-  hourly. tier C. cold
+ D30 0.0675. UVA30 2254.18 J/m². UVB30 12.096 J/m². Conf 24. interpolated h
+ ourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T160000Z
 DTEND:20270108T163000Z
 SUMMARY:Sun 08:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 18/100. TanDose30 26.154 J/m² m
- el. SED30 0.1125. UVA30 4645.8 J/m². UVB30 23.58 J/m². Conf 24. interpolat
- ed hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 19/100. TanDose30 27.45 J/m² me
+ l. SED30 0.135. UVA30 4822.2 J/m². UVB30 25.02 J/m². Conf 25. interpolated
+  hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T163000Z
 DTEND:20270108T170000Z
 SUMMARY:Sun 08:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 4/100. Local 25/100. TanDose30 83.646 J/m² m
- el. SED30 0.315. UVA30 11547.2 J/m². UVB30 91.7826 J/m². Conf 24. interpol
- ated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270108T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270108T170000Z
-DTEND:20270108T173000Z
-SUMMARY:Sun 09:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 7/100. Local 38/100. TanDose30 142.092 J/m² 
- mel. SED30 0.5175. UVA30 18639 J/m². UVB30 160.74 J/m². Conf 25. interpola
+DESCRIPTION:Abs 3/100. Overall 4/100. Local 26/100. TanDose30 88.632 J/m² m
+ el. SED30 0.36. UVA30 12519.4 J/m². UVB30 95.8696 J/m². Conf 24. interpola
  ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270108T0900@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270108T170000Z
+DTEND:20270108T173000Z
+SUMMARY:Sun 09:00 (Abs 5/100)
+DESCRIPTION:Abs 5/100. Overall 7/100. Local 39/100. TanDose30 150.246 J/m² 
+ mel. SED30 0.585. UVA30 20300.4 J/m². UVB30 167.04 J/m². Conf 24. interpol
+ ated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T173000Z
 DTEND:20270108T180000Z
 SUMMARY:Sun 09:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 11/100. Local 46/100. TanDose30 252.522 J/m²
-  mel. SED30 0.72. UVA30 26010.4 J/m². UVB30 320.77 J/m². Conf 28. interpol
- ated hourly. tier C. cold
+DESCRIPTION:Abs 8/100. Overall 12/100. Local 48/100. TanDose30 264.996 J/m²
+  mel. SED30 0.79884. UVA30 28670.5 J/m². UVB30 329.83 J/m². Conf 27. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T180000Z
 DTEND:20270108T183000Z
-SUMMARY:Sun 10:00 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 16/100. Local 60/100. TanDose30 358.938 J/m
- ² mel. SED30 0.9225. UVA30 32738.4 J/m². UVB30 476.82 J/m². Conf 31. inter
+SUMMARY:Sun 10:00 (Abs 12/100)
+DESCRIPTION:Abs 12/100. Overall 16/100. Local 61/100. TanDose30 375.282 J/m
+ ² mel. SED30 1.0125. UVA30 36298.8 J/m². UVB30 488.34 J/m². Conf 30. inter
  polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T183000Z
 DTEND:20270108T190000Z
-SUMMARY:Sun 10:30 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 20/100. Local 67/100. TanDose30 451.53 J/m²
-  mel. SED30 1.09116. UVA30 37711.1 J/m². UVB30 616.959 J/m². Conf 31. inte
+SUMMARY:Sun 10:30 (Abs 15/100)
+DESCRIPTION:Abs 15/100. Overall 20/100. Local 69/100. TanDose30 477.216 J/m
+ ² mel. SED30 1.1925. UVA30 42153.4 J/m². UVB30 640.729 J/m². Conf 30. inte
  rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T190000Z
 DTEND:20270108T193000Z
-SUMMARY:Sun 11:00 (Abs 17/100)
-DESCRIPTION:Abs 17/100. Overall 23/100. Local 75/100. TanDose30 537.138 J/m
- ² mel. SED30 1.26. UVA30 41738.4 J/m². UVB30 749.34 J/m². Conf 30. interpo
- lated hourly. tier C
+SUMMARY:Sun 11:00 (Abs 18/100)
+DESCRIPTION:Abs 18/100. Overall 25/100. Local 79/100. TanDose30 571.284 J/m
+ ² mel. SED30 1.3725. UVA30 46893.6 J/m². UVB30 784.62 J/m². Conf 31. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T193000Z
 DTEND:20270108T200000Z
-SUMMARY:Sun 11:30 (Abs 18/100)
-DESCRIPTION:Abs 18/100. Overall 25/100. Local 81/100. TanDose30 595.296 J/m
- ² mel. SED30 1.35. UVA30 45005.9 J/m². UVB30 836.651 J/m². Conf 30. interp
+SUMMARY:Sun 11:30 (Abs 20/100)
+DESCRIPTION:Abs 20/100. Overall 27/100. Local 86/100. TanDose30 639.144 J/m
+ ² mel. SED30 1.44. UVA30 49589.1 J/m². UVB30 892.005 J/m². Conf 31. interp
  olated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T200000Z
 DTEND:20270108T203000Z
-SUMMARY:Sun 12:00 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 28/100. Local 87/100. TanDose30 645.084 J/m
- ² mel. SED30 1.44. UVA30 47228.4 J/m². UVB30 914.22 J/m². Conf 30. interpo
- lated hourly. tier C
+SUMMARY:Sun 12:00 (Abs 22/100)
+DESCRIPTION:Abs 22/100. Overall 30/100. Local 91/100. TanDose30 697.59 J/m²
+  mel. SED30 1.5075. UVA30 51084 J/m². UVB30 988.56 J/m². Conf 31. interpol
+ ated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T203000Z
 DTEND:20270108T210000Z
-SUMMARY:Sun 12:30 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 27/100. Local 86/100. TanDose30 637.65 J/m²
-  mel. SED30 1.42884. UVA30 47785.8 J/m². UVB30 898.245 J/m². Conf 30. inte
- rpolated hourly. tier C
+SUMMARY:Sun 12:30 (Abs 21/100)
+DESCRIPTION:Abs 21/100. Overall 29/100. Local 90/100. TanDose30 681.174 J/m
+ ² mel. SED30 1.485. UVA30 50875.6 J/m². UVB30 960.403 J/m². Conf 30. inter
+ polated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T210000Z
 DTEND:20270108T213000Z
-SUMMARY:Sun 13:00 (Abs 19/100)
-DESCRIPTION:Abs 19/100. Overall 26/100. Local 84/100. TanDose30 620.73 J/m²
-  mel. SED30 1.4175. UVA30 47169 J/m². UVB30 871.2 J/m². Conf 29. interpola
- ted hourly. tier C
+SUMMARY:Sun 13:00 (Abs 20/100)
+DESCRIPTION:Abs 20/100. Overall 28/100. Local 88/100. TanDose30 655.2 J/m² 
+ mel. SED30 1.4625. UVA30 49485.6 J/m². UVB30 921.06 J/m². Conf 29. interpo
+ lated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T213000Z
 DTEND:20270108T220000Z
 SUMMARY:Sun 13:30 (Abs 17/100)
-DESCRIPTION:Abs 17/100. Overall 24/100. Local 76/100. TanDose30 546.336 J/m
- ² mel. SED30 1.33884. UVA30 44913.1 J/m². UVB30 750.043 J/m². Conf 29. int
+DESCRIPTION:Abs 17/100. Overall 24/100. Local 78/100. TanDose30 562.644 J/m
+ ² mel. SED30 1.33884. UVA30 45830.8 J/m². UVB30 774.511 J/m². Conf 29. int
  erpolated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T220000Z
 DTEND:20270108T223000Z
 SUMMARY:Sun 14:00 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 21/100. Local 68/100. TanDose30 463.302 J/m
- ² mel. SED30 1.26. UVA30 41500.8 J/m². UVB30 619.2 J/m². Conf 29. interpol
- ated hourly. tier C
+DESCRIPTION:Abs 14/100. Overall 21/100. Local 68/100. TanDose30 462.78 J/m²
+  mel. SED30 1.215. UVA30 41205.6 J/m². UVB30 619.74 J/m². Conf 29. interpo
+ lated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T223000Z
 DTEND:20270108T230000Z
 SUMMARY:Sun 14:30 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 17/100. Local 59/100. TanDose30 354.132 J/m
- ² mel. SED30 1.11384. UVA30 35732.1 J/m². UVB30 453.523 J/m². Conf 26. int
- erpolated hourly. tier C
+DESCRIPTION:Abs 11/100. Overall 17/100. Local 59/100. TanDose30 351.504 J/m
+ ² mel. SED30 1.035. UVA30 34803.2 J/m². UVB30 453.434 J/m². Conf 26. inter
+ polated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T230000Z
 DTEND:20270108T233000Z
-SUMMARY:Sun 15:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 12/100. Local 45/100. TanDose30 240.462 J/m²
-  mel. SED30 0.9675. UVA30 29251.8 J/m². UVB30 283.32 J/m². Conf 23. interp
- olated hourly. tier C
+SUMMARY:Sun 15:00 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 12/100. Local 45/100. TanDose30 237.546 J/m²
+  mel. SED30 0.855. UVA30 27982.8 J/m². UVB30 284.4 J/m². Conf 23. interpol
+ ated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270108T233000Z
 DTEND:20270109T000000Z
 SUMMARY:Sun 15:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 9/100. Local 40/100. TanDose30 159.552 J/m² 
- mel. SED30 0.77616. UVA30 21347.2 J/m². UVB30 178.447 J/m². Conf 23. inter
+DESCRIPTION:Abs 5/100. Overall 9/100. Local 40/100. TanDose30 157.014 J/m² 
+ mel. SED30 0.64134. UVA30 20214.2 J/m². UVB30 179.516 J/m². Conf 23. inter
  polated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270109T000000Z
 DTEND:20270109T003000Z
 SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 5/100. Local 24/100. TanDose30 80.478 J/m² m
- el. SED30 0.585. UVA30 13798.8 J/m². UVB30 75.06 J/m². Conf 23. interpolat
- ed hourly. tier C. cold
+DESCRIPTION:Abs 2/100. Overall 5/100. Local 24/100. TanDose30 79.146 J/m² m
+ el. SED30 0.4275. UVA30 12949.2 J/m². UVB30 76.86 J/m². Conf 23. interpola
+ ted hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270109T003000Z
 DTEND:20270109T010000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 3/100. Local 20/100. TanDose30 46.494 J/m² m
- el. SED30 0.36. UVA30 8152.66 J/m². UVB30 42.4827 J/m². Conf 23. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 3/100. Local 20/100. TanDose30 45.576 J/m² m
+ el. SED30 0.25884. UVA30 7536.56 J/m². UVB30 43.8846 J/m². Conf 23. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270108T1700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270109T010000Z
 DTEND:20270109T013000Z
-SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.135. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier 
- C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270108T1730@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T013000Z
-DTEND:20270109T020000Z
-SUMMARY:Sun 17:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
-  C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T153000Z
-DTEND:20270109T160000Z
-SUMMARY:Sun 07:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 0 J/m² mel. SE
- D30 0.05616. UVA30 2068.66 J/m². UVB30 10.8316 J/m². Conf 23. interpolated
-  hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T160000Z
-DTEND:20270109T163000Z
-SUMMARY:Sun 08:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 18/100. TanDose30 24.732 J/m² m
- el. SED30 0.1125. UVA30 4392 J/m². UVB30 22.32 J/m². Conf 23. interpolated
-  hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T163000Z
-DTEND:20270109T170000Z
-SUMMARY:Sun 08:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 4/100. Local 25/100. TanDose30 84.654 J/m² m
- el. SED30 0.32616. UVA30 11099.8 J/m². UVB30 95.7991 J/m². Conf 23. interp
- olated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T170000Z
-DTEND:20270109T173000Z
-SUMMARY:Sun 09:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 7/100. Local 38/100. TanDose30 146.232 J/m² 
- mel. SED30 0.54. UVA30 18124.2 J/m². UVB30 170.64 J/m². Conf 23. interpola
- ted hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T173000Z
-DTEND:20270109T180000Z
-SUMMARY:Sun 09:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 12/100. Local 47/100. TanDose30 256.662 J/m²
-  mel. SED30 0.75384. UVA30 25150 J/m². UVB30 332.372 J/m². Conf 26. interp
- olated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T180000Z
-DTEND:20270109T183000Z
-SUMMARY:Sun 10:00 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 16/100. Local 60/100. TanDose30 365.328 J/m
- ² mel. SED30 0.9675. UVA30 31903.2 J/m². UVB30 492.3 J/m². Conf 29. interp
- olated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T183000Z
-DTEND:20270109T190000Z
-SUMMARY:Sun 10:30 (Abs 15/100)
-DESCRIPTION:Abs 15/100. Overall 20/100. Local 69/100. TanDose30 475.11 J/m²
-  mel. SED30 1.1475. UVA30 39249.4 J/m². UVB30 651.305 J/m². Conf 29. inter
- polated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T190000Z
-DTEND:20270109T193000Z
-SUMMARY:Sun 11:00 (Abs 18/100)
-DESCRIPTION:Abs 18/100. Overall 24/100. Local 79/100. TanDose30 579.132 J/m
- ² mel. SED30 1.3275. UVA30 45822.6 J/m². UVB30 803.88 J/m². Conf 29. inter
- polated hourly. tier C
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T193000Z
-DTEND:20270109T200000Z
-SUMMARY:Sun 11:30 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 27/100. Local 86/100. TanDose30 641.412 J/m
- ² mel. SED30 1.40616. UVA30 48906.2 J/m². UVB30 899.399 J/m². Conf 29. int
- erpolated hourly. tier C
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T200000Z
-DTEND:20270109T203000Z
-SUMMARY:Sun 12:00 (Abs 22/100)
-DESCRIPTION:Abs 22/100. Overall 29/100. Local 91/100. TanDose30 694.458 J/m
- ² mel. SED30 1.485. UVA30 50832 J/m². UVB30 984.24 J/m². Conf 30. interpol
- ated hourly. tier C
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T203000Z
-DTEND:20270109T210000Z
-SUMMARY:Sun 12:30 (Abs 21/100)
-DESCRIPTION:Abs 21/100. Overall 28/100. Local 89/100. TanDose30 676.422 J/m
- ² mel. SED30 1.47384. UVA30 50713.6 J/m². UVB30 952.739 J/m². Conf 30. int
- erpolated hourly. tier C
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T210000Z
-DTEND:20270109T213000Z
-SUMMARY:Sun 13:00 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 27/100. Local 87/100. TanDose30 648.972 J/m
- ² mel. SED30 1.4625. UVA30 49429.8 J/m². UVB30 910.26 J/m². Conf 30. inter
- polated hourly. tier C
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T213000Z
-DTEND:20270109T220000Z
-SUMMARY:Sun 13:30 (Abs 17/100)
-DESCRIPTION:Abs 17/100. Overall 24/100. Local 76/100. TanDose30 552.582 J/m
- ² mel. SED30 1.33884. UVA30 45487 J/m². UVB30 758.307 J/m². Conf 30. inter
- polated hourly. tier C
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T220000Z
-DTEND:20270109T223000Z
-SUMMARY:Sun 14:00 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 20/100. Local 66/100. TanDose30 449.334 J/m
- ² mel. SED30 1.215. UVA30 40626 J/m². UVB30 598.68 J/m². Conf 30. interpol
- ated hourly. tier C
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T223000Z
-DTEND:20270109T230000Z
-SUMMARY:Sun 14:30 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 15/100. Local 57/100. TanDose30 337.68 J/m²
-  mel. SED30 1.035. UVA30 34201.7 J/m². UVB30 431.817 J/m². Conf 26. interp
- olated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T230000Z
-DTEND:20270109T233000Z
-SUMMARY:Sun 15:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 11/100. Local 44/100. TanDose30 223.524 J/m²
-  mel. SED30 0.855. UVA30 27379.8 J/m². UVB30 262.44 J/m². Conf 23. interpo
- lated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270109T233000Z
-DTEND:20270110T000000Z
-SUMMARY:Sun 15:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 8/100. Local 39/100. TanDose30 148.014 J/m² 
- mel. SED30 0.64134. UVA30 19879 J/m². UVB30 165.148 J/m². Conf 23. interpo
- lated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270110T000000Z
-DTEND:20270110T003000Z
-SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 4/100. Local 23/100. TanDose30 74.934 J/m² m
- el. SED30 0.4275. UVA30 12857.4 J/m². UVB30 69.84 J/m². Conf 23. interpola
- ted hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270110T003000Z
-DTEND:20270110T010000Z
-SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 3/100. Local 20/100. TanDose30 43.83 J/m² me
- l. SED30 0.25884. UVA30 7650.62 J/m². UVB30 40.2127 J/m². Conf 23. interpo
- lated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1700@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270110T010000Z
-DTEND:20270110T013000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
  D30 0.09. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier C
  . cold
 END:VEVENT
 BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270109T1730@pacific-palisades
-DTSTAMP:20270101T143322Z
+UID:sunstack-30m-pacific-palisades-20270108T1730@pacific-palisades
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
-DTSTART:20270110T013000Z
-DTEND:20270110T020000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T020000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
  D30 0.045. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier 
  C. cold
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T0730@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T153000Z
+DTEND:20270109T160000Z
+SUMMARY:Sun 07:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 0 J/m² mel. SE
+ D30 0.05616. UVA30 2074.42 J/m². UVB30 10.8985 J/m². Conf 24. interpolated
+  hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T0800@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T160000Z
+DTEND:20270109T163000Z
+SUMMARY:Sun 08:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 18/100. TanDose30 24.912 J/m² m
+ el. SED30 0.1125. UVA30 4420.8 J/m². UVB30 22.5 J/m². Conf 24. interpolate
+ d hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T0830@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T163000Z
+DTEND:20270109T170000Z
+SUMMARY:Sun 08:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 4/100. Local 24/100. TanDose30 79.596 J/m² m
+ el. SED30 0.32616. UVA30 10916.4 J/m². UVB30 87.6933 J/m². Conf 24. interp
+ olated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T0900@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T170000Z
+DTEND:20270109T173000Z
+SUMMARY:Sun 09:00 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 7/100. Local 37/100. TanDose30 135.774 J/m² 
+ mel. SED30 0.54. UVA30 17710.2 J/m². UVB30 154.08 J/m². Conf 24. interpola
+ ted hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T0930@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T173000Z
+DTEND:20270109T180000Z
+SUMMARY:Sun 09:30 (Abs 8/100)
+DESCRIPTION:Abs 8/100. Overall 11/100. Local 46/100. TanDose30 251.064 J/m²
+  mel. SED30 0.75384. UVA30 24792.3 J/m². UVB30 324.168 J/m². Conf 26. inte
+ rpolated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1000@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T180000Z
+DTEND:20270109T183000Z
+SUMMARY:Sun 10:00 (Abs 11/100)
+DESCRIPTION:Abs 11/100. Overall 16/100. Local 60/100. TanDose30 365.13 J/m²
+  mel. SED30 0.9675. UVA30 31685.4 J/m². UVB30 493.02 J/m². Conf 29. interp
+ olated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1030@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T183000Z
+DTEND:20270109T190000Z
+SUMMARY:Sun 10:30 (Abs 15/100)
+DESCRIPTION:Abs 15/100. Overall 21/100. Local 70/100. TanDose30 488.754 J/m
+ ² mel. SED30 1.1475. UVA30 39716.7 J/m². UVB30 673.246 J/m². Conf 29. inte
+ rpolated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1100@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T190000Z
+DTEND:20270109T193000Z
+SUMMARY:Sun 11:00 (Abs 19/100)
+DESCRIPTION:Abs 19/100. Overall 25/100. Local 82/100. TanDose30 606.528 J/m
+ ² mel. SED30 1.3275. UVA30 46974.6 J/m². UVB30 846.9 J/m². Conf 29. interp
+ olated hourly. tier C
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1130@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T193000Z
+DTEND:20270109T200000Z
+SUMMARY:Sun 11:30 (Abs 21/100)
+DESCRIPTION:Abs 21/100. Overall 28/100. Local 88/100. TanDose30 664.524 J/m
+ ² mel. SED30 1.395. UVA30 49647.8 J/m². UVB30 936.852 J/m². Conf 29. inter
+ polated hourly. tier C
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1200@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T200000Z
+DTEND:20270109T203000Z
+SUMMARY:Sun 12:00 (Abs 22/100)
+DESCRIPTION:Abs 22/100. Overall 29/100. Local 92/100. TanDose30 712.602 J/m
+ ² mel. SED30 1.4625. UVA30 51094.8 J/m². UVB30 1015.2 J/m². Conf 29. inter
+ polated hourly. tier C
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1230@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T203000Z
+DTEND:20270109T210000Z
+SUMMARY:Sun 12:30 (Abs 21/100)
+DESCRIPTION:Abs 21/100. Overall 28/100. Local 89/100. TanDose30 671.526 J/m
+ ² mel. SED30 1.4175. UVA30 50029.5 J/m². UVB30 947.43 J/m². Conf 29. inter
+ polated hourly. tier C
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1300@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T210000Z
+DTEND:20270109T213000Z
+SUMMARY:Sun 13:00 (Abs 19/100)
+DESCRIPTION:Abs 19/100. Overall 26/100. Local 84/100. TanDose30 622.008 J/m
+ ² mel. SED30 1.3725. UVA30 47921.4 J/m². UVB30 869.76 J/m². Conf 29. inter
+ polated hourly. tier C
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1330@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T213000Z
+DTEND:20270109T220000Z
+SUMMARY:Sun 13:30 (Abs 16/100)
+DESCRIPTION:Abs 16/100. Overall 22/100. Local 72/100. TanDose30 512.964 J/m
+ ² mel. SED30 1.2375. UVA30 41907.6 J/m². UVB30 705.507 J/m². Conf 29. inte
+ rpolated hourly. tier C
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1400@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T220000Z
+DTEND:20270109T223000Z
+SUMMARY:Sun 14:00 (Abs 12/100)
+DESCRIPTION:Abs 12/100. Overall 18/100. Local 63/100. TanDose30 399.762 J/m
+ ² mel. SED30 1.1025. UVA30 35339.4 J/m². UVB30 536.58 J/m². Conf 29. inter
+ polated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1430@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T223000Z
+DTEND:20270109T230000Z
+SUMMARY:Sun 14:30 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 13/100. Local 51/100. TanDose30 294.642 J/m²
+  mel. SED30 0.93384. UVA30 29400.6 J/m². UVB30 378.934 J/m². Conf 26. inte
+ rpolated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1500@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T230000Z
+DTEND:20270109T233000Z
+SUMMARY:Sun 15:00 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 9/100. Local 42/100. TanDose30 187.83 J/m² m
+ el. SED30 0.765. UVA30 23200.2 J/m². UVB30 219.6 J/m². Conf 23. interpolat
+ ed hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1530@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270109T233000Z
+DTEND:20270110T000000Z
+SUMMARY:Sun 15:30 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 7/100. Local 35/100. TanDose30 121.176 J/m² 
+ mel. SED30 0.57384. UVA30 16846.9 J/m². UVB30 132.395 J/m². Conf 23. inter
+ polated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1600@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270110T000000Z
+DTEND:20270110T003000Z
+SUMMARY:Sun 16:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 4/100. Local 21/100. TanDose30 56.556 J/m² m
+ el. SED30 0.3825. UVA30 10904.4 J/m². UVB30 46.8 J/m². Conf 23. interpolat
+ ed hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1630@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270110T003000Z
+DTEND:20270110T010000Z
+SUMMARY:Sun 16:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 19/100. TanDose30 33.678 J/m² m
+ el. SED30 0.225. UVA30 6530.59 J/m². UVB30 27.6646 J/m². Conf 23. interpol
+ ated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1700@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270110T010000Z
+DTEND:20270110T013000Z
+SUMMARY:Sun 17:00 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
+  C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270109T1730@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270110T013000Z
+DTEND:20270110T020000Z
+SUMMARY:Sun 17:30 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
+ D30 0.03384. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tie
+ r C. cold
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T153000Z
 DTEND:20270110T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 2206.71 J/m². UVB30 11.7381 J/m². Conf 25. interpolated 
+ D30 0.0675. UVA30 2288.21 J/m². UVB30 7.89212 J/m². Conf 23. interpolated 
  hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T160000Z
 DTEND:20270110T163000Z
 SUMMARY:Sun 08:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 18/100. TanDose30 26.784 J/m² m
- el. SED30 0.135. UVA30 4728.6 J/m². UVB30 24.3 J/m². Conf 24. interpolated
-  hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 16/100. TanDose30 22.878 J/m² m
+ el. SED30 0.135. UVA30 4928.4 J/m². UVB30 16.38 J/m². Conf 23. interpolate
+ d hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T163000Z
 DTEND:20270110T170000Z
 SUMMARY:Sun 08:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 4/100. Local 25/100. TanDose30 86.364 J/m² m
- el. SED30 0.36. UVA30 12204.5 J/m². UVB30 93.3979 J/m². Conf 24. interpola
+DESCRIPTION:Abs 3/100. Overall 4/100. Local 25/100. TanDose30 83.682 J/m² m
+ el. SED30 0.36. UVA30 12484.1 J/m². UVB30 87.2443 J/m². Conf 23. interpola
  ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T170000Z
 DTEND:20270110T173000Z
-SUMMARY:Sun 09:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 7/100. Local 38/100. TanDose30 147.186 J/m² 
- mel. SED30 0.585. UVA30 19927.8 J/m². UVB30 163.44 J/m². Conf 24. interpol
+SUMMARY:Sun 09:00 (Abs 4/100)
+DESCRIPTION:Abs 4/100. Overall 7/100. Local 38/100. TanDose30 145.386 J/m² 
+ mel. SED30 0.585. UVA30 20226.6 J/m². UVB30 158.76 J/m². Conf 23. interpol
  ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T173000Z
 DTEND:20270110T180000Z
 SUMMARY:Sun 09:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 10/100. Local 47/100. TanDose30 261.828 J/m²
-  mel. SED30 0.82116. UVA30 28366 J/m². UVB30 325.709 J/m². Conf 26. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 8/100. Overall 10/100. Local 47/100. TanDose30 256.644 J/m²
+  mel. SED30 0.79884. UVA30 28510.5 J/m². UVB30 315.765 J/m². Conf 26. inte
+ rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T180000Z
 DTEND:20270110T183000Z
-SUMMARY:Sun 10:00 (Abs 12/100)
-DESCRIPTION:Abs 12/100. Overall 14/100. Local 60/100. TanDose30 374.04 J/m²
-  mel. SED30 1.0575. UVA30 36397.8 J/m². UVB30 485.64 J/m². Conf 29. interp
+SUMMARY:Sun 10:00 (Abs 11/100)
+DESCRIPTION:Abs 11/100. Overall 15/100. Local 60/100. TanDose30 364.752 J/m
+ ² mel. SED30 1.0125. UVA30 36259.2 J/m². UVB30 469.8 J/m². Conf 29. interp
  olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T183000Z
 DTEND:20270110T190000Z
-SUMMARY:Sun 10:30 (Abs 16/100)
-DESCRIPTION:Abs 16/100. Overall 19/100. Local 71/100. TanDose30 505.386 J/m
- ² mel. SED30 1.24884. UVA30 43995.1 J/m². UVB30 681.726 J/m². Conf 29. int
- erpolated hourly. tier C. cold
+SUMMARY:Sun 10:30 (Abs 15/100)
+DESCRIPTION:Abs 15/100. Overall 19/100. Local 69/100. TanDose30 485.658 J/m
+ ² mel. SED30 1.1925. UVA30 42950.8 J/m². UVB30 651.787 J/m². Conf 30. inte
+ rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T190000Z
 DTEND:20270110T193000Z
-SUMMARY:Sun 11:00 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 24/100. Local 84/100. TanDose30 630.144 J/m
- ² mel. SED30 1.44. UVA30 50671.8 J/m². UVB30 870.66 J/m². Conf 29. interpo
- lated hourly. tier C. cold
+SUMMARY:Sun 11:00 (Abs 19/100)
+DESCRIPTION:Abs 19/100. Overall 24/100. Local 81/100. TanDose30 599.364 J/m
+ ² mel. SED30 1.3725. UVA30 48623.4 J/m². UVB30 826.02 J/m². Conf 30. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T193000Z
 DTEND:20270110T200000Z
-SUMMARY:Sun 11:30 (Abs 21/100)
-DESCRIPTION:Abs 21/100. Overall 27/100. Local 89/100. TanDose30 683.136 J/m
- ² mel. SED30 1.53. UVA30 54109.6 J/m². UVB30 947.947 J/m². Conf 29. interp
- olated hourly. tier C. cold
+SUMMARY:Sun 11:30 (Abs 20/100)
+DESCRIPTION:Abs 20/100. Overall 26/100. Local 86/100. TanDose30 652.32 J/m²
+  mel. SED30 1.45116. UVA30 51192.3 J/m². UVB30 907.544 J/m². Conf 30. inte
+ rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T200000Z
 DTEND:20270110T203000Z
 SUMMARY:Sun 12:00 (Abs 22/100)
-DESCRIPTION:Abs 22/100. Overall 29/100. Local 93/100. TanDose30 726.372 J/m
- ² mel. SED30 1.62. UVA30 56282.4 J/m². UVB30 1014.12 J/m². Conf 29. interp
- olated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270110T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270110T203000Z
-DTEND:20270110T210000Z
-SUMMARY:Sun 12:30 (Abs 22/100)
-DESCRIPTION:Abs 22/100. Overall 29/100. Local 92/100. TanDose30 714.6 J/m² 
- mel. SED30 1.60884. UVA30 56295 J/m². UVB30 993.104 J/m². Conf 29. interpo
+DESCRIPTION:Abs 22/100. Overall 28/100. Local 90/100. TanDose30 695.574 J/m
+ ² mel. SED30 1.53. UVA30 52509.6 J/m². UVB30 977.94 J/m². Conf 31. interpo
  lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270110T1230@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270110T203000Z
+DTEND:20270110T210000Z
+SUMMARY:Sun 12:30 (Abs 21/100)
+DESCRIPTION:Abs 21/100. Overall 28/100. Local 89/100. TanDose30 678.528 J/m
+ ² mel. SED30 1.49616. UVA30 51729 J/m². UVB30 951.502 J/m². Conf 31. inter
+ polated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T210000Z
 DTEND:20270110T213000Z
-SUMMARY:Sun 13:00 (Abs 22/100)
-DESCRIPTION:Abs 22/100. Overall 29/100. Local 90/100. TanDose30 692.64 J/m²
-  mel. SED30 1.5975. UVA30 54995.4 J/m². UVB30 960.48 J/m². Conf 29. interp
- olated hourly. tier C. cold
+SUMMARY:Sun 13:00 (Abs 20/100)
+DESCRIPTION:Abs 20/100. Overall 27/100. Local 86/100. TanDose30 652.608 J/m
+ ² mel. SED30 1.4625. UVA30 49831.2 J/m². UVB30 914.76 J/m². Conf 32. inter
+ polated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T213000Z
 DTEND:20270110T220000Z
-SUMMARY:Sun 13:30 (Abs 19/100)
-DESCRIPTION:Abs 19/100. Overall 25/100. Local 81/100. TanDose30 599.85 J/m²
-  mel. SED30 1.47384. UVA30 52029.1 J/m². UVB30 810.109 J/m². Conf 29. inte
- rpolated hourly. tier C. cold
+SUMMARY:Sun 13:30 (Abs 17/100)
+DESCRIPTION:Abs 17/100. Overall 23/100. Local 75/100. TanDose30 544.23 J/m²
+  mel. SED30 1.35. UVA30 44814.6 J/m². UVB30 746.782 J/m². Conf 31. interpo
+ lated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T220000Z
 DTEND:20270110T223000Z
-SUMMARY:Sun 14:00 (Abs 16/100)
-DESCRIPTION:Abs 16/100. Overall 22/100. Local 71/100. TanDose30 498.78 J/m²
-  mel. SED30 1.35. UVA30 47905.2 J/m². UVB30 650.7 J/m². Conf 29. interpola
- ted hourly. tier C. cold
+SUMMARY:Sun 14:00 (Abs 13/100)
+DESCRIPTION:Abs 13/100. Overall 19/100. Local 64/100. TanDose30 429.984 J/m
+ ² mel. SED30 1.2375. UVA30 39009.6 J/m². UVB30 572.22 J/m². Conf 31. inter
+ polated hourly. tier C
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T223000Z
 DTEND:20270110T230000Z
-SUMMARY:Sun 14:30 (Abs 12/100)
-DESCRIPTION:Abs 12/100. Overall 17/100. Local 60/100. TanDose30 376.776 J/m
- ² mel. SED30 1.18116. UVA30 41660.3 J/m². UVB30 464.553 J/m². Conf 26. int
- erpolated hourly. tier C. cold
+SUMMARY:Sun 14:30 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 15/100. Local 55/100. TanDose30 324.432 J/m
+ ² mel. SED30 1.08. UVA30 33040.4 J/m². UVB30 413.962 J/m². Conf 27. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T230000Z
 DTEND:20270110T233000Z
-SUMMARY:Sun 15:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 12/100. Local 46/100. TanDose30 250.272 J/m²
-  mel. SED30 1.0125. UVA30 34651.8 J/m². UVB30 274.14 J/m². Conf 23. interp
+SUMMARY:Sun 15:00 (Abs 7/100)
+DESCRIPTION:Abs 7/100. Overall 11/100. Local 43/100. TanDose30 214.974 J/m²
+  mel. SED30 0.9225. UVA30 26452.8 J/m². UVB30 251.82 J/m². Conf 24. interp
  olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270110T233000Z
 DTEND:20270111T000000Z
 SUMMARY:Sun 15:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 9/100. Local 40/100. TanDose30 168.084 J/m² 
- mel. SED30 0.79884. UVA30 25003.5 J/m². UVB30 175.576 J/m². Conf 23. inter
- polated hourly. tier C. cold
+DESCRIPTION:Abs 5/100. Overall 8/100. Local 38/100. TanDose30 147.762 J/m² 
+ mel. SED30 0.7425. UVA30 19877.8 J/m². UVB30 164.731 J/m². Conf 23. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T000000Z
 DTEND:20270111T003000Z
-SUMMARY:Sun 16:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 5/100. Local 25/100. TanDose30 87.642 J/m² m
- el. SED30 0.585. UVA30 15723 J/m². UVB30 78.3 J/m². Conf 23. interpolated 
- hourly. tier C. cold
+SUMMARY:Sun 16:00 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 5/100. Local 24/100. TanDose30 81.81 J/m² me
+ l. SED30 0.5625. UVA30 13548.6 J/m². UVB30 78.66 J/m². Conf 23. interpolat
+ ed hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T003000Z
 DTEND:20270111T010000Z
 SUMMARY:Sun 16:30 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 4/100. Local 20/100. TanDose30 50.454 J/m² m
- el. SED30 0.36. UVA30 9605.06 J/m². UVB30 42.3317 J/m². Conf 23. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 2/100. Overall 3/100. Local 20/100. TanDose30 48.564 J/m² m
+ el. SED30 0.34884. UVA30 8466.29 J/m². UVB30 44.5964 J/m². Conf 23. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T010000Z
 DTEND:20270111T013000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.135. UVA30 0 J/m². UVB30 0 J/m². Conf 24. interpolated hourly. tier 
+ D30 0.135. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier 
  C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270110T1730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T013000Z
 DTEND:20270111T020000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 24. interpolated hourly. tier
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
   C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T153000Z
 DTEND:20270111T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 2173.33 J/m². UVB30 7.69064 J/m². Conf 23. interpolated 
+ D30 0.0675. UVA30 2152.25 J/m². UVB30 10.3614 J/m². Conf 24. interpolated 
  hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T160000Z
 DTEND:20270111T163000Z
 SUMMARY:Sun 08:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 1/100. Local 16/100. TanDose30 21.69 J/m² me
- l. SED30 0.135. UVA30 4609.8 J/m². UVB30 15.84 J/m². Conf 24. interpolated
-  hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 17/100. TanDose30 24.804 J/m² m
+ el. SED30 0.135. UVA30 4599 J/m². UVB30 21.42 J/m². Conf 24. interpolated 
+ hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T163000Z
 DTEND:20270111T170000Z
 SUMMARY:Sun 08:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 4/100. Local 24/100. TanDose30 83.124 J/m² m
- el. SED30 0.34884. UVA30 12132.1 J/m². UVB30 87.994 J/m². Conf 24. interpo
- lated hourly. tier C. cold
+DESCRIPTION:Abs 3/100. Overall 4/100. Local 24/100. TanDose30 85.032 J/m² m
+ el. SED30 0.36. UVA30 12102.1 J/m². UVB30 91.5326 J/m². Conf 24. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T170000Z
 DTEND:20270111T173000Z
 SUMMARY:Sun 09:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 6/100. Local 38/100. TanDose30 145.35 J/m² m
- el. SED30 0.5625. UVA30 19818 J/m². UVB30 160.74 J/m². Conf 24. interpolat
- ed hourly. tier C. cold
+DESCRIPTION:Abs 4/100. Overall 7/100. Local 38/100. TanDose30 146.196 J/m² 
+ mel. SED30 0.585. UVA30 19794.6 J/m². UVB30 162.36 J/m². Conf 24. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T173000Z
 DTEND:20270111T180000Z
 SUMMARY:Sun 09:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 10/100. Local 46/100. TanDose30 258.894 J/m²
-  mel. SED30 0.77616. UVA30 27907.2 J/m². UVB30 322.743 J/m². Conf 27. inte
- rpolated hourly. tier C. cold
+DESCRIPTION:Abs 8/100. Overall 11/100. Local 47/100. TanDose30 259.83 J/m² 
+ mel. SED30 0.81. UVA30 27945.4 J/m². UVB30 324.205 J/m². Conf 27. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T180000Z
 DTEND:20270111T183000Z
-SUMMARY:Sun 10:00 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 15/100. Local 59/100. TanDose30 368.298 J/m
- ² mel. SED30 0.99. UVA30 35312.4 J/m². UVB30 480.78 J/m². Conf 30. interpo
- lated hourly. tier C. cold
+SUMMARY:Sun 10:00 (Abs 12/100)
+DESCRIPTION:Abs 12/100. Overall 16/100. Local 60/100. TanDose30 370.962 J/m
+ ² mel. SED30 1.035. UVA30 35685 J/m². UVB30 483.66 J/m². Conf 30. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T183000Z
 DTEND:20270111T190000Z
-SUMMARY:Sun 10:30 (Abs 15/100)
-DESCRIPTION:Abs 15/100. Overall 18/100. Local 68/100. TanDose30 474.138 J/m
- ² mel. SED30 1.15884. UVA30 41067.6 J/m². UVB30 640.619 J/m². Conf 30. int
- erpolated hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270111T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270111T190000Z
-DTEND:20270111T193000Z
-SUMMARY:Sun 11:00 (Abs 18/100)
-DESCRIPTION:Abs 18/100. Overall 22/100. Local 77/100. TanDose30 572.4 J/m² 
- mel. SED30 1.3275. UVA30 45765 J/m². UVB30 792.18 J/m². Conf 30. interpola
- ted hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270111T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270111T193000Z
-DTEND:20270111T200000Z
-SUMMARY:Sun 11:30 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 24/100. Local 84/100. TanDose30 629.19 J/m²
-  mel. SED30 1.395. UVA30 48359 J/m². UVB30 880.38 J/m². Conf 30. interpola
- ted hourly. tier C. cold
-END:VEVENT
-BEGIN:VEVENT
-UID:sunstack-30m-pacific-palisades-20270111T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
-SEQUENCE:0
-DTSTART:20270111T200000Z
-DTEND:20270111T203000Z
-SUMMARY:Sun 12:00 (Abs 21/100)
-DESCRIPTION:Abs 21/100. Overall 27/100. Local 88/100. TanDose30 676.782 J/m
- ² mel. SED30 1.4625. UVA30 49789.8 J/m². UVB30 957.96 J/m². Conf 30. inter
+SUMMARY:Sun 10:30 (Abs 16/100)
+DESCRIPTION:Abs 16/100. Overall 21/100. Local 71/100. TanDose30 509.922 J/m
+ ² mel. SED30 1.215. UVA30 43475.3 J/m². UVB30 692.366 J/m². Conf 30. inter
  polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270111T1100@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270111T190000Z
+DTEND:20270111T193000Z
+SUMMARY:Sun 11:00 (Abs 20/100)
+DESCRIPTION:Abs 20/100. Overall 26/100. Local 85/100. TanDose30 641.862 J/m
+ ² mel. SED30 1.395. UVA30 50297.4 J/m². UVB30 893.34 J/m². Conf 30. interp
+ olated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270111T1130@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270111T193000Z
+DTEND:20270111T200000Z
+SUMMARY:Sun 11:30 (Abs 21/100)
+DESCRIPTION:Abs 21/100. Overall 28/100. Local 88/100. TanDose30 681.696 J/m
+ ² mel. SED30 1.47384. UVA30 52639.8 J/m². UVB30 952.63 J/m². Conf 30. inte
+ rpolated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
+UID:sunstack-30m-pacific-palisades-20270111T1200@pacific-palisades
+DTSTAMP:20270101T213955Z
+SEQUENCE:0
+DTSTART:20270111T200000Z
+DTEND:20270111T203000Z
+SUMMARY:Sun 12:00 (Abs 22/100)
+DESCRIPTION:Abs 22/100. Overall 30/100. Local 91/100. TanDose30 711.252 J/m
+ ² mel. SED30 1.5525. UVA30 53677.8 J/m². UVB30 1000.08 J/m². Conf 30. inte
+ rpolated hourly. tier C. cold
+END:VEVENT
+BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T203000Z
 DTEND:20270111T210000Z
-SUMMARY:Sun 12:30 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 26/100. Local 86/100. TanDose30 658.89 J/m²
-  mel. SED30 1.44. UVA30 49857.2 J/m². UVB30 925.793 J/m². Conf 30. interpo
- lated hourly. tier C. cold
+SUMMARY:Sun 12:30 (Abs 21/100)
+DESCRIPTION:Abs 21/100. Overall 29/100. Local 89/100. TanDose30 687.456 J/m
+ ² mel. SED30 1.5075. UVA30 52502.3 J/m². UVB30 963.559 J/m². Conf 31. inte
+ rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T210000Z
 DTEND:20270111T213000Z
 SUMMARY:Sun 13:00 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 26/100. Local 84/100. TanDose30 631.764 J/m
- ² mel. SED30 1.4175. UVA30 48772.8 J/m². UVB30 882.9 J/m². Conf 30. interp
+DESCRIPTION:Abs 20/100. Overall 28/100. Local 86/100. TanDose30 654.93 J/m²
+  mel. SED30 1.4625. UVA30 50227.2 J/m². UVB30 916.92 J/m². Conf 31. interp
  olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T213000Z
 DTEND:20270111T220000Z
 SUMMARY:Sun 13:30 (Abs 17/100)
-DESCRIPTION:Abs 17/100. Overall 22/100. Local 74/100. TanDose30 543.708 J/m
- ² mel. SED30 1.305. UVA30 45301.5 J/m². UVB30 743.448 J/m². Conf 30. inter
- polated hourly. tier C. cold
+DESCRIPTION:Abs 17/100. Overall 23/100. Local 74/100. TanDose30 539.55 J/m²
+  mel. SED30 1.31616. UVA30 44574.4 J/m². UVB30 739.622 J/m². Conf 31. inte
+ rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T220000Z
 DTEND:20270111T223000Z
-SUMMARY:Sun 14:00 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 19/100. Local 66/100. TanDose30 448.776 J/m
- ² mel. SED30 1.1925. UVA30 40899.6 J/m². UVB30 596.34 J/m². Conf 30. inter
- polated hourly. tier C. cold
+SUMMARY:Sun 14:00 (Abs 13/100)
+DESCRIPTION:Abs 13/100. Overall 18/100. Local 63/100. TanDose30 419.49 J/m²
+  mel. SED30 1.17. UVA30 38293.2 J/m². UVB30 557.1 J/m². Conf 32. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T223000Z
 DTEND:20270111T230000Z
 SUMMARY:Sun 14:30 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 14/100. Local 56/100. TanDose30 335.88 J/m²
-  mel. SED30 1.0125. UVA30 34295.4 J/m². UVB30 428.147 J/m². Conf 27. inter
- polated hourly. tier C. cold
+DESCRIPTION:Abs 10/100. Overall 14/100. Local 53/100. TanDose30 317.07 J/m²
+  mel. SED30 0.99. UVA30 31935.8 J/m². UVB30 406.313 J/m². Conf 28. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T230000Z
 DTEND:20270111T233000Z
 SUMMARY:Sun 15:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 10/100. Local 43/100. TanDose30 221.328 J/m²
-  mel. SED30 0.8325. UVA30 27426.6 J/m². UVB30 258.3 J/m². Conf 24. interpo
- lated hourly. tier C. cold
+DESCRIPTION:Abs 7/100. Overall 10/100. Local 43/100. TanDose30 212.742 J/m²
+  mel. SED30 0.81. UVA30 25279.2 J/m². UVB30 253.62 J/m². Conf 24. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270111T233000Z
 DTEND:20270112T000000Z
 SUMMARY:Sun 15:30 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 7/100. Local 38/100. TanDose30 144.216 J/m² 
- mel. SED30 0.61884. UVA30 19818.8 J/m². UVB30 158.701 J/m². Conf 23. inter
- polated hourly. tier C. cold
+DESCRIPTION:Abs 4/100. Overall 7/100. Local 37/100. TanDose30 138.456 J/m² 
+ mel. SED30 0.6075. UVA30 18549.8 J/m². UVB30 154.707 J/m². Conf 23. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T000000Z
 DTEND:20270112T003000Z
 SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 4/100. Local 22/100. TanDose30 69.75 J/m² me
- l. SED30 0.405. UVA30 12736.8 J/m². UVB30 61.2 J/m². Conf 23. interpolated
-  hourly. tier C. cold
+DESCRIPTION:Abs 2/100. Overall 4/100. Local 21/100. TanDose30 66.168 J/m² m
+ el. SED30 0.405. UVA30 12211.2 J/m². UVB30 57.42 J/m². Conf 23. interpolat
+ ed hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T003000Z
 DTEND:20270112T010000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 3/100. Local 19/100. TanDose30 41.274 J/m² m
- el. SED30 0.2475. UVA30 7713.31 J/m². UVB30 35.3459 J/m². Conf 23. interpo
+DESCRIPTION:Abs 1/100. Overall 3/100. Local 19/100. TanDose30 39.402 J/m² m
+ el. SED30 0.2475. UVA30 7226.86 J/m². UVB30 34.4121 J/m². Conf 23. interpo
  lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T010000Z
 DTEND:20270112T013000Z
@@ -2453,7 +2452,7 @@ DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270111T1730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T013000Z
 DTEND:20270112T020000Z
@@ -2464,249 +2463,249 @@ DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T0700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T150000Z
 DTEND:20270112T153000Z
 SUMMARY:Sun 07:00 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier C. c
- old
+ D30 0. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier C. h
+ eavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T153000Z
 DTEND:20270112T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 1/100. Local 1/100. TanDose30 13.212 J/m² me
- l. SED30 0.0675. UVA30 2501.08 J/m². UVB30 11.1622 J/m². Conf 23. interpol
- ated hourly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 5.328 J/m² mel
+ . SED30 0.01134. UVA30 1518.3 J/m². UVB30 1.98 J/m². Conf 23. interpolated
+  hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T160000Z
 DTEND:20270112T163000Z
-SUMMARY:Sun 08:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 17/100. TanDose30 25.074 J/m² m
- el. SED30 0.135. UVA30 4444.2 J/m². UVB30 22.68 J/m². Conf 23. interpolate
- d hourly. tier C. cold
+SUMMARY:Sun 08:00 (Abs 0/100)
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 5.4 J/m² mel. 
+ SED30 0.0225. UVA30 1944 J/m². UVB30 0 J/m². Conf 23. interpolated hourly.
+  tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T163000Z
 DTEND:20270112T170000Z
-SUMMARY:Sun 08:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 4/100. Local 25/100. TanDose30 86.724 J/m² m
- el. SED30 0.34884. UVA30 11534.1 J/m². UVB30 97.3356 J/m². Conf 23. interp
- olated hourly. tier C. cold
+SUMMARY:Sun 08:30 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 11/100. TanDose30 19.296 J/m² m
+ el. SED30 0.0675. UVA30 3127.5 J/m². UVB30 18.9 J/m². Conf 23. interpolate
+ d hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T170000Z
 DTEND:20270112T173000Z
-SUMMARY:Sun 09:00 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 7/100. Local 38/100. TanDose30 149.796 J/m² 
- mel. SED30 0.5625. UVA30 18901.8 J/m². UVB30 173.16 J/m². Conf 23. interpo
- lated hourly. tier C. cold
+SUMMARY:Sun 09:00 (Abs 1/100)
+DESCRIPTION:Abs 1/100. Overall 0/100. Local 18/100. TanDose30 33.21 J/m² me
+ l. SED30 0.1125. UVA30 4311 J/m². UVB30 37.8 J/m². Conf 23. interpolated h
+ ourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T173000Z
 DTEND:20270112T180000Z
-SUMMARY:Sun 09:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 11/100. Local 46/100. TanDose30 260.55 J/m² 
- mel. SED30 0.7875. UVA30 26850.4 J/m². UVB30 330.917 J/m². Conf 26. interp
- olated hourly. tier C. cold
+SUMMARY:Sun 09:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 0/100. Local 21/100. TanDose30 63.468 J/m² m
+ el. SED30 0.225. UVA30 4397.03 J/m². UVB30 91.1926 J/m². Conf 26. interpol
+ ated hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T180000Z
 DTEND:20270112T183000Z
-SUMMARY:Sun 10:00 (Abs 11/100)
-DESCRIPTION:Abs 11/100. Overall 15/100. Local 59/100. TanDose30 369.342 J/m
- ² mel. SED30 1.0125. UVA30 34482.6 J/m². UVB30 486.72 J/m². Conf 29. inter
- polated hourly. tier C. cold
+SUMMARY:Sun 10:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 1/100. Local 28/100. TanDose30 101.07 J/m² m
+ el. SED30 0.3375. UVA30 5349.6 J/m². UVB30 153.36 J/m². Conf 29. interpola
+ ted hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T183000Z
 DTEND:20270112T190000Z
-SUMMARY:Sun 10:30 (Abs 16/100)
-DESCRIPTION:Abs 16/100. Overall 20/100. Local 70/100. TanDose30 499.428 J/m
- ² mel. SED30 1.215. UVA30 42200.5 J/m². UVB30 679.989 J/m². Conf 30. inter
- polated hourly. tier C. cold
+SUMMARY:Sun 10:30 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 1/100. Local 41/100. TanDose30 187.074 J/m² 
+ mel. SED30 0.52884. UVA30 12991.3 J/m². UVB30 268.584 J/m². Conf 30. inter
+ polated hourly. tier C. heavy precipitation in interval/code
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T190000Z
 DTEND:20270112T193000Z
-SUMMARY:Sun 11:00 (Abs 19/100)
-DESCRIPTION:Abs 19/100. Overall 25/100. Local 82/100. TanDose30 623.412 J/m
- ² mel. SED30 1.4175. UVA30 49084.2 J/m². UVB30 866.52 J/m². Conf 30. inter
- polated hourly. tier C
+SUMMARY:Sun 11:00 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 4/100. Local 48/100. TanDose30 276.75 J/m² m
+ el. SED30 0.72. UVA30 21065.4 J/m². UVB30 388.26 J/m². Conf 30. interpolat
+ ed hourly. tier C. light precipitation — usable\, expect damp\; cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T193000Z
 DTEND:20270112T200000Z
-SUMMARY:Sun 11:30 (Abs 21/100)
-DESCRIPTION:Abs 21/100. Overall 27/100. Local 88/100. TanDose30 687.96 J/m²
-  mel. SED30 1.5075. UVA30 52517 J/m². UVB30 964.383 J/m². Conf 30. interpo
- lated hourly. tier C
+SUMMARY:Sun 11:30 (Abs 10/100)
+DESCRIPTION:Abs 10/100. Overall 5/100. Local 54/100. TanDose30 329.4 J/m² m
+ el. SED30 0.84384. UVA30 24843.8 J/m². UVB30 463.225 J/m². Conf 30. interp
+ olated hourly. tier C. light precipitation — usable\, expect damp\; cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T200000Z
 DTEND:20270112T203000Z
-SUMMARY:Sun 12:00 (Abs 23/100)
-DESCRIPTION:Abs 23/100. Overall 29/100. Local 93/100. TanDose30 742.824 J/m
- ² mel. SED30 1.5975. UVA30 54730.8 J/m². UVB30 1051.02 J/m². Conf 30. inte
- rpolated hourly. tier C
+SUMMARY:Sun 12:00 (Abs 12/100)
+DESCRIPTION:Abs 12/100. Overall 6/100. Local 60/100. TanDose30 378.792 J/m²
+  mel. SED30 0.9675. UVA30 28218.6 J/m². UVB30 534.42 J/m². Conf 30. interp
+ olated hourly. tier C. light precipitation — usable\, expect damp\; cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T203000Z
 DTEND:20270112T210000Z
-SUMMARY:Sun 12:30 (Abs 23/100)
-DESCRIPTION:Abs 23/100. Overall 29/100. Local 92/100. TanDose30 728.604 J/m
- ² mel. SED30 1.58616. UVA30 55095.9 J/m². UVB30 1023.94 J/m². Conf 30. int
- erpolated hourly. tier C
+SUMMARY:Sun 12:30 (Abs 12/100)
+DESCRIPTION:Abs 12/100. Overall 6/100. Local 62/100. TanDose30 403.668 J/m²
+  mel. SED30 1.0575. UVA30 32330.7 J/m². UVB30 558.374 J/m². Conf 30. inter
+ polated hourly. tier C. light precipitation — usable\, expect damp\; cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T210000Z
 DTEND:20270112T213000Z
-SUMMARY:Sun 13:00 (Abs 22/100)
-DESCRIPTION:Abs 22/100. Overall 28/100. Local 90/100. TanDose30 704.16 J/m²
-  mel. SED30 1.575. UVA30 54183.6 J/m². UVB30 984.96 J/m². Conf 31. interpo
- lated hourly. tier C
+SUMMARY:Sun 13:00 (Abs 13/100)
+DESCRIPTION:Abs 13/100. Overall 7/100. Local 63/100. TanDose30 421.056 J/m²
+  mel. SED30 1.1475. UVA30 35463.6 J/m². UVB30 573.84 J/m². Conf 30. interp
+ olated hourly. tier C. light precipitation — usable\, expect damp\; cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T213000Z
 DTEND:20270112T220000Z
-SUMMARY:Sun 13:30 (Abs 19/100)
-DESCRIPTION:Abs 19/100. Overall 24/100. Local 81/100. TanDose30 609.462 J/m
- ² mel. SED30 1.4625. UVA30 50736.7 J/m². UVB30 833.55 J/m². Conf 31. inter
- polated hourly. tier C
+SUMMARY:Sun 13:30 (Abs 13/100)
+DESCRIPTION:Abs 13/100. Overall 7/100. Local 64/100. TanDose30 433.854 J/m²
+  mel. SED30 1.15884. UVA30 38739.2 J/m². UVB30 580.442 J/m². Conf 31. inte
+ rpolated hourly. tier C. light precipitation — usable\, expect damp\; cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T220000Z
 DTEND:20270112T223000Z
-SUMMARY:Sun 14:00 (Abs 16/100)
-DESCRIPTION:Abs 16/100. Overall 21/100. Local 70/100. TanDose30 506.556 J/m
- ² mel. SED30 1.35. UVA30 46182.6 J/m². UVB30 673.02 J/m². Conf 31. interpo
- lated hourly. tier C
+SUMMARY:Sun 14:00 (Abs 14/100)
+DESCRIPTION:Abs 14/100. Overall 15/100. Local 64/100. TanDose30 436.032 J/m
+ ² mel. SED30 1.17. UVA30 40500 J/m². UVB30 575.64 J/m². Conf 31. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T223000Z
 DTEND:20270112T230000Z
-SUMMARY:Sun 14:30 (Abs 12/100)
-DESCRIPTION:Abs 12/100. Overall 16/100. Local 60/100. TanDose30 387.81 J/m²
-  mel. SED30 1.18116. UVA30 39806.1 J/m². UVB30 493.316 J/m². Conf 28. inte
- rpolated hourly. tier C. cold
+SUMMARY:Sun 14:30 (Abs 11/100)
+DESCRIPTION:Abs 11/100. Overall 12/100. Local 56/100. TanDose30 346.914 J/m
+ ² mel. SED30 1.04634. UVA30 36428.8 J/m². UVB30 437.227 J/m². Conf 28. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T230000Z
 DTEND:20270112T233000Z
 SUMMARY:Sun 15:00 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 12/100. Local 47/100. TanDose30 265.032 J/m²
-  mel. SED30 1.0125. UVA30 32783.4 J/m². UVB30 309.6 J/m². Conf 25. interpo
+DESCRIPTION:Abs 8/100. Overall 10/100. Local 46/100. TanDose30 251.316 J/m²
+  mel. SED30 0.9225. UVA30 31309.2 J/m². UVB30 292.5 J/m². Conf 24. interpo
  lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270112T233000Z
 DTEND:20270113T000000Z
 SUMMARY:Sun 15:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 8/100. Local 40/100. TanDose30 173.934 J/m² 
- mel. SED30 0.79884. UVA30 23695.4 J/m². UVB30 192.433 J/m². Conf 25. inter
- polated hourly. tier C. cold
+DESCRIPTION:Abs 5/100. Overall 7/100. Local 40/100. TanDose30 167.688 J/m² 
+ mel. SED30 0.7425. UVA30 23448.8 J/m². UVB30 182.535 J/m². Conf 25. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T000000Z
 DTEND:20270113T003000Z
 SUMMARY:Sun 16:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 4/100. Local 24/100. TanDose30 84.6 J/m² mel
- . SED30 0.585. UVA30 14956.2 J/m². UVB30 76.68 J/m². Conf 25. interpolated
-  hourly. tier C. cold
+DESCRIPTION:Abs 3/100. Overall 4/100. Local 24/100. TanDose30 84.69 J/m² me
+ l. SED30 0.5625. UVA30 15719.4 J/m². UVB30 73.08 J/m². Conf 25. interpolat
+ ed hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T003000Z
 DTEND:20270113T010000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 19/100. TanDose30 38.196 J/m² m
- el. SED30 0.36. UVA30 6444.9 J/m². UVB30 36.1437 J/m². Conf 25. interpolat
- ed hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 19/100. TanDose30 35.82 J/m² me
+ l. SED30 0.34884. UVA30 6718.32 J/m². UVB30 30.5716 J/m². Conf 24. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T010000Z
 DTEND:20270113T013000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 1/100. Local 4/100. TanDose30 15.048 J/m² me
- l. SED30 0.135. UVA30 3457.8 J/m². UVB30 9.72 J/m². Conf 25. interpolated 
- hourly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 9.648 J/m² mel
+ . SED30 0.135. UVA30 3475.8 J/m². UVB30 0 J/m². Conf 24. interpolated hour
+ ly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270112T1730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T013000Z
 DTEND:20270113T020000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 25. interpolated hourly. tier
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 24. interpolated hourly. tier
   C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T0700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T150000Z
 DTEND:20270113T153000Z
@@ -2717,227 +2716,227 @@ DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T153000Z
 DTEND:20270113T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 1/100. Local 3/100. TanDose30 15.408 J/m² me
- l. SED30 0.0675. UVA30 2567.02 J/m². UVB30 14.7243 J/m². Conf 23. interpol
- ated hourly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 1/100. Local 1/100. TanDose30 11.52 J/m² mel
+ . SED30 0.0675. UVA30 2526.66 J/m². UVB30 8.00793 J/m². Conf 23. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T160000Z
 DTEND:20270113T163000Z
 SUMMARY:Sun 08:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 17/100. TanDose30 27.414 J/m² m
- el. SED30 0.135. UVA30 4626 J/m². UVB30 25.92 J/m². Conf 23. interpolated 
- hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 15/100. TanDose30 22.068 J/m² m
+ el. SED30 0.135. UVA30 4564.8 J/m². UVB30 16.74 J/m². Conf 24. interpolate
+ d hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T163000Z
 DTEND:20270113T170000Z
-SUMMARY:Sun 08:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 4/100. Local 24/100. TanDose30 84.51 J/m² me
- l. SED30 0.34884. UVA30 11715.2 J/m². UVB30 92.4877 J/m². Conf 23. interpo
- lated hourly. tier C. cold
+SUMMARY:Sun 08:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 5/100. Local 23/100. TanDose30 80.838 J/m² m
+ el. SED30 0.34884. UVA30 11714 J/m². UVB30 85.975 J/m². Conf 24. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T170000Z
 DTEND:20270113T173000Z
 SUMMARY:Sun 09:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 7/100. Local 36/100. TanDose30 142.83 J/m² m
- el. SED30 0.5625. UVA30 19049.4 J/m². UVB30 160.02 J/m². Conf 23. interpol
- ated hourly. tier C. cold
+DESCRIPTION:Abs 4/100. Overall 5/100. Local 36/100. TanDose30 140.958 J/m² 
+ mel. SED30 0.5625. UVA30 19144.8 J/m². UVB30 156.24 J/m². Conf 24. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T173000Z
 DTEND:20270113T180000Z
 SUMMARY:Sun 09:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 12/100. Local 47/100. TanDose30 267.192 J/m²
-  mel. SED30 0.7875. UVA30 27115.1 J/m². UVB30 341.419 J/m². Conf 27. inter
- polated hourly. tier C. cold
+DESCRIPTION:Abs 8/100. Overall 9/100. Local 46/100. TanDose30 262.26 J/m² m
+ el. SED30 0.77616. UVA30 27573.7 J/m². UVB30 330.368 J/m². Conf 28. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T180000Z
 DTEND:20270113T183000Z
 SUMMARY:Sun 10:00 (Abs 12/100)
-DESCRIPTION:Abs 12/100. Overall 17/100. Local 60/100. TanDose30 389.304 J/m
- ² mel. SED30 1.0125. UVA30 34822.8 J/m². UVB30 520.56 J/m². Conf 30. inter
- polated hourly. tier C. cold
+DESCRIPTION:Abs 12/100. Overall 12/100. Local 59/100. TanDose30 380.646 J/m
+ ² mel. SED30 0.99. UVA30 35530.2 J/m². UVB30 501.66 J/m². Conf 32. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T183000Z
 DTEND:20270113T190000Z
-SUMMARY:Sun 10:30 (Abs 16/100)
-DESCRIPTION:Abs 16/100. Overall 22/100. Local 70/100. TanDose30 512.64 J/m²
-  mel. SED30 1.215. UVA30 42535.7 J/m². UVB30 701.829 J/m². Conf 30. interp
- olated hourly. tier C
+SUMMARY:Sun 10:30 (Abs 15/100)
+DESCRIPTION:Abs 15/100. Overall 16/100. Local 68/100. TanDose30 482.742 J/m
+ ² mel. SED30 1.18116. UVA30 42176.3 J/m². UVB30 650.438 J/m². Conf 32. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T190000Z
 DTEND:20270113T193000Z
-SUMMARY:Sun 11:00 (Abs 20/100)
-DESCRIPTION:Abs 20/100. Overall 26/100. Local 82/100. TanDose30 629.478 J/m
- ² mel. SED30 1.4175. UVA30 49375.8 J/m². UVB30 875.88 J/m². Conf 30. inter
- polated hourly. tier C
+SUMMARY:Sun 11:00 (Abs 18/100)
+DESCRIPTION:Abs 18/100. Overall 19/100. Local 77/100. TanDose30 578.358 J/m
+ ² mel. SED30 1.3725. UVA30 47912.4 J/m². UVB30 792.18 J/m². Conf 32. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T193000Z
 DTEND:20270113T200000Z
-SUMMARY:Sun 11:30 (Abs 21/100)
-DESCRIPTION:Abs 21/100. Overall 28/100. Local 88/100. TanDose30 688.302 J/m
- ² mel. SED30 1.5075. UVA30 52411.8 J/m². UVB30 965.506 J/m². Conf 31. inte
- rpolated hourly. tier C
+SUMMARY:Sun 11:30 (Abs 20/100)
+DESCRIPTION:Abs 20/100. Overall 22/100. Local 84/100. TanDose30 646.056 J/m
+ ² mel. SED30 1.4625. UVA30 51397 J/m². UVB30 895.396 J/m². Conf 31. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T200000Z
 DTEND:20270113T203000Z
-SUMMARY:Sun 12:00 (Abs 23/100)
-DESCRIPTION:Abs 23/100. Overall 30/100. Local 92/100. TanDose30 737.37 J/m²
-  mel. SED30 1.5975. UVA30 54223.2 J/m². UVB30 1043.82 J/m². Conf 31. inter
- polated hourly. tier C
+SUMMARY:Sun 12:00 (Abs 22/100)
+DESCRIPTION:Abs 22/100. Overall 24/100. Local 89/100. TanDose30 704.772 J/m
+ ² mel. SED30 1.5525. UVA30 53710.2 J/m². UVB30 988.38 J/m². Conf 31. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T203000Z
 DTEND:20270113T210000Z
 SUMMARY:Sun 12:30 (Abs 22/100)
-DESCRIPTION:Abs 22/100. Overall 29/100. Local 91/100. TanDose30 724.932 J/m
- ² mel. SED30 1.575. UVA30 54255.8 J/m². UVB30 1021.55 J/m². Conf 31. inter
- polated hourly. tier C
+DESCRIPTION:Abs 22/100. Overall 24/100. Local 88/100. TanDose30 694.242 J/m
+ ² mel. SED30 1.54116. UVA30 54012.7 J/m². UVB30 968.172 J/m². Conf 31. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T210000Z
 DTEND:20270113T213000Z
-SUMMARY:Sun 13:00 (Abs 22/100)
-DESCRIPTION:Abs 22/100. Overall 28/100. Local 89/100. TanDose30 702.558 J/m
- ² mel. SED30 1.5525. UVA30 53056.8 J/m². UVB30 987.66 J/m². Conf 31. inter
- polated hourly. tier C
+SUMMARY:Sun 13:00 (Abs 21/100)
+DESCRIPTION:Abs 21/100. Overall 24/100. Local 87/100. TanDose30 673.614 J/m
+ ² mel. SED30 1.53. UVA30 53024.4 J/m². UVB30 936.36 J/m². Conf 31. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T213000Z
 DTEND:20270113T220000Z
-SUMMARY:Sun 13:30 (Abs 19/100)
-DESCRIPTION:Abs 19/100. Overall 25/100. Local 79/100. TanDose30 601.272 J/m
- ² mel. SED30 1.44. UVA30 49090.9 J/m². UVB30 827.109 J/m². Conf 31. interp
- olated hourly. tier C
+SUMMARY:Sun 13:30 (Abs 18/100)
+DESCRIPTION:Abs 18/100. Overall 21/100. Local 78/100. TanDose30 591.336 J/m
+ ² mel. SED30 1.42884. UVA30 51224.5 J/m². UVB30 798.921 J/m². Conf 31. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T220000Z
 DTEND:20270113T223000Z
-SUMMARY:Sun 14:00 (Abs 15/100)
-DESCRIPTION:Abs 15/100. Overall 21/100. Local 69/100. TanDose30 492.282 J/m
- ² mel. SED30 1.3275. UVA30 44100 J/m². UVB30 657.9 J/m². Conf 31. interpol
- ated hourly. tier C
+SUMMARY:Sun 14:00 (Abs 16/100)
+DESCRIPTION:Abs 16/100. Overall 18/100. Local 69/100. TanDose30 500.166 J/m
+ ² mel. SED30 1.3275. UVA30 48184.2 J/m². UVB30 651.78 J/m². Conf 31. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T223000Z
 DTEND:20270113T230000Z
 SUMMARY:Sun 14:30 (Abs 12/100)
-DESCRIPTION:Abs 12/100. Overall 17/100. Local 60/100. TanDose30 386.802 J/m
- ² mel. SED30 1.15884. UVA30 37967.6 J/m². UVB30 500.573 J/m². Conf 27. int
- erpolated hourly. tier C
+DESCRIPTION:Abs 12/100. Overall 15/100. Local 61/100. TanDose30 400.032 J/m
+ ² mel. SED30 1.15884. UVA30 41779 J/m². UVB30 505.302 J/m². Conf 28. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T230000Z
 DTEND:20270113T233000Z
 SUMMARY:Sun 15:00 (Abs 9/100)
-DESCRIPTION:Abs 9/100. Overall 13/100. Local 48/100. TanDose30 276.912 J/m²
-  mel. SED30 0.99. UVA30 31156.2 J/m². UVB30 338.76 J/m². Conf 24. interpol
- ated hourly. tier C
+DESCRIPTION:Abs 9/100. Overall 12/100. Local 50/100. TanDose30 295.218 J/m²
+  mel. SED30 0.99. UVA30 34617.6 J/m². UVB30 354.24 J/m². Conf 25. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270113T233000Z
 DTEND:20270114T000000Z
 SUMMARY:Sun 15:30 (Abs 6/100)
-DESCRIPTION:Abs 6/100. Overall 10/100. Local 40/100. TanDose30 181.854 J/m²
-  mel. SED30 0.77616. UVA30 22984.2 J/m². UVB30 210.017 J/m². Conf 24. inte
- rpolated hourly. tier C
+DESCRIPTION:Abs 6/100. Overall 8/100. Local 41/100. TanDose30 190.728 J/m² 
+ mel. SED30 0.77616. UVA30 25412.1 J/m². UVB30 213.818 J/m². Conf 25. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T000000Z
 DTEND:20270114T003000Z
 SUMMARY:Sun 16:00 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 5/100. Local 24/100. TanDose30 88.146 J/m² m
- el. SED30 0.5625. UVA30 15067.8 J/m². UVB30 82.44 J/m². Conf 24. interpola
- ted hourly. tier C
+DESCRIPTION:Abs 3/100. Overall 4/100. Local 24/100. TanDose30 87.822 J/m² m
+ el. SED30 0.5625. UVA30 16516.8 J/m². UVB30 74.7 J/m². Conf 24. interpolat
+ ed hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T003000Z
 DTEND:20270114T010000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 3/100. Local 19/100. TanDose30 40.464 J/m² m
- el. SED30 0.34884. UVA30 6586.65 J/m². UVB30 39.4569 J/m². Conf 24. interp
- olated hourly. tier C
+DESCRIPTION:Abs 1/100. Overall 2/100. Local 18/100. TanDose30 36.99 J/m² me
+ l. SED30 0.34884. UVA30 7001.19 J/m². UVB30 31.2493 J/m². Conf 24. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T010000Z
 DTEND:20270114T013000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 1/100. Local 3/100. TanDose30 17.082 J/m² me
- l. SED30 0.135. UVA30 3751.2 J/m². UVB30 11.88 J/m². Conf 24. interpolated
-  hourly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 0/100. Local 1/100. TanDose30 9.666 J/m² mel
+ . SED30 0.135. UVA30 3486.6 J/m². UVB30 0 J/m². Conf 24. interpolated hour
+ ly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270113T1730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T013000Z
 DTEND:20270114T020000Z
@@ -2948,7 +2947,7 @@ DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T0700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T150000Z
 DTEND:20270114T153000Z
@@ -2959,233 +2958,233 @@ DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T0730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T153000Z
 DTEND:20270114T160000Z
 SUMMARY:Sun 07:30 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 1/100. Local 3/100. TanDose30 14.634 J/m² me
- l. SED30 0.05616. UVA30 2386.99 J/m². UVB30 14.2358 J/m². Conf 23. interpo
- lated hourly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 1/100. Local 1/100. TanDose30 11.268 J/m² me
+ l. SED30 0.0675. UVA30 2420.07 J/m². UVB30 8.1101 J/m². Conf 23. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T0800@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T160000Z
 DTEND:20270114T163000Z
 SUMMARY:Sun 08:00 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 16/100. TanDose30 25.38 J/m² me
- l. SED30 0.1125. UVA30 4296.6 J/m². UVB30 23.94 J/m². Conf 23. interpolate
- d hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 1/100. Local 14/100. TanDose30 21.726 J/m² m
+ el. SED30 0.135. UVA30 4401 J/m². UVB30 16.92 J/m². Conf 23. interpolated 
+ hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T0830@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T163000Z
 DTEND:20270114T170000Z
-SUMMARY:Sun 08:30 (Abs 3/100)
-DESCRIPTION:Abs 3/100. Overall 4/100. Local 24/100. TanDose30 83.628 J/m² m
- el. SED30 0.32616. UVA30 10799.5 J/m². UVB30 95.4629 J/m². Conf 23. interp
- olated hourly. tier C. cold
+SUMMARY:Sun 08:30 (Abs 2/100)
+DESCRIPTION:Abs 2/100. Overall 3/100. Local 23/100. TanDose30 80.1 J/m² mel
+ . SED30 0.34884. UVA30 11030.3 J/m². UVB30 88.0483 J/m². Conf 23. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T0900@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T170000Z
 DTEND:20270114T173000Z
 SUMMARY:Sun 09:00 (Abs 4/100)
-DESCRIPTION:Abs 4/100. Overall 7/100. Local 36/100. TanDose30 143.676 J/m² 
- mel. SED30 0.54. UVA30 17641.8 J/m². UVB30 168.48 J/m². Conf 23. interpola
- ted hourly. tier C. cold
+DESCRIPTION:Abs 4/100. Overall 6/100. Local 36/100. TanDose30 140.004 J/m² 
+ mel. SED30 0.5625. UVA30 17962.2 J/m². UVB30 160.38 J/m². Conf 23. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T0930@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T173000Z
 DTEND:20270114T180000Z
 SUMMARY:Sun 09:30 (Abs 8/100)
-DESCRIPTION:Abs 8/100. Overall 12/100. Local 46/100. TanDose30 265.086 J/m²
-  mel. SED30 0.75384. UVA30 24523.4 J/m². UVB30 350.436 J/m². Conf 26. inte
- rpolated hourly. tier C. cold
+DESCRIPTION:Abs 8/100. Overall 9/100. Local 45/100. TanDose30 256.5 J/m² me
+ l. SED30 0.77616. UVA30 25170.3 J/m². UVB30 331.996 J/m². Conf 26. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1000@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T180000Z
 DTEND:20270114T183000Z
 SUMMARY:Sun 10:00 (Abs 12/100)
-DESCRIPTION:Abs 12/100. Overall 17/100. Local 60/100. TanDose30 385.668 J/m
- ² mel. SED30 0.9675. UVA30 31285.8 J/m². UVB30 531.54 J/m². Conf 29. inter
- polated hourly. tier C
+DESCRIPTION:Abs 12/100. Overall 13/100. Local 58/100. TanDose30 371.43 J/m²
+  mel. SED30 0.99. UVA30 32137.2 J/m². UVB30 502.02 J/m². Conf 29. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1030@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T183000Z
 DTEND:20270114T190000Z
-SUMMARY:Sun 10:30 (Abs 16/100)
-DESCRIPTION:Abs 16/100. Overall 21/100. Local 70/100. TanDose30 508.95 J/m²
-  mel. SED30 1.15884. UVA30 39764.5 J/m². UVB30 708.938 J/m². Conf 29. inte
- rpolated hourly. tier C
+SUMMARY:Sun 10:30 (Abs 15/100)
+DESCRIPTION:Abs 15/100. Overall 17/100. Local 68/100. TanDose30 485.226 J/m
+ ² mel. SED30 1.18116. UVA30 39986.6 J/m². UVB30 665.663 J/m². Conf 29. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1100@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T190000Z
 DTEND:20270114T193000Z
-SUMMARY:Sun 11:00 (Abs 19/100)
-DESCRIPTION:Abs 19/100. Overall 25/100. Local 81/100. TanDose30 626.706 J/m
- ² mel. SED30 1.35. UVA30 47536.2 J/m². UVB30 880.02 J/m². Conf 29. interpo
- lated hourly. tier C
+SUMMARY:Sun 11:00 (Abs 18/100)
+DESCRIPTION:Abs 18/100. Overall 21/100. Local 78/100. TanDose30 593.514 J/m
+ ² mel. SED30 1.3725. UVA30 47097 J/m². UVB30 823.14 J/m². Conf 29. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1130@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T193000Z
 DTEND:20270114T200000Z
 SUMMARY:Sun 11:30 (Abs 21/100)
-DESCRIPTION:Abs 21/100. Overall 27/100. Local 87/100. TanDose30 691.992 J/m
- ² mel. SED30 1.4175. UVA30 50639.8 J/m². UVB30 980.803 J/m². Conf 29. inte
- rpolated hourly. tier C
+DESCRIPTION:Abs 21/100. Overall 24/100. Local 85/100. TanDose30 663.39 J/m²
+  mel. SED30 1.4625. UVA30 50779.5 J/m². UVB30 929.247 J/m². Conf 29. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1200@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T200000Z
 DTEND:20270114T203000Z
-SUMMARY:Sun 12:00 (Abs 23/100)
-DESCRIPTION:Abs 23/100. Overall 29/100. Local 92/100. TanDose30 747.234 J/m
- ² mel. SED30 1.485. UVA30 52524 J/m². UVB30 1069.74 J/m². Conf 29. interpo
- lated hourly. tier C
+SUMMARY:Sun 12:00 (Abs 22/100)
+DESCRIPTION:Abs 22/100. Overall 26/100. Local 90/100. TanDose30 724.086 J/m
+ ² mel. SED30 1.5525. UVA30 53305.2 J/m². UVB30 1024.74 J/m². Conf 29. inte
+ rpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1230@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T203000Z
 DTEND:20270114T210000Z
 SUMMARY:Sun 12:30 (Abs 22/100)
-DESCRIPTION:Abs 22/100. Overall 28/100. Local 89/100. TanDose30 714.456 J/m
- ² mel. SED30 1.45116. UVA30 51279.7 J/m². UVB30 1017.6 J/m². Conf 29. inte
- rpolated hourly. tier C
+DESCRIPTION:Abs 22/100. Overall 26/100. Local 89/100. TanDose30 717.75 J/m²
+  mel. SED30 1.54116. UVA30 53369 J/m². UVB30 1013.16 J/m². Conf 29. interp
+ olated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1300@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T210000Z
 DTEND:20270114T213000Z
-SUMMARY:Sun 13:00 (Abs 21/100)
-DESCRIPTION:Abs 21/100. Overall 26/100. Local 86/100. TanDose30 672.66 J/m²
-  mel. SED30 1.4175. UVA30 48956.4 J/m². UVB30 954.72 J/m². Conf 29. interp
- olated hourly. tier C
+SUMMARY:Sun 13:00 (Abs 22/100)
+DESCRIPTION:Abs 22/100. Overall 26/100. Local 88/100. TanDose30 701.388 J/m
+ ² mel. SED30 1.53. UVA30 52198.2 J/m². UVB30 989.82 J/m². Conf 29. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1330@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T213000Z
 DTEND:20270114T220000Z
-SUMMARY:Sun 13:30 (Abs 17/100)
-DESCRIPTION:Abs 17/100. Overall 22/100. Local 74/100. TanDose30 558.936 J/m
- ² mel. SED30 1.29384. UVA30 43494 J/m². UVB30 779.434 J/m². Conf 29. inter
- polated hourly. tier C
+SUMMARY:Sun 13:30 (Abs 19/100)
+DESCRIPTION:Abs 19/100. Overall 23/100. Local 78/100. TanDose30 601.776 J/m
+ ² mel. SED30 1.42884. UVA30 48840.7 J/m². UVB30 829.234 J/m². Conf 30. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1400@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T220000Z
 DTEND:20270114T223000Z
-SUMMARY:Sun 14:00 (Abs 14/100)
-DESCRIPTION:Abs 14/100. Overall 18/100. Local 64/100. TanDose30 440.136 J/m
- ² mel. SED30 1.17. UVA30 37382.4 J/m². UVB30 598.32 J/m². Conf 29. interpo
- lated hourly. tier C
+SUMMARY:Sun 14:00 (Abs 15/100)
+DESCRIPTION:Abs 15/100. Overall 19/100. Local 68/100. TanDose30 493.884 J/m
+ ² mel. SED30 1.3275. UVA30 44389.8 J/m². UVB30 659.34 J/m². Conf 30. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1430@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T223000Z
 DTEND:20270114T230000Z
-SUMMARY:Sun 14:30 (Abs 10/100)
-DESCRIPTION:Abs 10/100. Overall 15/100. Local 54/100. TanDose30 340.272 J/m
- ² mel. SED30 1.02384. UVA30 31572.7 J/m². UVB30 449.378 J/m². Conf 26. int
- erpolated hourly. tier C
+SUMMARY:Sun 14:30 (Abs 12/100)
+DESCRIPTION:Abs 12/100. Overall 16/100. Local 60/100. TanDose30 391.518 J/m
+ ² mel. SED30 1.15884. UVA30 38629.1 J/m². UVB30 505.713 J/m². Conf 27. int
+ erpolated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1500@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T230000Z
 DTEND:20270114T233000Z
-SUMMARY:Sun 15:00 (Abs 7/100)
-DESCRIPTION:Abs 7/100. Overall 11/100. Local 44/100. TanDose30 237.654 J/m²
-  mel. SED30 0.8775. UVA30 25356.6 J/m². UVB30 297.54 J/m². Conf 23. interp
- olated hourly. tier C
+SUMMARY:Sun 15:00 (Abs 9/100)
+DESCRIPTION:Abs 9/100. Overall 12/100. Local 48/100. TanDose30 284.184 J/m²
+  mel. SED30 0.99. UVA30 32099.4 J/m². UVB30 347.04 J/m². Conf 24. interpol
+ ated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1530@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270114T233000Z
 DTEND:20270115T000000Z
-SUMMARY:Sun 15:30 (Abs 5/100)
-DESCRIPTION:Abs 5/100. Overall 8/100. Local 38/100. TanDose30 154.152 J/m² 
- mel. SED30 0.6975. UVA30 18845.4 J/m². UVB30 181.18 J/m². Conf 23. interpo
- lated hourly. tier C
+SUMMARY:Sun 15:30 (Abs 6/100)
+DESCRIPTION:Abs 6/100. Overall 9/100. Local 40/100. TanDose30 188.802 J/m² 
+ mel. SED30 0.77616. UVA30 23926.2 J/m². UVB30 217.733 J/m². Conf 24. inter
+ polated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1600@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270115T000000Z
 DTEND:20270115T003000Z
-SUMMARY:Sun 16:00 (Abs 2/100)
-DESCRIPTION:Abs 2/100. Overall 4/100. Local 22/100. TanDose30 72.072 J/m² m
- el. SED30 0.5175. UVA30 12592.8 J/m². UVB30 66.06 J/m². Conf 23. interpola
- ted hourly. tier C
+SUMMARY:Sun 16:00 (Abs 3/100)
+DESCRIPTION:Abs 3/100. Overall 5/100. Local 26/100. TanDose30 94.428 J/m² m
+ el. SED30 0.5625. UVA30 15940.8 J/m². UVB30 89.28 J/m². Conf 24. interpola
+ ted hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1630@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270115T003000Z
 DTEND:20270115T010000Z
 SUMMARY:Sun 16:30 (Abs 1/100)
-DESCRIPTION:Abs 1/100. Overall 2/100. Local 18/100. TanDose30 33.462 J/m² m
- el. SED30 0.32616. UVA30 5420.52 J/m². UVB30 32.7552 J/m². Conf 23. interp
- olated hourly. tier C. cold
+DESCRIPTION:Abs 1/100. Overall 3/100. Local 19/100. TanDose30 42.354 J/m² m
+ el. SED30 0.34884. UVA30 6904.8 J/m². UVB30 41.2641 J/m². Conf 24. interpo
+ lated hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1700@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270115T010000Z
 DTEND:20270115T013000Z
 SUMMARY:Sun 17:00 (Abs 0/100)
-DESCRIPTION:Abs 0/100. Overall 1/100. Local 3/100. TanDose30 14.904 J/m² me
- l. SED30 0.135. UVA30 2894.4 J/m². UVB30 12.24 J/m². Conf 23. interpolated
-  hourly. tier C. cold
+DESCRIPTION:Abs 0/100. Overall 1/100. Local 3/100. TanDose30 15.768 J/m² me
+ l. SED30 0.135. UVA30 3787.2 J/m². UVB30 9.36 J/m². Conf 24. interpolated 
+ hourly. tier C. cold
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-30m-pacific-palisades-20270114T1730@pacific-palisades
-DTSTAMP:20270101T143322Z
+DTSTAMP:20270101T213955Z
 SEQUENCE:0
 DTSTART:20270115T013000Z
 DTEND:20270115T020000Z
 SUMMARY:Sun 17:30 (Abs 0/100)
 DESCRIPTION:Abs 0/100. Overall 0/100. Local 0/100. TanDose30 0 J/m² mel. SE
- D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 23. interpolated hourly. tier
+ D30 0.0675. UVA30 0 J/m². UVB30 0 J/m². Conf 24. interpolated hourly. tier
   C. cold
 END:VEVENT
 END:VCALENDAR
