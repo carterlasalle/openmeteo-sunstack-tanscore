@@ -6,184 +6,184 @@ METHOD:PUBLISH
 X-WR-CALNAME:SunStack best sun windows
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-01@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
-DTSTART:20270101T170000Z
-DTEND:20270101T173000Z
-SUMMARY:Best sun 12:00 PM-12:30 PM - 230.2 J/m² pigment-weighted dose
-DESCRIPTION:Strongest 30 min 12:00 PM-12:30 PM - 230.2 J/m² pigment-weighte
- d dose. Absolute 7/100 (worldwide scale) · Local 83/100 (percentile within
-  this location). Peak UV 2.25 at 1:00 PM. Day total 2101.3 J/m² pigment-we
- ighted (partial). SED 10.44 (standard erythema dose) (partial). NO USABLE 
- WINDOW. Times refresh with each SunStack run.
+DTSTART:20270101T180000Z
+DTEND:20270101T183000Z
+SUMMARY:Best sun 1:00 PM-1:30 PM - 206.9 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 1:00 PM-1:30 PM - 206.9 J/m² pigment-weighted 
+ dose. Absolute 6/100 (worldwide scale) · Local 78/100 (percentile within t
+ his location). Peak UV 2.25 at 1:00 PM. Day total 1894.7 J/m² pigment-weig
+ hted (partial). SED 10.53 (standard erythema dose) (partial). NO USABLE WI
+ NDOW. Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-02@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
-DTSTART:20270102T173000Z
-DTEND:20270102T180000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 342.8 J/m² pigment-weighted dose
-DESCRIPTION:Strongest 30 min 12:30 PM-1:00 PM - 342.8 J/m² pigment-weighted
-  dose. Absolute 11/100 (worldwide scale) · Local 96/100 (percentile within
-  this location). Peak UV 2.3 at 1:00 PM. Day total 2618.3 J/m² pigment-wei
+DTSTART:20270102T163000Z
+DTEND:20270102T170000Z
+SUMMARY:Best sun 11:30 AM-12:00 PM - 275.4 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 11:30 AM-12:00 PM - 275.4 J/m² pigment-weighte
+ d dose. Absolute 8/100 (worldwide scale) · Local 90/100 (percentile within
+  this location). Peak UV 2.3 at 1:00 PM. Day total 2629.7 J/m² pigment-wei
  ghted (partial). SED 10.62 (standard erythema dose) (partial). NO USABLE W
  INDOW. Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-03@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
 DTSTART:20270103T173000Z
 DTEND:20270103T180000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 289.7 J/m² pigment-weighted dose
-DESCRIPTION:Strongest 30 min 12:30 PM-1:00 PM - 289.7 J/m² pigment-weighted
+SUMMARY:Best sun 12:30 PM-1:00 PM - 291.3 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 12:30 PM-1:00 PM - 291.3 J/m² pigment-weighted
   dose. Absolute 9/100 (worldwide scale) · Local 91/100 (percentile within 
- this location). Peak UV 2.1 at 1:00 PM. Day total 2549.9 J/m² pigment-weig
- hted (partial). SED 9.81 (standard erythema dose) (partial). NO USABLE WIN
- DOW. Times refresh with each SunStack run.
+ this location). Peak UV 2.05 at 1:00 PM. Day total 2608.8 J/m² pigment-wei
+ ghted (partial). SED 9.81 (standard erythema dose) (partial). NO USABLE WI
+ NDOW. Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-04@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
-DTSTART:20270104T163000Z
-DTEND:20270104T170000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 144.9 J/m² pigment-weighted dose
-DESCRIPTION:Strongest 30 min 11:30 AM-12:00 PM - 144.9 J/m² pigment-weighte
- d dose. Absolute 4/100 (worldwide scale) · Local 63/100 (percentile within
-  this location). Peak UV 1.1 at 12:00 PM. Day total 1020.6 J/m² pigment-we
- ighted (partial). SED 4.095 (standard erythema dose) (partial). NO USABLE 
- WINDOW. Times refresh with each SunStack run.
+DTSTART:20270104T173000Z
+DTEND:20270104T180000Z
+SUMMARY:Best sun 12:30 PM-1:00 PM - 64.6 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 12:30 PM-1:00 PM - 64.6 J/m² pigment-weighted 
+ dose. Absolute 2/100 (worldwide scale) · Local 38/100 (percentile within t
+ his location). Peak UV 0.45 at 11:00 AM. Day total 760.5 J/m² pigment-weig
+ hted (partial). SED 2.88 (standard erythema dose) (partial). NO USABLE WIN
+ DOW. Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-05@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
 DTSTART:20270105T163000Z
 DTEND:20270105T170000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 62.4 J/m² pigment-weighted dose
-DESCRIPTION:Strongest 30 min 11:30 AM-12:00 PM - 62.4 J/m² pigment-weighted
-  dose. Absolute 2/100 (worldwide scale) · Local 37/100 (percentile within 
- this location). Peak UV 0.4 at 12:00 PM. Day total 498.9 J/m² pigment-weig
- hted (partial). SED 1.8 (standard erythema dose) (partial). NO USABLE WIND
- OW. Times refresh with each SunStack run.
+SUMMARY:Best sun 11:30 AM-12:00 PM - 234.1 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 11:30 AM-12:00 PM - 234.1 J/m² pigment-weighte
+ d dose. Absolute 7/100 (worldwide scale) · Local 83/100 (percentile within
+  this location). Peak UV 1.8 at 12:00 PM. Day total 1003.4 J/m² pigment-we
+ ighted (partial). SED 3.6 (standard erythema dose) (partial). NO USABLE WI
+ NDOW. Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-06@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
-DTSTART:20270106T163000Z
-DTEND:20270106T170000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 45.3 J/m² pigment-weighted dose
-DESCRIPTION:Strongest 30 min 11:30 AM-12:00 PM - 45.3 J/m² pigment-weighted
-  dose. Absolute 1/100 (worldwide scale) · Local 30/100 (percentile within 
- this location). Peak UV 0.25 at 12:00 PM. Day total 342.6 J/m² pigment-wei
- ghted (partial). SED 1.44 (standard erythema dose) (partial). NO USABLE WI
+DTSTART:20270106T183000Z
+DTEND:20270106T190000Z
+SUMMARY:Best sun 1:30 PM-2:00 PM - 130.6 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 1:30 PM-2:00 PM - 130.6 J/m² pigment-weighted 
+ dose. Absolute 4/100 (worldwide scale) · Local 58/100 (percentile within t
+ his location). Peak UV 1.05 at 2:00 PM. Day total 1151.8 J/m² pigment-weig
+ hted (partial). SED 4.815 (standard erythema dose) (partial). NO USABLE WI
  NDOW. Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-07@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
 DTSTART:20270107T173000Z
 DTEND:20270107T180000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 338.2 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 338.2 J/m² pigment-weighted 
- dose. Absolute 10/100 (worldwide scale) · Local 94/100 (percentile within 
- this location). Peak UV 2.05 at 1:00 PM. Day total 2876.1 J/m² pigment-wei
- ghted (partial). SED 10.08 (standard erythema dose) (partial). POOR. Times
+SUMMARY:Best sun 12:30 PM-1:00 PM - 316.3 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 316.3 J/m² pigment-weighted 
+ dose. Absolute 10/100 (worldwide scale) · Local 92/100 (percentile within 
+ this location). Peak UV 2.1 at 1:00 PM. Day total 2843.9 J/m² pigment-weig
+ hted (partial). SED 10.305 (standard erythema dose) (partial). POOR. Times
   refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-08@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
 DTSTART:20270108T173000Z
 DTEND:20270108T180000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 260.5 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 260.5 J/m² pigment-weighted 
- dose. Absolute 8/100 (worldwide scale) · Local 86/100 (percentile within t
- his location). Peak UV 1.7 at 1:00 PM. Day total 2332.4 J/m² pigment-weigh
- ted (partial). SED 8.64 (standard erythema dose) (partial). POOR. Times re
- fresh with each SunStack run.
+SUMMARY:Best sun 12:30 PM-1:00 PM - 357.2 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 357.2 J/m² pigment-weighted 
+ dose. Absolute 11/100 (worldwide scale) · Local 96/100 (percentile within 
+ this location). Peak UV 2.2 at 1:00 PM. Day total 3182.1 J/m² pigment-weig
+ hted (partial). SED 10.71 (standard erythema dose) (partial). POOR. Times 
+ refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-09@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
 DTSTART:20270109T183000Z
 DTEND:20270109T190000Z
-SUMMARY:Best sun 1:30 PM-2:00 PM - 167.5 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 1:30 PM-2:00 PM - 167.5 J/m² pigment-weighted d
- ose. Absolute 5/100 (worldwide scale) · Local 67/100 (percentile within th
- is location). Peak UV 1.05 at 1:00 PM. Day total 1385.3 J/m² pigment-weigh
- ted (partial). SED 4.77 (standard erythema dose) (partial). POOR. Times re
- fresh with each SunStack run.
+SUMMARY:Best sun 1:30 PM-2:00 PM - 42.9 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 1:30 PM-2:00 PM - 42.9 J/m² pigment-weighted d
+ ose. Absolute 1/100 (worldwide scale) · Local 28/100 (percentile within th
+ is location). Peak UV 0.25 at 1:00 PM. Day total 309.3 J/m² pigment-weight
+ ed (partial). SED 1.08 (standard erythema dose) (partial). NO USABLE WINDO
+ W. Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-10@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
-DTSTART:20270110T163000Z
-DTEND:20270110T170000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 279.6 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 279.6 J/m² pigment-weighted
-  dose. Absolute 9/100 (worldwide scale) · Local 88/100 (percentile within 
- this location). Peak UV 1.5 at 12:00 PM. Day total 2140.6 J/m² pigment-wei
- ghted (partial). SED 6.346 (standard erythema dose) (partial). POOR. Times
-  refresh with each SunStack run.
+DTSTART:20270110T173000Z
+DTEND:20270110T180000Z
+SUMMARY:Best sun 12:30 PM-1:00 PM - 31 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 12:30 PM-1:00 PM - 31 J/m² pigment-weighted do
+ se. Absolute 1/100 (worldwide scale) · Local 23/100 (percentile within thi
+ s location). Peak UV 0.2 at 1:00 PM. Day total 263.6 J/m² pigment-weighted
+  (partial). SED 1.125 (standard erythema dose) (partial). NO USABLE WINDOW
+ . Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-11@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
-DTSTART:20270111T173000Z
-DTEND:20270111T180000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 31.9 J/m² pigment-weighted dose
-DESCRIPTION:Strongest 30 min 12:30 PM-1:00 PM - 31.9 J/m² pigment-weighted 
- dose. Absolute 1/100 (worldwide scale) · Local 23/100 (percentile within t
- his location). Peak UV 0.2 at 1:00 PM. Day total 272.1 J/m² pigment-weight
- ed (partial). SED 0.765 (standard erythema dose) (partial). NO USABLE WIND
- OW. Times refresh with each SunStack run.
+DTSTART:20270111T163000Z
+DTEND:20270111T170000Z
+SUMMARY:Best sun 11:30 AM-12:00 PM - 55.3 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 11:30 AM-12:00 PM - 55.3 J/m² pigment-weighted
+  dose. Absolute 2/100 (worldwide scale) · Local 34/100 (percentile within 
+ this location). Peak UV 0.35 at 12:00 PM. Day total 437.6 J/m² pigment-wei
+ ghted (partial). SED 1.44 (standard erythema dose) (partial). NO USABLE WI
+ NDOW. Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-12@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
 DTSTART:20270112T173000Z
 DTEND:20270112T180000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 147.1 J/m² pigment-weighted dose
-DESCRIPTION:Strongest 30 min 12:30 PM-1:00 PM - 147.1 J/m² pigment-weighted
-  dose. Absolute 5/100 (worldwide scale) · Local 61/100 (percentile within 
- this location). Peak UV 1.05 at 1:00 PM. Day total 1406.5 J/m² pigment-wei
- ghted (partial). SED 5.355 (standard erythema dose) (partial). NO USABLE W
- INDOW. Times refresh with each SunStack run.
+SUMMARY:Best sun 12:30 PM-1:00 PM - 37.2 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 12:30 PM-1:00 PM - 37.2 J/m² pigment-weighted 
+ dose. Absolute 1/100 (worldwide scale) · Local 26/100 (percentile within t
+ his location). Peak UV 0.1 at 11:00 AM. Day total 281.7 J/m² pigment-weigh
+ ted (partial). SED 0.585 (standard erythema dose) (partial). NO USABLE WIN
+ DOW. Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-13@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
-DTSTART:20270113T183000Z
-DTEND:20270113T190000Z
-SUMMARY:Best sun 1:30 PM-2:00 PM - 165.3 J/m² pigment-weighted dose
-DESCRIPTION:Strongest 30 min 1:30 PM-2:00 PM - 165.3 J/m² pigment-weighted 
- dose. Absolute 5/100 (worldwide scale) · Local 65/100 (percentile within t
- his location). Peak UV 1.3 at 2:00 PM. Day total 1485.9 J/m² pigment-weigh
- ted (partial). SED 6.12 (standard erythema dose) (partial). NO USABLE WIND
- OW. Times refresh with each SunStack run.
+DTSTART:20270113T173000Z
+DTEND:20270113T180000Z
+SUMMARY:Best sun 12:30 PM-1:00 PM - 65 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 12:30 PM-1:00 PM - 65 J/m² pigment-weighted do
+ se. Absolute 2/100 (worldwide scale) · Local 37/100 (percentile within thi
+ s location). Peak UV 0.4 at 1:00 PM. Day total 557.4 J/m² pigment-weighted
+  (partial). SED 2.115 (standard erythema dose) (partial). NO USABLE WINDOW
+ . Times refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-south-bend-2027-01-14@south-bend
-DTSTAMP:20270101T143206Z
+DTSTAMP:20270101T213831Z
 SEQUENCE:0
-DTSTART:20270114T173000Z
-DTEND:20270114T180000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 271.8 J/m² pigment-weighted dose
-DESCRIPTION:Strongest 30 min 12:30 PM-1:00 PM - 271.8 J/m² pigment-weighted
-  dose. Absolute 8/100 (worldwide scale) · Local 85/100 (percentile within 
- this location). Peak UV 1.75 at 1:00 PM. Day total 2440.6 J/m² pigment-wei
- ghted (partial). SED 9.18 (standard erythema dose) (partial). NO USABLE WI
- NDOW. Times refresh with each SunStack run.
+DTSTART:20270114T183000Z
+DTEND:20270114T190000Z
+SUMMARY:Best sun 1:30 PM-2:00 PM - 173.9 J/m² pigment-weighted dose
+DESCRIPTION:Strongest 30 min 1:30 PM-2:00 PM - 173.9 J/m² pigment-weighted 
+ dose. Absolute 5/100 (worldwide scale) · Local 67/100 (percentile within t
+ his location). Peak UV 1.2 at 2:00 PM. Day total 1412.6 J/m² pigment-weigh
+ ted (partial). SED 5.355 (standard erythema dose) (partial). NO USABLE WIN
+ DOW. Times refresh with each SunStack run.
 END:VEVENT
 END:VCALENDAR
