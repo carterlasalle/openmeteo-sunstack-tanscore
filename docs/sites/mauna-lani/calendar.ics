@@ -6,184 +6,184 @@ METHOD:PUBLISH
 X-WR-CALNAME:SunStack best sun windows
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-01@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270101T223000Z
 DTEND:20270101T230000Z
 SUMMARY:Best sun 12:30 PM-1:00 PM - 1360.5 J/m² pigment-weighted dose
 DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1360.5 J/m² pigment-weighted
   dose. Absolute 42/100 (worldwide scale) · Local 86/100 (percentile within
-  this location). Peak UV 6.3 at 1:00 PM. Day total 12988 J/m² pigment-weig
- hted (partial). SED 34.29 (standard erythema dose) (partial). FAIR. Times 
- refresh with each SunStack run.
+  this location). Peak UV 6.3 at 1:00 PM. Day total 12941.2 J/m² pigment-we
+ ighted (partial). SED 34.245 (standard erythema dose) (partial). FAIR. Tim
+ es refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-02@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
-DTSTART:20270102T213000Z
-DTEND:20270102T220000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 1308.9 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 1308.9 J/m² pigment-weighte
- d dose. Absolute 41/100 (worldwide scale) · Local 83/100 (percentile withi
- n this location). Peak UV 6.35 at 1:00 PM. Day total 12703.6 J/m² pigment-
- weighted (partial). SED 34.56 (standard erythema dose) (partial). FAIR. Ti
- mes refresh with each SunStack run.
+DTSTART:20270102T223000Z
+DTEND:20270102T230000Z
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1312.5 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1312.5 J/m² pigment-weighted
+  dose. Absolute 41/100 (worldwide scale) · Local 83/100 (percentile within
+  this location). Peak UV 6.35 at 1:00 PM. Day total 12124.8 J/m² pigment-w
+ eighted (partial). SED 34.56 (standard erythema dose) (partial). FAIR. Tim
+ es refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-03@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270103T223000Z
 DTEND:20270103T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1362.5 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1362.5 J/m² pigment-weighted
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1359.3 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1359.3 J/m² pigment-weighted
   dose. Absolute 42/100 (worldwide scale) · Local 85/100 (percentile within
-  this location). Peak UV 6.3 at 1:00 PM. Day total 12938.8 J/m² pigment-we
- ighted (partial). SED 34.11 (standard erythema dose) (partial). FAIR. Time
+  this location). Peak UV 6.3 at 1:00 PM. Day total 12562.9 J/m² pigment-we
+ ighted (partial). SED 34.29 (standard erythema dose) (partial). FAIR. Time
  s refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-04@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270104T223000Z
 DTEND:20270104T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1336.4 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1336.4 J/m² pigment-weighted
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1336.8 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1336.8 J/m² pigment-weighted
   dose. Absolute 41/100 (worldwide scale) · Local 84/100 (percentile within
-  this location). Peak UV 6.3 at 1:00 PM. Day total 13332.8 J/m² pigment-we
- ighted (partial). SED 34.065 (standard erythema dose) (partial). FAIR. Tim
+  this location). Peak UV 6.3 at 1:00 PM. Day total 13015.1 J/m² pigment-we
+ ighted (partial). SED 34.245 (standard erythema dose) (partial). FAIR. Tim
  es refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-05@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270105T223000Z
 DTEND:20270105T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1383 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1383 J/m² pigment-weighted d
- ose. Absolute 43/100 (worldwide scale) · Local 86/100 (percentile within t
- his location). Peak UV 6.35 at 1:00 PM. Day total 13616.2 J/m² pigment-wei
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1334 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1334 J/m² pigment-weighted d
+ ose. Absolute 41/100 (worldwide scale) · Local 83/100 (percentile within t
+ his location). Peak UV 6.35 at 1:00 PM. Day total 13122.7 J/m² pigment-wei
  ghted (partial). SED 34.47 (standard erythema dose) (partial). FAIR. Times
   refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-06@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270106T223000Z
 DTEND:20270106T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1525.4 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1525.4 J/m² pigment-weighted
-  dose. Absolute 47/100 (worldwide scale) · Local 93/100 (percentile within
-  this location). Peak UV 6.25 at 1:00 PM. Day total 15773.7 J/m² pigment-w
- eighted (partial). SED 33.48 (standard erythema dose) (partial). GOOD. Tim
- es refresh with each SunStack run.
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1590 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1590 J/m² pigment-weighted d
+ ose. Absolute 49/100 (worldwide scale) · Local 96/100 (percentile within t
+ his location). Peak UV 5.95 at 2:00 PM. Day total 15822.2 J/m² pigment-wei
+ ghted (partial). SED 31.5 (standard erythema dose) (partial). GOOD. Times 
+ refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-07@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270107T223000Z
 DTEND:20270107T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1404.7 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1404.7 J/m² pigment-weighted
-  dose. Absolute 44/100 (worldwide scale) · Local 86/100 (percentile within
-  this location). Peak UV 6.25 at 1:00 PM. Day total 14378.1 J/m² pigment-w
- eighted (partial). SED 33.84 (standard erythema dose) (partial). FAIR. Tim
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1581.3 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1581.3 J/m² pigment-weighted
+  dose. Absolute 49/100 (worldwide scale) · Local 95/100 (percentile within
+  this location). Peak UV 6.25 at 1:00 PM. Day total 16265.7 J/m² pigment-w
+ eighted (partial). SED 33.21 (standard erythema dose) (partial). GOOD. Tim
  es refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-08@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
-DTSTART:20270108T223000Z
-DTEND:20270108T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1523.5 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1523.5 J/m² pigment-weighted
-  dose. Absolute 47/100 (worldwide scale) · Local 92/100 (percentile within
-  this location). Peak UV 6.2 at 1:00 PM. Day total 16038.2 J/m² pigment-we
- ighted (partial). SED 33.84 (standard erythema dose) (partial). GOOD. Time
- s refresh with each SunStack run.
+DTSTART:20270108T220000Z
+DTEND:20270108T223000Z
+SUMMARY:Best sun 12:00 PM-12:30 PM - 1473.8 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:00 PM-12:30 PM - 1473.8 J/m² pigment-weighte
+ d dose. Absolute 46/100 (worldwide scale) · Local 90/100 (percentile withi
+ n this location). Peak UV 6.35 at 1:00 PM. Day total 15388.7 J/m² pigment-
+ weighted (partial). SED 33.84 (standard erythema dose) (partial). GOOD. Ti
+ mes refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-09@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
-DTSTART:20270109T213000Z
-DTEND:20270109T220000Z
-SUMMARY:Best sun 11:30 AM-12:00 PM - 1200.1 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 11:30 AM-12:00 PM - 1200.1 J/m² pigment-weighte
- d dose. Absolute 38/100 (worldwide scale) · Local 76/100 (percentile withi
- n this location). Peak UV 6.1 at 1:00 PM. Day total 12330.5 J/m² pigment-w
- eighted (partial). SED 33.48 (standard erythema dose) (partial). FAIR. Tim
- es refresh with each SunStack run.
+DTSTART:20270109T223000Z
+DTEND:20270109T230000Z
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1407.2 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1407.2 J/m² pigment-weighted
+  dose. Absolute 44/100 (worldwide scale) · Local 86/100 (percentile within
+  this location). Peak UV 6.4 at 1:00 PM. Day total 14336.4 J/m² pigment-we
+ ighted (partial). SED 34.92 (standard erythema dose) (partial). FAIR. Time
+ s refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-10@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270110T223000Z
 DTEND:20270110T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1559.8 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1559.8 J/m² pigment-weighted
-  dose. Absolute 48/100 (worldwide scale) · Local 94/100 (percentile within
-  this location). Peak UV 6.45 at 1:00 PM. Day total 16160.8 J/m² pigment-w
- eighted (partial). SED 35.01 (standard erythema dose) (partial). GOOD. Tim
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1542.6 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1542.6 J/m² pigment-weighted
+  dose. Absolute 48/100 (worldwide scale) · Local 93/100 (percentile within
+  this location). Peak UV 6.5 at 1:00 PM. Day total 16073.3 J/m² pigment-we
+ ighted (partial). SED 35.415 (standard erythema dose) (partial). GOOD. Tim
  es refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-11@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270111T223000Z
 DTEND:20270111T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1104 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1104 J/m² pigment-weighted d
- ose. Absolute 34/100 (worldwide scale) · Local 69/100 (percentile within t
- his location). Peak UV 5.8 at 12:00 PM. Day total 12026.6 J/m² pigment-wei
- ghted (partial). SED 29.7 (standard erythema dose) (partial). FAIR. Times 
- refresh with each SunStack run.
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1526.5 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1526.5 J/m² pigment-weighted
+  dose. Absolute 47/100 (worldwide scale) · Local 92/100 (percentile within
+  this location). Peak UV 6.5 at 1:00 PM. Day total 16066.6 J/m² pigment-we
+ ighted (partial). SED 35.415 (standard erythema dose) (partial). FAIR. Tim
+ es refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-12@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270112T223000Z
 DTEND:20270112T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1662.8 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1662.8 J/m² pigment-weighted
-  dose. Absolute 52/100 (worldwide scale) · Local 97/100 (percentile within
-  this location). Peak UV 6.15 at 1:00 PM. Day total 17058 J/m² pigment-wei
- ghted (partial). SED 33.03 (standard erythema dose) (partial). GOOD. Times
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1460.6 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1460.6 J/m² pigment-weighted
+  dose. Absolute 45/100 (worldwide scale) · Local 88/100 (percentile within
+  this location). Peak UV 5.2 at 1:00 PM. Day total 14853.5 J/m² pigment-we
+ ighted (partial). SED 30.6 (standard erythema dose) (partial). FAIR. Times
   refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-13@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270113T223000Z
 DTEND:20270113T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1381.4 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1381.4 J/m² pigment-weighted
-  dose. Absolute 43/100 (worldwide scale) · Local 83/100 (percentile within
-  this location). Peak UV 6.55 at 1:00 PM. Day total 14591.5 J/m² pigment-w
- eighted (partial). SED 35.685 (standard erythema dose) (partial). FAIR. Ti
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1640.2 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1640.2 J/m² pigment-weighted
+  dose. Absolute 51/100 (worldwide scale) · Local 96/100 (percentile within
+  this location). Peak UV 5.9 at 12:00 PM. Day total 16733.4 J/m² pigment-w
+ eighted (partial). SED 31.725 (standard erythema dose) (partial). GOOD. Ti
  mes refresh with each SunStack run.
 END:VEVENT
 BEGIN:VEVENT
 UID:sunstack-best-mauna-lani-2027-01-14@mauna-lani
-DTSTAMP:20270102T053523Z
+DTSTAMP:20270102T093509Z
 SEQUENCE:0
 DTSTART:20270114T223000Z
 DTEND:20270114T230000Z
-SUMMARY:Best sun 12:30 PM-1:00 PM - 1642.8 J/m² pigment-weighted dose
-DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1642.8 J/m² pigment-weighted
-  dose. Absolute 51/100 (worldwide scale) · Local 96/100 (percentile within
-  this location). Peak UV 6.55 at 1:00 PM. Day total 17073.9 J/m² pigment-w
- eighted (partial). SED 36.405 (standard erythema dose) (partial). GOOD. Ti
- mes refresh with each SunStack run.
+SUMMARY:Best sun 12:30 PM-1:00 PM - 1619.2 J/m² pigment-weighted dose
+DESCRIPTION:Best usable sun 12:30 PM-1:00 PM - 1619.2 J/m² pigment-weighted
+  dose. Absolute 50/100 (worldwide scale) · Local 95/100 (percentile within
+  this location). Peak UV 6.45 at 1:00 PM. Day total 16716 J/m² pigment-wei
+ ghted (partial). SED 34.695 (standard erythema dose) (partial). GOOD. Time
+ s refresh with each SunStack run.
 END:VEVENT
 END:VCALENDAR
